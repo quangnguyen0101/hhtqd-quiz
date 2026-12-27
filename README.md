@@ -21,7 +21,8 @@ Web quiz tĩnh giúp ôn tập môn **Hệ hỗ trợ quyết định và trí t
 | **Sổ tay ôn tập** | Tóm tắt ý chính, quy tắc – mô hình, công thức, thuật ngữ (có tìm kiếm) cho từng chương; link mở PDF gốc. |
 | **Theo dõi tiến độ** | Câu đã nắm, độ chính xác, lịch sử từng lượt làm bài, câu đánh dấu ★, xóa dữ liệu học tập bất cứ lúc nào. |
 | **Đa thiết bị** | Tối ưu từ điện thoại nhỏ 320px, điện thoại lớn, điện thoại xoay ngang, tablet, laptop đến màn hình 2K/4K: thanh thao tác dính đáy và bảng câu hỏi dạng bottom-sheet trên điện thoại/tablet dọc, nút bắt đầu dính đáy ở trang thiết lập, bảng lịch sử chuyển dạng thẻ trên điện thoại, vùng chạm ≥ 44px, an toàn tai thỏ/home bar (safe-area). |
-| **Giao diện & tiện ích** | Sáng/tối theo hệ thống hoặc tự chọn, thao tác bàn phím (A–D / 1–4, Enter, M đánh dấu, Esc đóng bảng câu hỏi), không phụ thuộc thư viện ngoài, không cần đăng nhập. |
+| **Âm thanh học tập** | Hiệu ứng tổng hợp bằng Web Audio API (không cần file mp3): tiếng gõ nhẹ khi chọn đáp án, chùm nốt marimba khi đúng, hai nốt trầm nhẹ khi sai, tiếng “ting” khi đánh dấu ★, tick đếm ngược 10 giây cuối, nhạc hiệu kết thúc (đạt/chưa đạt). Bật/tắt bằng nút loa trên header hoặc phím `S`; lựa chọn được lưu trên thiết bị. |
+| **Giao diện & tiện ích** | Sáng/tối theo hệ thống hoặc tự chọn, thao tác bàn phím (A–D / 1–4, Enter, M đánh dấu, S bật/tắt âm thanh, Esc đóng bảng câu hỏi), không phụ thuộc thư viện ngoài, không cần đăng nhập. |
 
 ### Ma trận đề thi cuối kỳ & độ phủ ngân hàng câu hỏi
 
@@ -58,6 +59,7 @@ Mỗi ô kiến thức có ngân hàng câu hỏi nhiều hơn số câu đượ
 │   ├── css/styles.css                # Giao diện sáng/tối, responsive
 │   ├── img/favicon.svg
 │   ├── js/app.js                     # Toàn bộ logic quiz (không phụ thuộc thư viện ngoài)
+│   ├── js/sound.js                   # Hiệu ứng âm thanh tổng hợp bằng Web Audio API
 │   └── data/                         # ✨ DỮ LIỆU — sửa/thêm/xóa tại đây
 │       ├── README.md                 # Hướng dẫn chi tiết schema & cách chỉnh sửa dữ liệu
 │       ├── chapters.json             # Danh sách chương + trạng thái + đường dẫn file
@@ -140,7 +142,7 @@ Tất cả nằm trong **localStorage / sessionStorage** của trình duyệt b�
 
 | Khóa | Nội dung |
 | --- | --- |
-| `hhtqd:store:v1` | Tiến độ từng câu, câu đánh dấu ★, lịch sử làm bài, lựa chọn giao diện sáng/tối |
+| `hhtqd:store:v1` | Tiến độ từng câu, câu đánh dấu ★, lịch sử làm bài, lựa chọn giao diện sáng/tối và bật/tắt âm thanh |
 | `hhtqd:session:v1` | Bài đang làm dở (để tiếp tục sau; bài thi có đồng hồ vẫn tiếp tục tính giờ) |
 | `hhtqd:result:v1` | Kết quả lượt làm gần nhất để xem lại khi tải lại trang |
 

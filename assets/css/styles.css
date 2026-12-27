@@ -259,11 +259,24 @@ img, svg { max-width: 100%; }
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
 .icon-btn:hover { color: var(--ink); border-color: var(--line-strong); background: var(--surface-2); }
-.theme-toggle { margin-left: 2px; }
+.topbar-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.theme-toggle { margin-left: 0; }
 .theme-toggle .icon-sun { display: none; }
 .theme-toggle .icon-moon { display: block; }
 [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+.sound-toggle { margin-left: 0; transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease; }
+.sound-toggle .icon-sound-on { display: block; }
+.sound-toggle .icon-sound-off { display: none; }
+.sound-toggle.is-off .icon-sound-on { display: none; }
+.sound-toggle.is-off .icon-sound-off { display: block; }
+.sound-toggle.is-off { color: var(--ink-3); }
+.sound-toggle:active { transform: scale(0.94); }
 
 /* ---------- Main / views ---------- */
 .main { flex: 1 0 auto; outline: none; }
@@ -1898,7 +1911,7 @@ img, svg { max-width: 100%; }
   }
   .main-nav::-webkit-scrollbar { display: none; }
   .main-nav a { padding: 7px 12px; font-size: 0.86rem; }
-  .theme-toggle { margin-left: auto; }
+  .topbar-tools { margin-left: auto; }
 
   /* Quiz: 1 cột, thanh thao tác dính đáy, bảng câu hỏi dạng bottom-sheet */
   .quiz-layout { grid-template-columns: minmax(0, 1fr); }
@@ -2149,8 +2162,10 @@ img, svg { max-width: 100%; }
 /* ---------- Điện thoại xoay ngang / màn hình thấp ---------- */
 @media (max-height: 540px) and (orientation: landscape) {
   .topbar { position: static; }
-  .topbar-inner { flex-wrap: nowrap; padding: 8px 0; row-gap: 0; }
+  .topbar-inner { flex-wrap: nowrap; gap: 10px; padding: 7px 0; row-gap: 0; }
+  .brand { gap: 8px; }
   .brand-text small { display: none; }
+  .brand-text strong { font-size: 1rem; }
   .main-nav {
     order: 0;
     width: auto;
@@ -2158,13 +2173,18 @@ img, svg { max-width: 100%; }
     padding: 0;
     overflow: visible;
     justify-content: flex-start;
-    gap: 2px;
+    gap: 0;
   }
-  .main-nav a { padding: 8px 9px; font-size: 0.82rem; }
-  .theme-toggle { margin-left: 0; }
+  .main-nav a { padding: 9px 7px; font-size: 0.78rem; }
+  .topbar-tools { margin-left: 0; gap: 4px; }
   .palette { max-height: 90vh; max-height: 90dvh; }
   .view-inner { padding-top: 16px; }
   .hero { padding-top: 2px; }
+}
+
+@media (max-height: 540px) and (orientation: landscape) and (max-width: 600px) {
+  .brand-text { display: none; }
+  .main-nav a { padding: 9px 6px; font-size: 0.76rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -70,7 +70,7 @@
   // Lưu trữ cục bộ
   // ---------------------------------------------------------------------------
   function defaultStore() {
-    return { progress: {}, bookmarks: {}, attempts: [], settings: { theme: 'auto' } };
+    return { progress: {}, bookmarks: {}, attempts: [], settings: { theme: 'auto', sound: true } };
   }
 
   function loadStore() {
@@ -249,6 +249,38 @@
     store.settings.theme = resolveTheme() === 'dark' ? 'light' : 'dark';
     saveStore();
     applyTheme();
+  }
+
+  // ---------------------------------------------------------------------------
+  // Âm thanh (tổng hợp bằng Web Audio API trong assets/js/sound.js)
+  // ---------------------------------------------------------------------------
+  function isSoundOn() {
+    return store.settings.sound !== false;
+  }
+
+  function applySoundSetting() {
+    const on = isSoundOn();
+    if (window.QuizSound) window.QuizSound.setEnabled(on);
+    const btn = $('#sound-toggle');
+    if (!btn) return;
+    btn.classList.toggle('is-off', !on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.setAttribute('aria-label', on ? 'Tắt âm thanh' : 'Bật âm thanh');
+    btn.title = on ? 'Tắt âm thanh (S)' : 'Bật âm thanh (S)';
+  }
+
+  function playSound(name) {
+    if (!isSoundOn() || !window.QuizSound) return;
+    window.QuizSound.play(name);
+  }
+
+  function toggleSound() {
+    const next = !isSoundOn();
+    store.settings.sound = next;
+    saveStore();
+    applySoundSetting();
+    if (next) playSound('bookmark');
+    showToast(next ? 'Đã bật âm thanh' : 'Đã tắt âm thanh');
   }
 
   darkQuery.addEventListener('change', () => {
@@ -1134,6 +1166,7 @@
       qids,
       index: 0,
       entries: {},
+      lastTickSec: null,
       config: {
         chapters: cfg.chapters || [],
         source: cfg.source || 'all',
@@ -1220,6 +1253,10 @@
         const text = el.querySelector('.timer-text');
         if (text) text.textContent = formatCountdown(remaining);
         el.classList.toggle('is-low', remaining <= 60);
+        if (session.lastTickSec !== remaining && remaining <= 10 && remaining > 0) {
+          session.lastTickSec = remaining;
+          playSound(remaining <= 3 ? 'tickUrgent' : 'tick');
+        }
         if (remaining <= 0) finishSession(true);
       } else {
         const elapsed = Math.max(0, Math.floor((Date.now() - session.startedAt) / 1000));
@@ -1435,6 +1472,9 @@
       entry.correct = isCorrectSelection(q, entry.selected);
       entry.checked = true;
       recordAnswer(q.id, entry.correct);
+      playSound(entry.correct ? 'correct' : 'wrong');
+    } else {
+      playSound('select');
     }
     saveSession();
     renderQuiz();
@@ -1448,6 +1488,7 @@
     entry.correct = isCorrectSelection(q, entry.selected);
     entry.checked = true;
     recordAnswer(q.id, entry.correct);
+    playSound(entry.correct ? 'correct' : 'wrong');
     saveSession();
     renderQuiz();
   }
@@ -1455,8 +1496,13 @@
   function toggleBookmarkCurrent() {
     const q = currentQuestion();
     if (!q) return;
-    if (store.bookmarks[q.id]) delete store.bookmarks[q.id];
-    else store.bookmarks[q.id] = true;
+    if (store.bookmarks[q.id]) {
+      delete store.bookmarks[q.id];
+      playSound('select');
+    } else {
+      store.bookmarks[q.id] = true;
+      playSound('bookmark');
+    }
     saveStore();
     renderQuiz();
   }
@@ -1537,6 +1583,8 @@
 
     lastResult = result;
     saveResult();
+    if (session.mode === 'exam') playSound(passed ? 'pass' : 'fail');
+    else playSound(scorePct >= 80 ? 'pass' : 'complete');
     session = null;
     saveSession();
     paletteOpen = false;
@@ -2131,10 +2179,12 @@
           danger: true,
         });
         if (!ok) return;
-        const theme = store.settings.theme;
+        const { theme, sound } = store.settings;
         store = defaultStore();
         store.settings.theme = theme;
+        store.settings.sound = sound;
         saveStore();
+        applySoundSetting();
         session = null;
         saveSession();
         lastResult = null;
@@ -2151,6 +2201,19 @@
   // ---------------------------------------------------------------------------
   function bindShellEvents() {
     $('#theme-toggle').addEventListener('click', toggleTheme);
+    const soundBtn = $('#sound-toggle');
+    if (soundBtn) soundBtn.addEventListener('click', toggleSound);
+    document.addEventListener('keydown', (e) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
+      const dlg = $('#modal');
+      if (dlg && dlg.open) return;
+      const tag = (e.target && e.target.tagName ? e.target.tagName : '').toLowerCase();
+      if (['input', 'textarea', 'select'].includes(tag)) return;
+      if (e.key === 's' || e.key === 'S') {
+        e.preventDefault();
+        toggleSound();
+      }
+    });
     bindModal();
     bindSetupEvents('practice');
     bindSetupEvents('exam');
@@ -2184,6 +2247,7 @@
   async function init() {
     applyTheme();
     bindShellEvents();
+    applySoundSetting();
     try {
       await loadData();
     } catch (err) {

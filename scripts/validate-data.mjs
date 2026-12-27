@@ -16,6 +16,36 @@ const warnings = [];
 const err = (msg) => errors.push(msg);
 const warn = (msg) => warnings.push(msg);
 
+// Từ ngữ tuyệt đối thường khiến phương án nhiễu dễ bị loại bằng mẹo (không phải kiến thức).
+const ABSOLUTE_RE = /(^|[\s(])(luôn|tất cả|mọi|không bao giờ|duy nhất|chắc chắn|hoàn toàn|mãi mãi|không thể|bắt buộc|tuyệt đối|bất kỳ)(?=$|[\s).,;:!?])/iu;
+const ONLY_RE = /(^|[\s(])chỉ(?=$|[\s).,;:!?])/iu;
+const ALL_NONE_RE = /(tất cả (các )?đáp án trên|không có đáp án nào đúng|tất cả đều đúng|tất cả đều sai|cả [a-d] và [a-d])/iu;
+
+function findAbsolute(text) {
+  const direct = text.match(ABSOLUTE_RE);
+  if (direct) return direct[2];
+  const cleaned = text.replace(/địa chỉ/giu, '').replace(/chỉ số/giu, '');
+  const only = cleaned.match(ONLY_RE);
+  return only ? only[2] : null;
+}
+
+function optionLengthWarning(q) {
+  if (q.type !== 'single' || !Array.isArray(q.options) || !Number.isInteger(q.answer)) return null;
+  const lengths = q.options.map((o) => String(o).length);
+  const correct = lengths[q.answer];
+  if (correct == null) return null;
+  const others = lengths.filter((_, i) => i !== q.answer);
+  if (!others.length) return null;
+  const avgOther = others.reduce((a, b) => a + b, 0) / others.length;
+  const ratio = avgOther ? correct / avgOther : 1;
+  if (ratio >= 1.35) return `đáp án đúng dài hơn trung bình các phương án nhiễu ${ratio.toFixed(2)}× — dễ lộ đáp án`;
+  if (ratio <= 0.72) return `đáp án đúng ngắn hơn trung bình các phương án nhiễu ${(1 / ratio).toFixed(2)}× — dễ lộ đáp án`;
+  const maxLen = Math.max(...lengths);
+  const minLen = Math.max(1, Math.min(...lengths));
+  if (maxLen / minLen > 2.1) return `độ dài các phương án chênh lệch quá lớn (${minLen}–${maxLen} ký tự) — nên cân đều`;
+  return null;
+}
+
 function readJson(relPath) {
   const abs = resolve(ROOT, relPath);
   if (!existsSync(abs)) {
@@ -154,6 +184,17 @@ for (const ch of manifest.chapters ?? []) {
       if (q.options.some((o) => typeof o !== 'string' || !o.trim())) err(`${at}: có lựa chọn rỗng.`);
       if (new Set(q.options).size !== q.options.length) err(`${at}: có lựa chọn bị trùng.`);
       if (typeof q.explanation !== 'string' || q.explanation.trim().length < 12) err(`${at}: thiếu "explanation".`);
+
+      // Cảnh báo chất lượng phương án theo nguyên tắc viết câu hỏi trắc nghiệm
+      for (const opt of q.options) {
+        if (typeof opt !== 'string') continue;
+        const abs = findAbsolute(opt);
+        if (abs) warn(`${at}: phương án chứa từ tuyệt đối "${abs}" — nên diễn đạt trung tính, tránh lộ đáp án.`);
+        if (ALL_NONE_RE.test(opt)) warn(`${at}: phương án dạng "tất cả/không có đáp án nào đúng" — nên tránh.`);
+      }
+      if (ALL_NONE_RE.test(q.prompt)) warn(`${at}: đề bài dạng "tất cả/không có đáp án nào đúng" — nên tránh.`);
+      const lenWarn = optionLengthWarning(q);
+      if (lenWarn) warn(`${at}: ${lenWarn}.`);
 
       if (q.type === 'single') {
         if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) {

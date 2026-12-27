@@ -11,10 +11,10 @@
       "type": "single",
       "prompt": "Theo giáo trình, quy trình kinh doanh (business process) được định nghĩa là gì?",
       "options": [
-        "Một tập hợp các hoạt động được phối hợp và chuẩn hóa, do con người và thiết bị thực hiện để hoàn thành một nhiệm vụ kinh doanh cụ thể.",
-        "Toàn bộ doanh thu, chi phí và lợi nhuận của doanh nghiệp trong một kỳ kế toán.",
-        "Một báo cáo tài chính tổng hợp tình hình hoạt động của công ty.",
-        "Một thuật toán dùng để dự báo nhu cầu sản phẩm trong tương lai."
+        "Tập hợp hoạt động phối hợp, chuẩn hóa do con người và thiết bị nhằm hoàn thành nhiệm vụ kinh doanh cụ thể.",
+        "Một báo cáo tài chính tổng hợp doanh thu, chi phí và lợi nhuận của doanh nghiệp trong kỳ kế toán.",
+        "Một thuật toán thống kê dùng để dự báo nhu cầu sản phẩm và hành vi khách hàng tương lai.",
+        "Một hệ thống phần mềm quản lý tập trung dữ liệu của doanh nghiệp trong chu kỳ kinh doanh."
       ],
       "answer": 0,
       "explanation": "Quy trình kinh doanh là tập hợp các hoạt động được phối hợp, chuẩn hóa, thực hiện bởi cả con người và thiết bị nhằm hoàn thành một nhiệm vụ kinh doanh cụ thể (ví dụ: Amazon tiếp nhận đơn hàng, Toyota thu mua linh kiện, DoorDash trả tiền cho tài xế...)."
@@ -27,10 +27,10 @@
       "type": "single",
       "prompt": "Theo giáo trình, thước đo phổ biến để đánh giá giá trị doanh nghiệp (business value) là gì?",
       "options": [
-        "Số lượng nhân viên và quy mô văn phòng.",
-        "Số lượt theo dõi trên mạng xã hội.",
-        "Sự gia tăng lợi nhuận trong dài hạn.",
-        "Tổng số sản phẩm được sản xuất trong một tháng."
+        "Số lượng nhân viên và quy mô văn phòng hoạt động của doanh nghiệp.",
+        "Số lượt theo dõi và tương tác trên các kênh mạng xã hội của công ty.",
+        "Sự gia tăng lợi nhuận bền vững trong dài hạn của doanh nghiệp.",
+        "Tổng số sản phẩm được sản xuất và tiêu thụ trong một tháng."
       ],
       "answer": 2,
       "explanation": "Giá trị doanh nghiệp bao gồm mọi hạng mục, sự kiện và tương tác xác định sức khỏe tài chính của công ty. Một thước đo phổ biến là sự gia tăng lợi nhuận trong dài hạn — vừa tính doanh thu vừa tính chi phí, vì doanh nghiệp phải kiếm được nhiều doanh thu hơn chi phí bỏ ra."
@@ -44,9 +44,9 @@
       "prompt": "“Thông tin” (information) trong chương 1 được hiểu là gì?",
       "options": [
         "Các con số và sự kiện thô, chưa mang nhiều ý nghĩa khi đứng riêng lẻ.",
-        "Dữ liệu được tổ chức theo cách có ý nghĩa đối với người dùng trong một bối cảnh nhất định.",
-        "Sự thấu hiểu về thông tin có được qua học hỏi.",
-        "Kết luận cuối cùng được đưa ra sau khi xem xét kiến thức."
+        "Dữ liệu được tổ chức có ý nghĩa với người dùng trong một bối cảnh nhất định.",
+        "Sự thấu hiểu hoặc am tường về thông tin mà con người có được qua học hỏi.",
+        "Kết luận cuối cùng được đưa ra sau khi xem xét và cân nhắc kỹ lưỡng."
       ],
       "answer": 1,
       "explanation": "Dữ liệu là các con số, sự kiện thô. Khi được tổ chức có ý nghĩa và đặt trong bối cảnh phù hợp, dữ liệu trở thành thông tin. Còn kiến thức là sự thấu hiểu thông tin qua học hỏi, và quyết định là kết luận sau khi xem xét kiến thức."
@@ -59,10 +59,10 @@
       "type": "single",
       "prompt": "Walmart muốn đánh giá phản ứng của khách hàng với Apple Watch Series 7 trong bảy ngày đầu mở bán. Toàn bộ các đánh giá cá nhân trên Walmart.com là dữ liệu; việc các nhà phân tích tổng hợp danh sách những từ thường được dùng để mô tả chiếc đồng hồ (như “amazing”, “fun”, “complicated”…) minh họa cho việc chuyển hóa nào?",
       "options": [
-        "Từ kiến thức sang quyết định cuối cùng.",
-        "Từ thông tin quay ngược trở lại dữ liệu thô.",
-        "Từ quyết định sang bối cảnh.",
-        "Từ dữ liệu thành thông tin."
+        "Chuyển từ kiến thức đã học sang quyết định kinh doanh cuối cùng.",
+        "Chuyển từ thông tin quay ngược trở lại thành dữ liệu thô ban đầu.",
+        "Chuyển từ quyết định kinh doanh sang việc xác định bối cảnh dữ liệu.",
+        "Chuyển từ dữ liệu thô thành thông tin có ý nghĩa trong bối cảnh."
       ],
       "answer": 3,
       "explanation": "Các đánh giá riêng lẻ là dữ liệu. Khi được tổng hợp, sắp xếp, đếm tần suất và gắn với bối cảnh (bảy ngày sau khi ra mắt), chúng trở thành thông tin giúp Walmart hiểu phản ứng của khách hàng."
@@ -91,10 +91,10 @@
       "type": "single",
       "prompt": "Trong chuỗi giá trị thông tin, “bối cảnh” (context) là gì?",
       "options": [
-        "Một loại cơ sở dữ liệu dùng để lưu trữ các sự kiện thô.",
+        "Một loại cơ sở dữ liệu chuyên lưu trữ các sự kiện thô của doanh nghiệp.",
         "Một báo cáo động được cập nhật liên tục theo thời gian thực.",
-        "Hoàn cảnh, sự kiện, phát biểu hoặc tình huống mà ở đó dữ liệu có thể được hiểu và đánh giá đầy đủ hơn.",
-        "Phần mềm dùng để trực quan hóa dữ liệu thành biểu đồ."
+        "Hoàn cảnh, sự kiện hoặc tình huống giúp dữ liệu được hiểu và đánh giá đầy đủ.",
+        "Một công cụ phần mềm dùng để trực quan hóa dữ liệu thành biểu đồ."
       ],
       "answer": 2,
       "explanation": "Bối cảnh là hoàn cảnh, sự kiện, phát biểu hoặc tình huống giúp giải thích dữ liệu. Ví dụ, cùng một dữ liệu nhưng đặt trong bối cảnh “bảy ngày đầu sau khi Apple Watch Series 7 ra mắt” mới trở nên có ý nghĩa với Walmart."
@@ -107,9 +107,9 @@
       "type": "single",
       "prompt": "Trong mini case Tide PODS, sau khi phân tích các bài đăng mạng xã hội, P&G nhận ra người dùng phàn nàn về hộp nhựa lớn vì tác động môi trường và quyết định bán Tide PODS với bao bì thân thiện hơn. Theo chuỗi giá trị thông tin, “việc nhận ra người tiêu dùng quan tâm đến bao bì thân thiện với môi trường” là ví dụ của:",
       "options": [
-        "Dữ liệu thô.",
+        "Dữ liệu thô (raw data).",
         "Kiến thức (knowledge).",
-        "Bối cảnh.",
+        "Thông tin (information).",
         "Quyết định (decision)."
       ],
       "answer": 1,
@@ -123,10 +123,10 @@
       "type": "single",
       "prompt": "“Tư duy phân tích” (analytics mindset) theo giáo trình đòi hỏi điều gì?",
       "options": [
-        "Chỉ cần thành thạo phần mềm thống kê chuyên sâu.",
-        "Khả năng ghi nhớ toàn bộ dữ liệu của công ty mà không cần công cụ hỗ trợ.",
-        "Chỉ tập trung vào việc thu thập thật nhiều dữ liệu, không cần đặt câu hỏi.",
-        "Sự sẵn sàng và khả năng xác định câu hỏi kinh doanh cần giải quyết, tìm và trích xuất dữ liệu thích hợp, phân tích dữ liệu và báo cáo kết quả cho người ra quyết định."
+        "Thành thạo phần mềm thống kê chuyên sâu và thuật toán học máy.",
+        "Ghi nhớ toàn bộ dữ liệu của doanh nghiệp mà không cần công cụ.",
+        "Thu thập thật nhiều dữ liệu mà không cần đặt câu hỏi kinh doanh.",
+        "Xác định câu hỏi, tìm và phân tích dữ liệu phù hợp rồi báo cáo kết quả."
       ],
       "answer": 3,
       "explanation": "Tư duy phân tích gồm bốn năng lực nối tiếp: xác định câu hỏi kinh doanh → tìm và trích xuất dữ liệu phù hợp → phân tích dữ liệu → báo cáo kết quả cho người ra quyết định."
@@ -139,10 +139,10 @@
       "type": "single",
       "prompt": "Theo giáo trình, lượng dữ liệu khổng lồ và tăng nhanh có thể gây ra tác động tiêu cực nào cho nhà phân tích kinh doanh?",
       "options": [
-        "Quá tải dữ liệu (data overload) — dữ liệu quá nhiều khiến việc tổng hợp và diễn giải đúng đắn bị cản trở.",
-        "Dữ liệu tự động được tổng hợp và diễn giải chính xác mà không cần nhà phân tích.",
+        "Quá tải dữ liệu khiến việc tổng hợp và diễn giải đúng đắn bị cản trở.",
+        "Dữ liệu được tự động tổng hợp chính xác mà không cần nhà phân tích.",
         "Doanh nghiệp không còn nhu cầu tuyển dụng nhà phân tích kinh doanh.",
-        "Mọi quyết định kinh doanh đều trở nên chắc chắn, không còn yếu tố bất định."
+        "Nhà phân tích kinh doanh được giảm bớt khối lượng công việc tổng hợp dữ liệu."
       ],
       "answer": 0,
       "explanation": "Dữ liệu dồi dào vừa giúp ích vừa cản trở: quá nhiều dữ liệu có thể dẫn đến quá tải dữ liệu (data overload), ngăn nhà phân tích tổng hợp và diễn giải dữ liệu đúng đắn. Vì vậy tư duy phân tích ngày càng quan trọng."
@@ -155,10 +155,10 @@
       "type": "single",
       "prompt": "Vì sao nhà phân tích kinh doanh có vị trí độc nhất để thực hiện phân tích cho tổ chức?",
       "options": [
-        "Vì họ là người duy nhất được phép truy cập dữ liệu của công ty.",
-        "Vì họ giỏi toán thống kê nâng cao hơn nhà khoa học dữ liệu.",
-        "Vì họ chỉ làm việc với dữ liệu có cấu trúc trong bảng tính.",
-        "Vì họ thường hiểu cả (1) những câu hỏi mà doanh nghiệp và người ra quyết định đang đặt ra lẫn (2) bản chất và chất lượng dữ liệu của doanh nghiệp."
+        "Họ được cấp quyền truy cập toàn bộ dữ liệu nội bộ của doanh nghiệp.",
+        "Họ giỏi toán thống kê nâng cao hơn cả nhà khoa học dữ liệu trong công ty.",
+        "Họ làm việc chủ yếu với dữ liệu có cấu trúc trong bảng tính Excel.",
+        "Họ hiểu cả câu hỏi của người ra quyết định lẫn bản chất, chất lượng dữ liệu."
       ],
       "answer": 3,
       "explanation": "Nhà phân tích kinh doanh nắm được cả nhu cầu thông tin của người ra quyết định và đặc điểm, chất lượng dữ liệu của doanh nghiệp — nhờ đó họ xác định đúng câu hỏi, đúng dữ liệu và cách phân tích phù hợp."
@@ -171,10 +171,10 @@
       "type": "single",
       "prompt": "Nhà phân tích kinh doanh thường đóng vai trò gì giữa nhà khoa học dữ liệu và người ra quyết định?",
       "options": [
-        "Người thay thế hoàn toàn nhà khoa học dữ liệu trong việc xây dựng thuật toán.",
-        "Người quản lý trực tiếp ngân sách của bộ phận dữ liệu.",
-        "Người phiên dịch (translator) / liên lạc viên (liaison), chuyển ngôn ngữ kỹ thuật của nhà khoa học dữ liệu thành ngôn ngữ thông thường cho người ra quyết định.",
-        "Người chỉ ghi chép biên bản các cuộc họp quản lý."
+        "Thay thế nhà khoa học dữ liệu trong việc xây dựng thuật toán và mô hình.",
+        "Quản lý trực tiếp ngân sách và nhân sự của bộ phận phân tích dữ liệu.",
+        "Phiên dịch kết quả kỹ thuật thành ngôn ngữ dễ hiểu cho người ra quyết định.",
+        "Ghi chép biên bản các cuộc họp quản lý và lưu trữ hồ sơ dữ liệu."
       ],
       "answer": 2,
       "explanation": "Vai trò cốt lõi của nhà phân tích kinh doanh là cầu nối: hiểu cả người ra quyết định và nhà khoa học dữ liệu, rồi “phiên dịch” các kết quả kỹ thuật thành ngôn ngữ dễ hiểu để hỗ trợ ra quyết định."
@@ -187,10 +187,10 @@
       "type": "single",
       "prompt": "Điểm khác biệt cốt lõi giữa nhà khoa học dữ liệu (data scientist) và nhà phân tích kinh doanh (business analyst) theo giáo trình là gì?",
       "options": [
-        "Nhà khoa học dữ liệu là chuyên gia dữ liệu biết thao tác và kiểm định dữ liệu về mặt thống kê; nhà phân tích kinh doanh thường đóng vai trò trung gian, phiên dịch giữa họ và người ra quyết định.",
-        "Nhà khoa học dữ liệu chỉ tập trung vào tiếp thị, còn nhà phân tích kinh doanh chỉ tập trung vào kế toán.",
-        "Nhà khoa học dữ liệu không bao giờ làm việc với dữ liệu; nhà phân tích kinh doanh làm việc với mọi loại dữ liệu.",
-        "Nhà phân tích kinh doanh chỉ sử dụng Excel, còn nhà khoa học dữ liệu chỉ sử dụng Python."
+        "Nhà khoa học dữ liệu kiểm định thống kê; nhà phân tích kinh doanh làm cầu nối phiên dịch.",
+        "Nhà khoa học dữ liệu phụ trách tiếp thị; nhà phân tích kinh doanh phụ trách kế toán.",
+        "Nhà khoa học dữ liệu chuyên về dữ liệu phi cấu trúc; nhà phân tích chuyên về bảng tính.",
+        "Nhà phân tích kinh doanh sử dụng Excel; nhà khoa học dữ liệu sử dụng Python."
       ],
       "answer": 0,
       "explanation": "Nhà phân tích kinh doanh hiểu các quyết định quản lý phải đưa ra, quen với đặc điểm dữ liệu, có kiến thức làm việc về chất lượng dữ liệu, công cụ thống kê và lập trình; họ thường không thành thạo các phương pháp thống kê toán học nâng cao bằng nhà khoa học dữ liệu nên đóng vai trò cầu nối."
@@ -236,9 +236,9 @@
       "prompt": "KPMG dùng phân tích kinh doanh để đánh giá các công ty mà họ kiểm toán nhằm tìm sai sót, gian lận, đồng thời đánh giá các khoản khấu trừ thuế tiềm năng để giảm số thuế phải nộp. Đây là ví dụ của:",
       "options": [
         "Phân tích kế toán (accounting analytics).",
-        "Phân tích tiếp thị.",
-        "Phân tích vận hành.",
-        "Phân tích thích ứng/tự chủ."
+        "Phân tích tiếp thị (marketing analytics).",
+        "Phân tích vận hành (operations analytics).",
+        "Phân tích thích ứng/tự chủ (adaptive analytics)."
       ],
       "answer": 0,
       "explanation": "Phân tích kế toán đánh giá kết quả tài chính và giải quyết các câu hỏi trong kế toán tài chính, kế toán quản trị, kiểm toán và thuế — ví dụ phát hiện gian lận khi kiểm toán hoặc hoạch định thuế."
@@ -251,10 +251,10 @@
       "type": "single",
       "prompt": "Khía cạnh được xem là quan trọng nhất của phân tích tiếp thị (marketing analytics) theo giáo trình là gì?",
       "options": [
-        "Ghi nhận toàn bộ giao dịch kế toán của công ty.",
-        "Tối ưu hóa tuyến đường vận chuyển hàng hóa.",
-        "Đánh giá rủi ro của các khoản đầu tư tài chính.",
-        "Cung cấp cái nhìn sâu sắc về sở thích và xu hướng của khách hàng."
+        "Ghi nhận đầy đủ các giao dịch kế toán phát sinh của doanh nghiệp.",
+        "Tối ưu hóa tuyến đường vận chuyển và tồn kho của doanh nghiệp.",
+        "Đánh giá rủi ro của các khoản đầu tư tài chính dài hạn.",
+        "Thấu hiểu sở thích và xu hướng của khách hàng mục tiêu."
       ],
       "answer": 3,
       "explanation": "Phân tích tiếp thị sử dụng phân tích kinh doanh để đo lường và cải thiện kết quả tiếp thị; khía cạnh quan trọng nhất là cung cấp hiểu biết về sở thích và xu hướng của khách hàng (ví dụ Amazon quyết định bán gì, quảng bá gì, định giá bao nhiêu)."
@@ -265,15 +265,15 @@
       "lo": "LO.1.1.1",
       "difficulty": "medium",
       "type": "single",
-      "prompt": "Theo EY, người có tư duy phân tích có khả năng thực hiện những việc nào sau đây? Chọn phương án ĐẦY ĐỦ nhất.",
+      "prompt": "Theo EY, một trong những khả năng của người có tư duy phân tích là gì?",
       "options": [
-        "Đặt câu hỏi đúng; trích xuất, chuyển đổi và nạp dữ liệu liên quan; áp dụng kỹ thuật phân tích phù hợp; diễn giải và chia sẻ kết quả với các bên liên quan.",
-        "Chỉ đặt câu hỏi và giao toàn bộ phần còn lại cho phòng IT.",
-        "Xây dựng mô hình học sâu, huấn luyện mạng nơ-ron và triển khai hệ thống AI.",
-        "Ghi nhớ các định lý thống kê và trình bày bằng thuật ngữ kỹ thuật càng phức tạp càng tốt."
+        "Áp dụng kỹ thuật phân tích phù hợp và diễn giải, chia sẻ kết quả.",
+        "Xây dựng mô hình học sâu và huấn luyện mạng nơ-ron nhân tạo.",
+        "Quản trị cơ sở dữ liệu quan hệ và vận hành máy chủ của doanh nghiệp.",
+        "Thiết kế giao diện website và tối ưu hóa công cụ tìm kiếm."
       ],
       "answer": 0,
-      "explanation": "Bốn năng lực của tư duy phân tích theo EY: (1) đặt câu hỏi đúng; (2) trích xuất, chuyển đổi và nạp dữ liệu liên quan; (3) áp dụng các kỹ thuật phân tích kinh doanh phù hợp; (4) diễn giải và chia sẻ kết quả với các bên liên quan. Bốn năng lực này tương ứng 1-1 với bốn bước của SOAR."
+      "explanation": "Bốn năng lực của tư duy phân tích theo EY: (1) đặt câu hỏi đúng; (2) trích xuất, chuyển đổi và nạp dữ liệu liên quan; (3) áp dụng các kỹ thuật phân tích kinh doanh phù hợp; (4) diễn giải và chia sẻ kết quả với các bên liên quan. Bốn năng lực này tương ứng 1-1 với bốn bước của SOAR. Các phương án còn lại là kỹ năng công nghệ thông tin, không nằm trong bốn năng lực EY nêu ra."
     },
     {
       "id": "c01-18",
@@ -299,10 +299,10 @@
       "type": "single",
       "prompt": "Vì sao mô hình phân tích SOAR được xem là có tính đệ quy (recursive)?",
       "options": [
-        "Vì mỗi bước chỉ được thực hiện đúng một lần trong toàn bộ dự án.",
-        "Vì bước Phân tích dữ liệu luôn phải làm trước bước Xác định câu hỏi.",
-        "Vì câu trả lời cho một câu hỏi dẫn đến những câu hỏi mới; nhóm kinh doanh thường lặp lại chu trình để thu hẹp câu hỏi, bổ sung dữ liệu, phân tích thêm và tinh chỉnh kết quả.",
-        "Vì mô hình SOAR chỉ áp dụng cho các bài toán lập trình đệ quy."
+        "Mỗi bước được thực hiện một lần rồi kết thúc ở bước báo cáo.",
+        "Bước phân tích dữ liệu được thực hiện trước khi xác định câu hỏi.",
+        "Câu trả lời mở ra câu hỏi mới; chu trình lặp lại để tinh chỉnh dần.",
+        "Mô hình được thiết kế riêng cho các bài toán lập trình đệ quy."
       ],
       "answer": 2,
       "explanation": "SOAR mang tính tuần hoàn/đệ quy: sau một vòng, nhà phân tích và người ra quyết định hiểu biết hơn, đặt câu hỏi sâu sắc hơn, thu thập dữ liệu mới, phân tích bổ sung và tinh chỉnh báo cáo — như bóc từng lớp hành."
@@ -328,19 +328,16 @@
       "topic": "1.5 Mô hình phân tích SOAR",
       "lo": "LO.1.1.1",
       "difficulty": "medium",
-      "type": "multi",
-      "prompt": "Những hoạt động nào sau đây thuộc bước “Thu thập dữ liệu” (Obtain the data) trong mô hình SOAR? (Chọn tất cả đáp án đúng)",
+      "type": "single",
+      "prompt": "Hoạt động nào sau đây thuộc bước Thu thập dữ liệu (Obtain the data) trong mô hình SOAR?",
       "options": [
-        "Xác định các nguồn dữ liệu phù hợp và đánh giá dữ liệu có liên quan, đáng tin cậy không.",
-        "Chạy kiểm định t để so sánh doanh số trung bình giữa hai nhóm cửa hàng.",
-        "Kiểm tra dữ liệu có bị lỗi, thiếu nhiều giá trị hoặc cần điều chỉnh trước khi phân tích không.",
-        "Quyết định nên trình bày kết quả bằng báo cáo văn bản, biểu đồ hay kết hợp cả hai."
+        "Đánh giá dữ liệu liên quan, tin cậy và kiểm tra lỗi, giá trị thiếu.",
+        "Chạy kiểm định t so sánh doanh số trung bình hai nhóm cửa hàng.",
+        "Soạn báo cáo tóm tắt kết quả kèm biểu đồ để gửi ban giám đốc.",
+        "Đặt câu hỏi kinh doanh cụ thể có thể trả lời được bằng dữ liệu."
       ],
-      "answer": [
-        0,
-        2
-      ],
-      "explanation": "Obtain the data bao gồm tìm nguồn dữ liệu, thu thập và đánh giá chất lượng dữ liệu (liên quan, tin cậy, lỗi, thiếu giá trị, thiên vị, đạo đức...). Kiểm định thống kê thuộc bước Analyze; lựa chọn hình thức báo cáo thuộc bước Report."
+      "answer": 0,
+      "explanation": "Obtain the data gồm tìm nguồn dữ liệu, thu thập và đánh giá chất lượng dữ liệu (liên quan, tin cậy, lỗi, thiếu giá trị, thiên vị, đạo đức...). Chạy kiểm định thống kê thuộc bước Analyze; soạn báo cáo thuộc bước Report; đặt câu hỏi thuộc bước Specify."
     },
     {
       "id": "c01-22",
@@ -366,10 +363,10 @@
       "type": "single",
       "prompt": "Vì sao bước “Xác định câu hỏi” (Specify the question) lại quan trọng?",
       "options": [
-        "Vì câu hỏi càng rộng càng tốt, không cần thu hẹp phạm vi.",
-        "Vì chỉ cần xác định câu hỏi là có thể bỏ qua bước thu thập dữ liệu.",
-        "Vì câu hỏi kinh doanh không bao giờ thay đổi trong suốt dự án.",
-        "Vì ban quản lý và nhà phân tích xác định câu hỏi càng cẩn thận thì càng dễ thu thập, sử dụng đúng dữ liệu và thực hiện đúng loại phân tích cần thiết."
+        "Vì câu hỏi càng rộng thì càng dễ thu thập đầy đủ dữ liệu.",
+        "Vì bước thu thập dữ liệu sẽ không cần thiết sau khi có câu hỏi.",
+        "Vì câu hỏi kinh doanh thường cố định, ít thay đổi trong dự án.",
+        "Vì câu hỏi rõ giúp chọn đúng dữ liệu và đúng loại phân tích."
       ],
       "answer": 3,
       "explanation": "Câu hỏi định hướng toàn bộ quy trình. Xác định câu hỏi cẩn thận giúp chọn đúng dữ liệu và đúng loại phân tích. Ngược lại, nếu không có dữ liệu phù hợp để trả lời thì câu hỏi sẽ không bao giờ được giải đáp."
@@ -382,10 +379,10 @@
       "type": "single",
       "prompt": "Theo hướng dẫn thu hẹp câu hỏi trong chương 1, câu hỏi nào được xem là cụ thể và dễ trả lời hơn?",
       "options": [
-        "“Làm sao để tăng doanh số bán hàng?”",
-        "“Công ty có nên trở thành doanh nghiệp số?”",
-        "“Làm thế nào để bán nhiều sản phẩm Pepsi hơn qua máy bán hàng tự động tại Fayetteville, Arkansas?”",
-        "“Làm thế nào để công ty phát triển bền vững mãi mãi?”"
+        "“Làm sao để tăng doanh số bán hàng của toàn công ty trong năm nay?”",
+        "“Công ty có nên chuyển đổi số toàn diện trong giai đoạn tới không?”",
+        "“Làm thế nào để bán nhiều Pepsi hơn qua máy bán hàng tự động ở Fayetteville?”",
+        "“Làm thế nào để công ty mở rộng thị phần sang nhiều quốc gia mới?”"
       ],
       "answer": 2,
       "explanation": "Câu hỏi rộng như “Làm sao để tăng doanh số?” rất khó trả lời. Thu hẹp phạm vi (sản phẩm Pepsi, kênh máy bán hàng tự động, địa bàn Fayetteville) giúp tập trung vào câu hỏi cụ thể, dễ tìm dữ liệu, phân tích và trả lời hơn."
@@ -398,10 +395,10 @@
       "type": "single",
       "prompt": "“Dữ liệu liên quan” (relevant data) và “dữ liệu tin cậy” (reliable data) khác nhau như thế nào?",
       "options": [
-        "Dữ liệu liên quan được kết nối trực tiếp hoặc chặt chẽ với câu hỏi đang xem xét; dữ liệu tin cậy phản ánh sự thật hoặc thực tế với ít hoặc không có thiên vị.",
-        "Dữ liệu liên quan là dữ liệu số; dữ liệu tin cậy là dữ liệu văn bản.",
-        "Dữ liệu liên quan luôn đúng; dữ liệu tin cậy chỉ cần đúng chủ đề.",
-        "Dữ liệu liên quan do bên thứ ba cung cấp; dữ liệu tin cậy do công ty tự tạo."
+        "Liên quan gắn trực tiếp với câu hỏi; tin cậy phản ánh sự thật, ít thiên vị.",
+        "Liên quan là dữ liệu nội bộ; tin cậy là dữ liệu mua từ bên ngoài.",
+        "Liên quan phản ánh sự thật; tin cậy gắn trực tiếp với câu hỏi.",
+        "Liên quan do bên thứ ba cung cấp; tin cậy do công ty tự thu thập."
       ],
       "answer": 0,
       "explanation": "Nhà phân tích lý tưởng nhất là dùng dữ liệu vừa liên quan vừa tin cậy. Liên quan = gắn với câu hỏi; tin cậy = phản ánh sự thật, không thiên vị. Một thành phần quan trọng của dữ liệu tin cậy là tính toàn vẹn dữ liệu (chính xác, hợp lệ, nhất quán)."
@@ -414,10 +411,10 @@
       "type": "single",
       "prompt": "“Tính toàn vẹn dữ liệu” (data integrity) là sự kết hợp của ba yếu tố nào?",
       "options": [
-        "Khối lượng, tốc độ và tính đa dạng của dữ liệu.",
-        "Tính bảo mật, tính riêng tư và tính sẵn sàng.",
-        "Tính chính xác (accuracy), tính hợp lệ (validity) và tính nhất quán (consistency).",
-        "Số lượng bản ghi, số lượng cột và số lượng bảng."
+        "Khối lượng lớn, tốc độ nhanh và tính đa dạng của dữ liệu doanh nghiệp.",
+        "Tính bảo mật, tính riêng tư và khả năng sẵn sàng truy cập dữ liệu.",
+        "Tính chính xác, tính hợp lệ và tính nhất quán của dữ liệu theo thời gian.",
+        "Số lượng bản ghi, số lượng cột và số lượng bảng trong cơ sở dữ liệu."
       ],
       "answer": 2,
       "explanation": "Data integrity = sự kết hợp của tính chính xác (accuracy), tính hợp lệ (validity) và tính nhất quán (consistency) của dữ liệu được lưu trữ và sử dụng theo thời gian."
@@ -430,10 +427,10 @@
       "type": "single",
       "prompt": "Trong mini case Hershey, điều gì đã khiến công ty mất khoảng 150 triệu USD doanh thu kẹo Halloween?",
       "options": [
-        "Công ty không có bất kỳ dữ liệu nào về hàng tồn kho.",
-        "Nhà phân tích kinh doanh đã xóa toàn bộ cơ sở dữ liệu khách hàng.",
-        "Hershey không sử dụng mạng xã hội để dự báo xu hướng.",
-        "Việc triển khai hệ thống thông tin mới bị lỗi khiến dữ liệu hàng tồn kho không còn đáng tin cậy, công ty không giao đúng số lượng và đúng loại kẹo đến nơi cần thiết."
+        "Công ty không thu thập được dữ liệu nào về hàng tồn kho.",
+        "Nhà phân tích xóa nhầm cơ sở dữ liệu khách hàng trước mùa Halloween.",
+        "Hershey không dùng mạng xã hội để dự báo xu hướng tiêu dùng kẹo.",
+        "Hệ thống thông tin mới bị lỗi khiến dữ liệu tồn kho thiếu tin cậy."
       ],
       "answer": 3,
       "explanation": "Hershey gặp sự cố hệ thống khiến dữ liệu về hàng tồn kho thiếu chính xác; họ không thể giao đúng số lượng kẹo cho nhà bán buôn, nhà bán lẻ và khách hàng. Bài học: dữ liệu không đáng tin cậy ảnh hưởng trực tiếp đến vận hành và lợi nhuận."
@@ -478,10 +475,10 @@
       "type": "single",
       "prompt": "Câu hỏi “Cơ hội một công ty nào đó sẽ phá sản là bao nhiêu?” thuộc loại phân tích nào?",
       "options": [
-        "Mô tả.",
-        "Chẩn đoán.",
-        "Dự đoán (predictive analytics).",
-        "Đề xuất."
+        "Phân tích mô tả (descriptive analytics).",
+        "Phân tích chẩn đoán (diagnostic analytics).",
+        "Phân tích dự đoán (predictive analytics).",
+        "Phân tích đề xuất (prescriptive analytics)."
       ],
       "answer": 2,
       "explanation": "Câu hỏi về xác suất một sự kiện xảy ra trong tương lai (“Xác suất điều gì đó xảy ra là bao nhiêu?”) thuộc phân tích dự đoán."
@@ -494,10 +491,10 @@
       "type": "single",
       "prompt": "Câu hỏi “Chúng ta nên thuê trụ sở chính theo hợp đồng ngắn hạn hay dài hạn?” thuộc loại phân tích nào?",
       "options": [
-        "Mô tả.",
-        "Dự đoán.",
-        "Đề xuất (prescriptive analytics).",
-        "Chẩn đoán."
+        "Phân tích mô tả.",
+        "Phân tích dự đoán.",
+        "Phân tích đề xuất.",
+        "Phân tích chẩn đoán."
       ],
       "answer": 2,
       "explanation": "“Chúng ta nên làm gì dựa trên những gì kỳ vọng sẽ xảy ra?” và tối ưu hóa quyết định dựa trên ràng buộc là câu hỏi của phân tích đề xuất."
@@ -507,38 +504,32 @@
       "topic": "1.5 Mô hình phân tích SOAR",
       "lo": "LO.1.1.1",
       "difficulty": "medium",
-      "type": "multi",
-      "prompt": "Những câu hỏi nào sau đây thuộc phân tích chẩn đoán (diagnostic analytics)? (Chọn tất cả đáp án đúng)",
+      "type": "single",
+      "prompt": "Câu hỏi nào sau đây là ví dụ của phân tích chẩn đoán (diagnostic analytics)?",
       "options": [
-        "Nhu cầu đối với chiếc điện thoại thông minh mới vào năm tới sẽ là bao nhiêu?",
-        "Tại sao tổng thời gian vận chuyển lại tăng trong quý này so với quý trước?",
-        "Chiến dịch tiếp thị của chúng ta đã tạo ra bao nhiêu khách hàng tiềm năng trong quý trước?",
-        "Tại sao chi phí nhân công năm ngoái lại tăng vượt mức dự kiến?"
+        "Tại sao tổng thời gian vận chuyển quý này lại tăng so với quý trước?",
+        "Nhu cầu đối với mẫu điện thoại thông minh mới vào năm tới sẽ là bao nhiêu?",
+        "Chiến dịch tiếp thị quý trước đã tạo ra bao nhiêu khách hàng tiềm năng?",
+        "Mức giá đăng ký nào giúp tối ưu hóa doanh thu của dịch vụ Netflix?"
       ],
-      "answer": [
-        1,
-        3
-      ],
-      "explanation": "Câu B và D hỏi “Tại sao?” — phân tích chẩn đoán. Câu A hỏi về tương lai — phân tích dự đoán. Câu C hỏi “Điều gì đã xảy ra?” — phân tích mô tả."
+      "answer": 0,
+      "explanation": "Phân tích chẩn đoán hỏi “Tại sao điều đó xảy ra?”. Nhu cầu điện thoại năm tới thuộc phân tích dự đoán; số khách hàng tiềm năng quý trước thuộc phân tích mô tả; giá đăng ký tối ưu doanh thu thuộc phân tích đề xuất."
     },
     {
       "id": "c01-33",
       "topic": "1.5 Mô hình phân tích SOAR",
       "lo": "LO.1.1.1",
       "difficulty": "medium",
-      "type": "multi",
-      "prompt": "Những câu hỏi nào sau đây thuộc phân tích đề xuất (prescriptive analytics)? (Chọn tất cả đáp án đúng)",
+      "type": "single",
+      "prompt": "Câu hỏi nào sau đây thuộc phân tích đề xuất (prescriptive analytics)?",
       "options": [
-        "Giá đăng ký hàng tháng nào tối ưu hóa doanh thu cho Netflix?",
+        "Giá đăng ký hàng tháng nào giúp tối ưu hóa doanh thu của Netflix?",
         "Độ tuổi trung bình của khách hàng chúng ta vào năm ngoái là bao nhiêu?",
-        "Làm thế nào để tối đa hóa doanh thu (hoặc tối thiểu hóa chi phí) nếu chính phủ các nước tăng thuế xuất nhập khẩu?",
-        "Chúng ta có khả năng bị IRS (Sở Thuế vụ Hoa Kỳ) kiểm toán không?"
+        "Khả năng chúng ta bị cơ quan thuế IRS kiểm toán là bao nhiêu?",
+        "Tại sao chi phí nhân công năm ngoái lại tăng vượt mức dự kiến?"
       ],
-      "answer": [
-        0,
-        2
-      ],
-      "explanation": "Câu A và C hỏi nên làm gì / tối ưu hóa kết quả ra sao → phân tích đề xuất. Câu B là mô tả; câu D là dự đoán xác suất."
+      "answer": 0,
+      "explanation": "Câu hỏi về giá đăng ký tối ưu hóa doanh thu hỏi nên làm gì để tối ưu kết quả → phân tích đề xuất. Độ tuổi trung bình khách hàng năm ngoái là phân tích mô tả; xác suất bị IRS kiểm toán là phân tích dự đoán; lý do chi phí nhân công tăng vượt dự kiến là phân tích chẩn đoán."
     },
     {
       "id": "c01-34",
@@ -548,10 +539,10 @@
       "type": "single",
       "prompt": "“Làm sao để học hỏi liên tục qua trí tuệ nhân tạo (AI)?” và “Chúng ta có thể học hỏi từ các sự kiện quá khứ và hiện tại bằng cách học thích ứng không?” là câu hỏi của loại phân tích nào?",
       "options": [
-        "Phân tích mô tả.",
-        "Phân tích dự đoán.",
-        "Phân tích đề xuất.",
-        "Phân tích thích ứng/tự chủ (adaptive/autonomous analytics)."
+        "Phân tích mô tả (descriptive analytics).",
+        "Phân tích dự đoán (predictive analytics).",
+        "Phân tích đề xuất (prescriptive analytics).",
+        "Phân tích thích ứng/tự chủ (adaptive analytics)."
       ],
       "answer": 3,
       "explanation": "Phân tích thích ứng/tự chủ dùng AI và học thích ứng để liên tục học hỏi từ dữ liệu, tự điều chỉnh và cập nhật quyết định."
@@ -564,10 +555,10 @@
       "type": "single",
       "prompt": "Trong mô hình thăng tiến phân tích, kỹ năng “tuệ kiến” (rightsight) gắn với phân tích thích ứng/tự chủ được mô tả là gì?",
       "options": [
-        "Học cách đặt đúng câu hỏi cho dữ liệu của bạn, vào đúng thời điểm, ở đúng nơi, cho đúng đối tượng (hoặc sự kiện), trong đúng bối cảnh để thông tin và kiến thức hữu ích đến đúng người, đúng định dạng, đúng thời điểm.",
-        "Khả năng nhìn lại các báo cáo lịch sử để biết điều gì đã xảy ra.",
-        "Khả năng dự báo chính xác mọi sự kiện tương lai mà không cần dữ liệu.",
-        "Khả năng thay thế hoàn toàn con người trong mọi quyết định kinh doanh."
+        "Đặt đúng câu hỏi cho dữ liệu, đúng thời điểm, nơi, người và bối cảnh.",
+        "Nhìn lại báo cáo lịch sử để biết điều gì đã xảy ra trong quá khứ.",
+        "Dự báo các sự kiện tương lai dựa trên dữ liệu lịch sử của doanh nghiệp.",
+        "Thay thế con người trong việc đưa ra quyết định kinh doanh chiến lược."
       ],
       "answer": 0,
       "explanation": "Hindsight (hồi kiến) gắn với mô tả; insight (nội kiến) gắn với chẩn đoán; foresight (viễn kiến) gắn với dự đoán/đề xuất; rightsight (tuệ kiến) gắn với phân tích thích ứng/tự chủ — đặt đúng câu hỏi, đúng lúc, đúng nơi, đúng người, đúng bối cảnh và định dạng."
@@ -580,10 +571,10 @@
       "type": "single",
       "prompt": "Sự khác biệt giữa báo cáo tĩnh (static report) và báo cáo động (dynamic report) là gì?",
       "options": [
-        "Báo cáo tĩnh luôn chứa biểu đồ, còn báo cáo động chỉ chứa văn bản.",
-        "Báo cáo tĩnh chỉ dành cho CEO, còn báo cáo động chỉ dành cho nhân viên kế toán.",
-        "Báo cáo tĩnh được tạo một lần và không cập nhật; báo cáo động được cập nhật liên tục theo thời gian thực, thường được truyền tải qua bảng điều khiển (dashboard).",
-        "Báo cáo tĩnh do máy tính tạo ra, còn báo cáo động do con người viết tay."
+        "Báo cáo tĩnh chứa biểu đồ; báo cáo động chứa văn bản và bảng số liệu.",
+        "Báo cáo tĩnh dành cho CEO; báo cáo động dành cho nhân viên nghiệp vụ.",
+        "Báo cáo tĩnh tạo một lần; báo cáo động cập nhật liên tục qua bảng điều khiển.",
+        "Báo cáo tĩnh do máy tính lập; báo cáo động do con người viết tay."
       ],
       "answer": 2,
       "explanation": "Báo cáo tĩnh (static report) là báo cáo một lần, không được cập nhật. Báo cáo động (dynamic report) được cập nhật liên tục theo thời gian thực, ví dụ thông qua dashboard — bản tóm tắt trực quan các chỉ số công ty theo dõi liên tục."
@@ -597,9 +588,9 @@
       "prompt": "Theo giáo trình, bảng điều khiển (dashboard) là gì?",
       "options": [
         "Một bảng tính Excel chứa toàn bộ dữ liệu thô của doanh nghiệp.",
-        "Bản tóm tắt trực quan về các chỉ số đo lường khác nhau mà công ty theo dõi liên tục.",
+        "Bản tóm tắt trực quan các thước đo công ty theo dõi liên tục.",
         "Một loại cơ sở dữ liệu quan hệ dùng để lưu trữ giao dịch.",
-        "Một mô hình thống kê dùng để kiểm định giả thuyết."
+        "Một mô hình thống kê dùng để kiểm định giả thuyết nghiên cứu."
       ],
       "answer": 1,
       "explanation": "Dashboard là bản tóm tắt trực quan về các chỉ số đo lường khác nhau mà công ty theo dõi liên tục, giúp truyền tải báo cáo động theo thời gian thực."
@@ -612,10 +603,10 @@
       "type": "single",
       "prompt": "Hình ảnh trực quan hóa khám phá (exploratory visualization) khác hình ảnh trực quan hóa giải thích (explanatory visualization) ở điểm nào?",
       "options": [
-        "Khám phá dùng để truyền đạt kết quả đến các bên liên quan; giải thích dùng để tìm mẫu hình trong dữ liệu.",
-        "Khám phá chỉ dùng biểu đồ tròn; giải thích chỉ dùng bảng số liệu.",
-        "Cả hai hoàn toàn giống nhau, chỉ khác tên gọi.",
-        "Khám phá giúp phát hiện các mẫu hình và hiểu biết sâu sắc trong dữ liệu (thường ở bước Phân tích dữ liệu); giải thích giúp truyền đạt kết quả phân tích đến các bên liên quan (thường ở bước Báo cáo kết quả)."
+        "Khám phá truyền đạt kết quả; giải thích dùng để tìm mẫu hình dữ liệu.",
+        "Khám phá dùng biểu đồ tròn; giải thích dùng bảng số liệu tổng hợp.",
+        "Hai loại trực quan hóa tương đương về mục đích và cách sử dụng.",
+        "Khám phá tìm mẫu hình khi phân tích; giải thích truyền đạt kết quả."
       ],
       "answer": 3,
       "explanation": "Exploratory visualization phục vụ bước Phân tích dữ liệu (thăm dò, tìm mẫu hình, thường thuộc phân tích mô tả/chẩn đoán). Explanatory visualization phục vụ bước Báo cáo kết quả, giúp truyền tải phát hiện tới các bên liên quan."
@@ -628,10 +619,10 @@
       "type": "single",
       "prompt": "Nghiên cứu của Burgstahler và Dichev (1976–1994) vẽ phân phối lợi nhuận trên vốn chủ sở hữu (ROE) của các công ty niêm yết và phát hiện một sự gián đoạn bất thường ngay quanh mốc số 0 (thiếu quan sát ngay dưới 0, thừa quan sát ngay trên 0). Ví dụ này minh họa điều gì?",
       "options": [
-        "Biểu đồ tần số chứng minh chắc chắn rằng mọi công ty đều gian lận.",
-        "Trực quan hóa khám phá có thể phơi bày các điểm bất thường và gợi mở những câu hỏi mới (ví dụ về điều chỉnh lợi nhuận/earnings management) cần điều tra thêm.",
-        "ROE được tính bằng lợi nhuận ròng chia cho tổng doanh thu.",
-        "Phân tích mô tả không bao giờ dẫn đến câu hỏi chẩn đoán."
+        "Biểu đồ tần số đủ căn cứ để kết luận các công ty đang gian lận.",
+        "Trực quan hóa khám phá phơi bày bất thường và gợi ra câu hỏi mới cần điều tra.",
+        "ROE được tính bằng lợi nhuận ròng chia cho tổng doanh thu thuần của công ty.",
+        "Phân tích mô tả không tạo ra câu hỏi thuộc phân tích chẩn đoán."
       ],
       "answer": 1,
       "explanation": "Hình ảnh trực quan hóa khám phá cho thấy phần lớn phân phối có dạng chuông nhưng có sự gián đoạn quanh mốc 0. Đây là điểm bất thường gợi ra nhiều câu hỏi về động cơ và cách thức nhà quản lý điều chỉnh lợi nhuận — minh họa sức mạnh của trực quan hóa trong việc phát hiện mẫu hình. (ROE = lợi nhuận ròng / vốn chủ sở hữu.)"
@@ -661,9 +652,9 @@
       "prompt": "Loại biểu đồ nào phù hợp nhất để minh họa mối quan hệ giữa chi phí quảng cáo và doanh thu bán hàng tại Costco?",
       "options": [
         "Biểu đồ phân tán (scatterplot).",
-        "Biểu đồ tròn.",
-        "Biểu đồ tần suất.",
-        "Đồ thị đường."
+        "Biểu đồ tròn (pie chart).",
+        "Biểu đồ tần suất (histogram).",
+        "Đồ thị đường (line graph)."
       ],
       "answer": 0,
       "explanation": "Biểu đồ phân tán dùng để minh họa mối quan hệ giữa hai giá trị (ví dụ chi phí quảng cáo và doanh thu bán hàng)."
@@ -676,9 +667,9 @@
       "type": "single",
       "prompt": "Muốn biết trung bình Wayfair mất bao nhiêu ngày để hoàn tất 20.000 đơn hàng, tức là cần xem phân bố của số ngày xử lý đơn hàng, nên chọn loại biểu đồ nào?",
       "options": [
-        "Biểu đồ tròn.",
-        "Biểu đồ phân tán.",
-        "Đồ thị đường.",
+        "Biểu đồ tròn (pie chart).",
+        "Biểu đồ phân tán (scatterplot).",
+        "Đồ thị đường (line graph).",
         "Biểu đồ tần suất (histogram)."
       ],
       "answer": 3,
@@ -692,12 +683,12 @@
       "type": "single",
       "prompt": "Loại biểu đồ nào phù hợp nhất để trả lời câu hỏi “Doanh thu quảng cáo của Google đã thay đổi thế nào trong 5 năm qua?”",
       "options": [
-        "Biểu đồ tròn.",
-        "Biểu đồ phân tán.",
-        "Đồ thị đường (line graph).",
-        "Biểu đồ tần suất."
+        "Biểu đồ tần suất (histogram).",
+        "Biểu đồ tròn (pie chart).",
+        "Biểu đồ phân tán (scatterplot).",
+        "Đồ thị đường (line graph)."
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Xu hướng giá trị theo thời gian được thể hiện tốt nhất bằng đồ thị đường."
     },
     {
@@ -708,12 +699,12 @@
       "type": "single",
       "prompt": "Trong dự án Netflix Prize (2006–2009), mục tiêu của cuộc thi là gì?",
       "options": [
-        "Cải thiện hệ thống gợi ý phim CineMatch của Netflix tốt hơn ít nhất 10%, với giải thưởng 1 triệu USD.",
-        "Dự báo giá cổ phiếu Netflix trong vòng 5 năm tới.",
-        "Xây dựng hệ thống kế toán mới cho Netflix.",
-        "Tăng số lượng phim bản quyền lên gấp 10 lần."
+        "Dự báo giá cổ phiếu Netflix trong 5 năm tới để tối ưu danh mục đầu tư.",
+        "Xây dựng lại hệ thống kế toán và báo cáo tài chính cho Netflix.",
+        "Tăng số lượng phim bản quyền lên gấp 10 lần trong vòng 3 năm.",
+        "Cải thiện hệ thống gợi ý CineMatch tốt hơn ít nhất 10% để nhận 1 triệu USD."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Netflix tổ chức cuộc thi yêu cầu các thí sinh cải thiện CineMatch tốt hơn ít nhất 10% để giành 1 triệu USD. Dữ liệu gồm 100.480.507 lượt đánh giá của 480.189 người đăng ký cho 17.770 bộ phim; thuật toán thắng cuộc là BellKor’s Pragmatic Chaos."
     },
     {
@@ -724,12 +715,12 @@
       "type": "single",
       "prompt": "Theo giáo trình, AI (trí tuệ nhân tạo) được định nghĩa là gì?",
       "options": [
-        "Một phần mềm bảng tính dùng để tính trung bình, trung vị và độ lệch chuẩn.",
-        "Thuật ngữ chung chỉ các hệ thống máy tính có khả năng cảm nhận môi trường, suy nghĩ, học hỏi và hành động để phản ứng lại những gì chúng cảm nhận và các mục tiêu của chúng.",
-        "Một loại cơ sở dữ liệu quan hệ lưu trữ dữ liệu có cấu trúc.",
-        "Một báo cáo động hiển thị các chỉ số đo lường trên dashboard."
+        "Cơ sở dữ liệu quan hệ lưu trữ dữ liệu có cấu trúc của doanh nghiệp.",
+        "Báo cáo động hiển thị các thước đo trên bảng điều khiển.",
+        "Phần mềm bảng tính dùng để tính trung bình, trung vị và độ lệch chuẩn.",
+        "Hệ thống máy tính có khả năng cảm nhận, suy nghĩ, học hỏi và hành động."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "AI là thuật ngữ chung chỉ các hệ thống máy tính có khả năng cảm nhận môi trường, suy nghĩ, học hỏi và hành động để phản ứng lại những gì chúng cảm nhận và các mục tiêu của chúng; các hệ thống AI dường như bắt chước quá trình suy nghĩ của con người."
     }
   ],

@@ -13,9 +13,9 @@
       "prompt": "Bốn hệ thống thông tin kinh doanh chính cung cấp phần lớn dữ liệu cho phân tích mô tả tại một công ty là gì?",
       "options": [
         "HRMS, CRM, SCM và hệ thống lập báo cáo tài chính (FRS).",
-        "ERP, Hadoop, OLAP và blockchain.",
-        "Excel, Tableau, Power BI và Python.",
-        "CRM, Google Analytics, IoT và Twitter."
+        "ERP, Hadoop, OLAP và blockchain cho hạ tầng dữ liệu.",
+        "Excel, Tableau, Power BI và Python cho công cụ phân tích.",
+        "Salesforce, Google Analytics, IoT và Twitter cho tiếp thị số."
       ],
       "answer": 0,
       "explanation": "Bốn hệ thống thông tin kinh doanh chính cung cấp phần lớn dữ liệu cho phân tích mô tả: (1) hệ thống quản lý nguồn nhân lực (HRMS); (2) hệ thống quản lý quan hệ khách hàng (CRM); (3) hệ thống quản lý chuỗi cung ứng (SCM); (4) hệ thống lập báo cáo tài chính (FRS). Chúng có thể đứng độc lập hoặc là bộ phận của hệ thống ERP tích hợp."
@@ -45,9 +45,9 @@
       "prompt": "Báo cáo tài chính nào tổng hợp các tài sản của công ty và cách thức các tài sản đó được tài trợ tại MỘT thời điểm cụ thể?",
       "options": [
         "Báo cáo kết quả hoạt động kinh doanh (income statement).",
-        "Bảng cân đối kế toán (balance sheet).",
+        "Bảng cân đối kế toán (balance sheet) tại một thời điểm.",
         "Báo cáo lưu chuyển tiền tệ (statement of cash flows).",
-        "Báo cáo quyết toán thuế thu nhập doanh nghiệp."
+        "Báo cáo quyết toán thuế thu nhập doanh nghiệp hằng năm."
       ],
       "answer": 1,
       "explanation": "Bảng cân đối kế toán (balance sheet) tổng hợp tài sản của công ty và cách chúng được tài trợ tại một thời điểm cụ thể. Báo cáo kết quả hoạt động kinh doanh (income statement) lại tổng hợp mức độ sinh lời của công ty trong một khoảng thời gian. Cả hai là đầu ra của hệ thống lập báo cáo tài chính (FRS)."
@@ -124,10 +124,10 @@
       "type": "single",
       "prompt": "Biểu đồ tần số (histogram) biểu diễn dữ liệu như thế nào?",
       "options": [
-        "Bằng các lát cắt hình tròn, mỗi lát cắt thể hiện tỷ trọng của một danh mục trong tổng thể.",
-        "Bằng các hình chữ nhật có diện tích tỷ lệ thuận với tần số tương ứng của dữ liệu, giúp thể hiện sự phân bố của các giá trị.",
-        "Bằng hai trục biểu diễn hai biến để tìm mối tương quan giữa chúng.",
-        "Bằng chuỗi thời gian của một biến số được nối với nhau bằng các đoạn thẳng."
+        "Các lát cắt hình tròn thể hiện tỷ trọng từng danh mục trong tổng thể.",
+        "Các hình chữ nhật có diện tích tỷ lệ thuận với tần số của dữ liệu.",
+        "Hai trục biểu diễn hai biến số để tìm mối tương quan giữa chúng.",
+        "Chuỗi thời gian của một biến được nối với nhau bằng các đoạn thẳng."
       ],
       "answer": 1,
       "explanation": "Biểu đồ tần số (histogram) trình bày các hình chữ nhật có diện tích tỷ lệ thuận với tần số tương ứng của dữ liệu, dùng để thể hiện phân bố của giá trị. Trong ví dụ Exotic Fruits, biểu đồ tần số báo cáo tỷ lệ biên lợi nhuận gộp bằng cách hiển thị tần số sản phẩm trong mỗi khoảng tỷ lệ biên lợi nhuận."
@@ -141,9 +141,9 @@
       "prompt": "“Biểu đồ thu nhỏ” (sparkline) trong Excel là gì?",
       "options": [
         "Một bảng xoay dùng để nhóm và tổng hợp dữ liệu theo nhiều chiều.",
-        "Một hàm thống kê trong Data Analysis ToolPak dùng để tạo biểu đồ tần số.",
-        "Một loại biểu đồ tròn chỉ dùng cho dữ liệu phân loại.",
-        "Một hình ảnh trực quan hóa nằm gọn bên trong một ô Excel, mô tả trực quan dữ liệu trong các ô bên cạnh."
+        "Một hàm thống kê trong Data Analysis ToolPak để tạo biểu đồ tần số.",
+        "Một loại biểu đồ tròn dùng để biểu diễn dữ liệu phân loại.",
+        "Một hình ảnh trực quan nhỏ nằm trong ô Excel, mô tả dữ liệu kế bên."
       ],
       "answer": 3,
       "explanation": "Sparkline (biểu đồ thu nhỏ) là hình ảnh trực quan hóa nằm gọn trong một ô Excel, giúp hiển thị nhanh xu hướng của dữ liệu trong các ô bên cạnh mà không chiếm nhiều không gian như biểu đồ thông thường."
@@ -157,8 +157,8 @@
       "prompt": "Phân tích tỷ số như tỷ suất sinh lời trên tài sản (ROA), tỷ suất sinh lời trên doanh thu (ROS), tỷ số vòng quay tài sản hoặc tỷ số nợ trên vốn chủ sở hữu được sử dụng để làm gì?",
       "options": [
         "Dự báo nhu cầu sản phẩm trong tương lai bằng chuỗi thời gian.",
-        "Kiểm định xem có sự khác biệt ý nghĩa giữa 4 nhóm trở lên hay không.",
-        "Tính toán các tỷ số tài chính quan trọng để đánh giá hiệu quả hoạt động của công ty.",
+        "Kiểm định xem có sự khác biệt ý nghĩa giữa bốn nhóm trở lên.",
+        "Tính các tỷ số tài chính quan trọng để đánh giá hiệu quả hoạt động.",
         "Tìm ra nguyên nhân gốc rễ của một giao dịch bất thường."
       ],
       "answer": 2,
@@ -170,15 +170,15 @@
       "lo": "LO.2.2",
       "difficulty": "medium",
       "type": "single",
-      "prompt": "Kỹ thuật nào sau đây KHÔNG thuộc phân tích mô tả?",
+      "prompt": "Kỹ thuật nào sau đây thuộc phân tích đề xuất (prescriptive analytics)?",
       "options": [
-        "Thống kê mô tả như trung bình, trung vị, độ lệch chuẩn.",
-        "Phân tích theo chiều ngang và phân tích theo chiều dọc báo cáo tài chính.",
-        "Phân tích tỷ số tài chính và biểu đồ tần số.",
-        "Phân tích tìm kiếm mục tiêu (goal-seek analysis) để tính doanh số hòa vốn."
+        "Thống kê mô tả như trung bình, trung vị và độ lệch chuẩn.",
+        "Phân tích theo chiều ngang và chiều dọc báo cáo tài chính.",
+        "Phân tích tỷ số tài chính và biểu đồ tần số dữ liệu.",
+        "Phân tích tìm kiếm mục tiêu để tính doanh số hòa vốn."
       ],
       "answer": 3,
-      "explanation": "Phân tích mô tả trả lời “Điều gì đã xảy ra?” bằng thống kê mô tả, biểu đồ tần số, phân tích ngang/dọc, phân tích tỷ số... Còn phân tích tìm kiếm mục tiêu (goal-seek) là kỹ thuật của phân tích đề xuất, dùng để tìm đầu vào cần thiết cho một đầu ra mong muốn (ví dụ doanh số hòa vốn)."
+      "explanation": "Phân tích tìm kiếm mục tiêu (goal-seek) là kỹ thuật của phân tích đề xuất, dùng để tìm đầu vào cần thiết cho một đầu ra mong muốn (ví dụ doanh số hòa vốn). Ba kỹ thuật còn lại (thống kê mô tả, phân tích ngang/dọc và phân tích tỷ số) đều thuộc phân tích mô tả, trả lời câu hỏi “Điều gì đã xảy ra?”."
     },
     {
       "id": "c04-12",
@@ -188,9 +188,9 @@
       "type": "single",
       "prompt": "Phân tích chẩn đoán (diagnostic analytics) tập trung trả lời nhóm câu hỏi nào?",
       "options": [
-        "Điều gì đã xảy ra? Điều gì đang diễn ra?",
+        "Điều gì đã xảy ra? Điều gì đang diễn ra trong doanh nghiệp?",
         "Liệu điều đó có xảy ra trong tương lai không? Xác suất là bao nhiêu?",
-        "Tại sao điều đó xảy ra? Nguyên nhân của kết quả trong quá khứ là gì? Tại sao kết quả khác với kỳ vọng?",
+        "Tại sao điều đó xảy ra? Nguyên nhân của kết quả trong quá khứ là gì?",
         "Chúng ta nên làm gì để tối ưu hóa kết quả trong tương lai?"
       ],
       "answer": 2,
@@ -204,10 +204,10 @@
       "type": "single",
       "prompt": "Hai nhóm kỹ thuật lớn thường được sử dụng trong phân tích chẩn đoán là gì?",
       "options": [
-        "Nhận diện các điểm bất thường/giá trị ngoại lai; và tìm kiếm các mối liên kết, mẫu hình hoặc mối quan hệ chưa biết giữa các biến (đào sâu, phân tích thống kê).",
-        "Xây dựng biểu đồ tròn và bảng tần số đơn giản.",
-        "Dự báo chuỗi thời gian và mô phỏng Monte Carlo.",
-        "Tính doanh số hòa vốn và phân tích độ nhạy."
+        "Phát hiện điểm bất thường và mối liên hệ chưa rõ giữa các biến.",
+        "Xây dựng biểu đồ tròn, bảng tần số và báo cáo tóm tắt.",
+        "Dự báo chuỗi thời gian và mô phỏng rủi ro Monte Carlo.",
+        "Tính doanh số hòa vốn và phân tích độ nhạy, kịch bản."
       ],
       "answer": 0,
       "explanation": "Phân tích chẩn đoán thường rơi vào hai nhóm lớn: (1) nhận diện các điểm bất thường (anomaly) và giá trị ngoại lai (outlier) — có thể do sai sót, sự thật hoặc gian lận; (2) tìm kiếm mối liên kết/mẫu hình/mối quan hệ chưa biết giữa các biến thông qua phân tích đào sâu (drill-down) và phân tích thống kê (tương quan, hồi quy, kiểm định giả thuyết...)."
@@ -220,10 +220,10 @@
       "type": "single",
       "prompt": "Một quan sát hoặc một điểm dữ liệu nằm bên ngoài phạm vi phân phối dự kiến của nó được gọi là gì?",
       "options": [
-        "Điểm bất thường (anomaly).",
+        "Điểm bất thường (anomaly point).",
         "Giá trị ngoại lai (outlier).",
-        "Trung vị (median).",
-        "Tần số kỳ vọng (expected frequency)."
+        "Trung vị mẫu (sample median).",
+        "Tần số kỳ vọng (expected count)."
       ],
       "answer": 1,
       "explanation": "Giá trị ngoại lai (outlier) là quan sát/điểm dữ liệu nằm ngoài phạm vi phân phối dự kiến của nó. Điểm bất thường (anomaly) rộng hơn: là điều gì đó khác biệt hoặc lệch lạc so với kỳ vọng/quy chuẩn."
@@ -236,10 +236,10 @@
       "type": "single",
       "prompt": "Thông lệ “quản lý theo ngoại lệ” (management by exception) phù hợp nhất với đặc điểm nào của phân tích chẩn đoán?",
       "options": [
-        "Bỏ qua mọi khoản mục vì mọi kết quả đều được xem là bình thường.",
-        "Chỉ tập trung vào các khoản mục có giá trị lớn nhất trong báo cáo tài chính.",
-        "Tập trung vào tất cả các giao dịch với mức độ ưu tiên như nhau để tránh bỏ sót.",
-        "Tập trung sự chú ý vào các khía cạnh lệch khỏi kỳ vọng hoặc ngân sách (ví dụ chi phí tiếp thị vượt ngân sách) để điều tra nguyên nhân."
+        "Bỏ qua các khoản mục vì kết quả nào cũng được xem là bình thường.",
+        "Tập trung vào các khoản mục có giá trị lớn nhất trên báo cáo tài chính.",
+        "Tập trung vào nhiều giao dịch với cùng một mức ưu tiên xử lý.",
+        "Tập trung vào các khoản mục lệch khỏi kỳ vọng hoặc ngân sách để điều tra."
       ],
       "answer": 3,
       "explanation": "Quản lý theo ngoại lệ yêu cầu nhà quản lý tập trung vào các khía cạnh của doanh nghiệp lệch khỏi kỳ vọng. Miễn là chi phí tiếp thị nằm trong ngân sách và đạt kỳ vọng, nhà quản lý hầu như không cần điều tra; nhưng khi chi phí vượt ngân sách hoặc không đạt kết quả, họ sẽ trực tiếp giải quyết ngoại lệ đó để tìm hiểu nguyên nhân."
@@ -252,12 +252,12 @@
       "type": "single",
       "prompt": "Theo Định luật Benford, trong một tập hợp lớn các số tự nhiên được tạo ra một cách ngẫu nhiên, chữ số đầu tiên xuất hiện nhiều nhất là chữ số nào và chiếm tỷ lệ khoảng bao nhiêu?",
       "options": [
-        "Chữ số 9, khoảng 4,6%.",
-        "Chữ số 5, khoảng 7,9%.",
         "Chữ số 1, khoảng 30,1%.",
-        "Chữ số 2, khoảng 17,6%."
+        "Chữ số 2, khoảng 17,6%.",
+        "Chữ số 9, khoảng 4,6%.",
+        "Chữ số 5, khoảng 7,9%."
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Theo Định luật Benford, tỷ lệ các số bắt đầu bằng chữ số 1 là cao nhất (khoảng 30,1%), tiếp theo là chữ số 2 (17,61%), chữ số 3 (12,49%)... và giảm dần đến chữ số 9 (4,58%). Phân phối kỳ vọng cho từng chữ số d được tính bằng log10(1 + 1/d). Khi phân phối thực tế lệch khỏi kỳ vọng, đó là điểm bất thường cần điều tra (có thể gian lận hoặc sai sót)."
     },
     {
@@ -268,10 +268,10 @@
       "type": "single",
       "prompt": "Tại một trung tâm cuộc gọi, nhân viên được phép hoàn tiền tối đa 50 USD cho khách hàng mà không cần giám sát phê duyệt. Khi áp dụng Định luật Benford cho các khoản hoàn tiền, KPMG phát hiện ở một số nhân viên chữ số đầu tiên là 4 xuất hiện nhiều bất thường, tương ứng rất nhiều khoản hoàn tiền trong khoảng 40–49,99 USD. Kết luận hợp lý nhất là gì?",
       "options": [
-        "Đây là hiện tượng bình thường vì mọi tập dữ liệu đều tuân theo Định luật Benford.",
-        "Chữ số 4 là chữ số phổ biến nhất theo Định luật Benford nên không cần điều tra.",
-        "Chắc chắn hệ thống kế toán đã bị lỗi phần mềm, không liên quan đến nhân viên.",
-        "Đây là điểm bất thường cần điều tra: các nhân viên này có dấu hiệu cố tình thực hiện hoàn tiền ngay dưới ngưỡng phê duyệt 50 USD, có thể là hành vi gian lận."
+        "Hiện tượng bình thường vì dữ liệu nào cũng tuân theo Định luật Benford.",
+        "Chữ số 4 phổ biến nhất theo Định luật Benford nên không cần điều tra.",
+        "Hệ thống kế toán bị lỗi phần mềm nên không liên quan đến nhân viên.",
+        "Cần điều tra: nhân viên có dấu hiệu lạm dụng hoàn tiền ngay dưới ngưỡng 50 USD."
       ],
       "answer": 3,
       "explanation": "Phân phối chữ số đầu tiên lệch khỏi kỳ vọng Benford là một điểm bất thường. Việc chữ số 4 xuất hiện dày đặc (các khoản 40–49,99 USD, ngay dưới ngưỡng 50 USD phải có giám sát phê duyệt) gợi ý nhân viên đang lợi dụng hạn mức tự duyệt. KPMG đã điều tra và phát hiện một nhóm nhân viên thực hiện hoàn tiền gian lận cho chính họ, bạn bè và gia đình với tổng số tiền lên tới vài trăm nghìn USD."
@@ -287,7 +287,7 @@
         "Séc không đủ tiền bảo chi (NSF checks).",
         "Séc đang lưu hành (outstanding checks).",
         "Tiền gửi đang lưu hành (outstanding deposits).",
-        "Chuyển tiền điện tử (EFT)."
+        "Chuyển tiền điện tử (electronic funds transfer)."
       ],
       "answer": 1,
       "explanation": "Séc đang lưu hành (outstanding checks) là séc công ty đã viết nhưng người nhận chưa mang đến ngân hàng đổi/thanh toán, nên chưa xuất hiện trên sao kê ngân hàng. Đây là một khoản mục đối chiếu phổ biến giữa sổ cái chung của công ty và sao kê ngân hàng."
@@ -300,12 +300,12 @@
       "type": "single",
       "prompt": "Trong đối chiếu ngân hàng, “séc không đủ tiền bảo chi” (non-sufficient funds — NSF checks) là gì?",
       "options": [
-        "Séc công ty đã viết nhưng ngân hàng chưa xử lý thanh toán.",
         "Khoản tiền gửi công ty đã ghi nhận nhưng ngân hàng chưa xử lý.",
-        "Khoản chuyển tiền điện tử ngân hàng đã nhận nhưng công ty chưa phản ánh vào sổ sách.",
-        "Séc công ty nộp vào nhưng không được ngân hàng thanh toán vì người viết séc không có đủ tiền trong tài khoản."
+        "Khoản chuyển tiền điện tử ngân hàng đã nhận nhưng công ty chưa ghi sổ.",
+        "Séc công ty nộp vào nhưng ngân hàng từ chối do người viết thiếu tiền.",
+        "Séc công ty đã viết nhưng ngân hàng chưa xử lý thanh toán."
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "NSF checks là các tấm séc công ty nộp vào ngân hàng nhưng không được thanh toán do người viết séc không đủ tiền trong tài khoản. Đối chiếu ngân hàng (bank reconciliation) so sánh sổ cái chung với sao kê để nhận diện các khoản mục chưa khớp: séc đang lưu hành, tiền gửi đang lưu hành, NSF checks, EFT, giấy cam kết nợ và lãi, phí dịch vụ ngân hàng và sai sót."
     },
     {
@@ -316,13 +316,13 @@
       "type": "single",
       "prompt": "Kỹ thuật kiểm tra trình tự (sequence check) trong phân tích chẩn đoán được dùng để phát hiện điều gì?",
       "options": [
-        "Các giao dịch hoặc số định danh (ID) bị thiếu/nhảy cóc trong dãy số thứ tự, gợi ý có sai sót cần điều tra.",
-        "Các giao dịch có giá trị tiền giống hệt nhau được ghi nhận từ hai lần trở lên.",
-        "Các tên hoặc địa chỉ gần giống nhau nhưng không khớp hoàn toàn.",
-        "Sự lệch phân phối của chữ số đầu tiên so với Định luật Benford."
+        "Giao dịch hoặc số định danh (ID) bị thiếu hoặc nhảy cóc trong dãy số.",
+        "Giao dịch có giá trị tiền giống nhau được ghi nhận từ hai lần trở lên.",
+        "Tên hoặc địa chỉ gần giống nhau nhưng chưa khớp từng ký tự.",
+        "Phân phối chữ số đầu tiên lệch khỏi kỳ vọng của Định luật Benford."
       ],
       "answer": 0,
-      "explanation": "Kiểm tra trình tự xác định xem một trường số làm khóa (key) trong bản ghi có theo đúng thứ tự tăng dần/giảm dần hay không; nếu có ID bị bỏ qua (nhảy cóc) thì có thể có giao dịch bị thiếu hoặc ghi nhận sai. Ba phương án còn lại lần lượt mô tả kiểm tra giao dịch trùng lặp, khớp mờ (fuzzy matching) và kỹ thuật Định luật Benford."
+      "explanation": "Kiểm tra trình tự xác định xem một trường số làm khóa (key) trong bản ghi có theo đúng thứ tự tăng dần/giảm dần hay không; nếu có ID bị bỏ qua (nhảy cóc) thì có thể có giao dịch bị thiếu hoặc ghi nhận sai. Ba phương án còn lại mô tả kiểm tra giao dịch trùng lặp, khớp mờ (fuzzy matching) và kỹ thuật Định luật Benford."
     },
     {
       "id": "c04-21",
@@ -332,12 +332,12 @@
       "type": "single",
       "prompt": "Kỹ thuật khớp mờ (fuzzy matching) phù hợp nhất với tình huống nào sau đây?",
       "options": [
-        "Kiểm tra xem các khoản tiền giống nhau có bị ghi nhận trùng lặp hai lần không.",
-        "So sánh tần suất chữ số đầu tiên của tập dữ liệu với phân phối kỳ vọng theo Định luật Benford.",
-        "Tìm các giá trị tương đương tiềm năng khi tên hoặc địa chỉ không giống nhau hoàn toàn từng ký tự nhưng thực chất cùng đại diện cho một người/địa điểm, dựa trên ngưỡng phần trăm khớp do nhà phân tích đặt.",
-        "Xác định xem số hóa đơn có tăng dần đều theo thứ tự hay không."
+        "Kiểm tra dãy số hóa đơn có tăng dần đều theo thứ tự hay không.",
+        "Kiểm tra các khoản tiền giống nhau có bị ghi trùng lặp hai lần.",
+        "So sánh tần suất chữ số đầu tiên với phân phối kỳ vọng Benford.",
+        "Tìm giá trị tương đương khi tên hoặc địa chỉ khác nhau, theo ngưỡng khớp."
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Khớp mờ (fuzzy matching) dùng để tìm các giá trị tương đương tiềm năng khi không có sự khớp chính xác hoàn toàn. Ví dụ: “Jon Smith” và “John Smith”, hoặc các cách viết địa chỉ khác nhau của cùng một nơi. Kỹ thuật này tìm kết quả khớp trên một ngưỡng phần trăm tương đồng do nhà phân tích thiết lập."
     },
     {
@@ -348,12 +348,12 @@
       "type": "single",
       "prompt": "Trong phân tích chẩn đoán, việc sử dụng bảng chéo/bảng xoay để xem xét mối quan hệ giữa hai hoặc nhiều biến (ví dụ mẫu xe nào tại General Motors có biên lợi nhuận gộp cao nhất) là ví dụ của kỹ thuật nào?",
       "options": [
-        "Phân tích đào sâu (drill-down analytics).",
         "Phân tích theo chiều dọc báo cáo tài chính.",
-        "Phân tích chuỗi thời gian dự báo.",
-        "Mô phỏng Monte Carlo."
+        "Phân tích chuỗi thời gian phục vụ dự báo.",
+        "Mô phỏng ngẫu nhiên Monte Carlo.",
+        "Phân tích đào sâu (drill-down analytics)."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Phân tích đào sâu (drill-down analytics) khám phá chi tiết hơn trong dữ liệu bằng cách tóm tắt dữ liệu ở nhiều cấp độ khác nhau và tìm kiếm mẫu hình/mối quan hệ giữa các biến (thường dùng bảng chéo, bảng xoay, sắp xếp và thao tác dữ liệu). Ví dụ của giáo trình: dùng bảng chéo với bảng xoay để đánh giá mẫu xe nào có biên lợi nhuận gộp cao nhất — giống như bóc từng lớp của củ hành để tiến tới phần lõi."
     }
   ]

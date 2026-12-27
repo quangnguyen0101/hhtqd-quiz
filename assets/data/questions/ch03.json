@@ -44,10 +44,10 @@
       "type": "single",
       "prompt": "Lấy mẫu ngẫu nhiên phân tầng (stratified) khác lấy mẫu theo cụm (cluster) ở điểm cốt lõi nào?",
       "options": [
-        "Cả hai phương pháp đều cho mọi quan sát trong tổng thể cơ hội được chọn như nhau.",
-        "Phân tầng chỉ chọn một vài nhóm, còn lấy mẫu theo cụm bắt buộc phải có đại diện của mọi nhóm.",
-        "Phân tầng lấy mẫu ngẫu nhiên từ MỌI nhóm (tầng) theo tỷ lệ phù hợp; lấy mẫu theo cụm chỉ chọn một số cụm, các cụm còn lại bị loại một cách có hệ thống.",
-        "Phân tầng chỉ dùng cho dữ liệu định tính, còn lấy mẫu theo cụm chỉ dùng cho dữ liệu định lượng."
+        "Cả hai phương pháp đều cho mỗi quan sát cơ hội được chọn như nhau.",
+        "Phân tầng chọn một vài nhóm; theo cụm cần đại diện của mỗi nhóm.",
+        "Phân tầng lấy mẫu từ từng tầng theo tỷ lệ; theo cụm chọn một số cụm.",
+        "Phân tầng dùng cho dữ liệu định tính; theo cụm dùng cho dữ liệu định lượng."
       ],
       "answer": 2,
       "explanation": "Cả hai phương pháp đều chia tổng thể thành các nhóm và tính tỷ lệ của mỗi nhóm. Điểm khác biệt nằm ở bước chọn mẫu: lấy mẫu phân tầng đảm bảo MỌI tầng đều được đại diện với số lượng phù hợp; lấy mẫu theo cụm chỉ chọn một số ít cụm phù hợp và loại các cụm khác."
@@ -60,10 +60,10 @@
       "type": "single",
       "prompt": "Một nhà phân tích khảo sát 10 khách hàng đầu tiên bước vào cửa hàng vào sáng thứ Hai vì đây là những người dễ tiếp cận nhất. Đây là phương pháp lấy mẫu nào?",
       "options": [
-        "Lấy mẫu ngẫu nhiên đơn giản.",
-        "Lấy mẫu ngẫu nhiên phân tầng.",
-        "Lấy mẫu theo cụm.",
-        "Lấy mẫu thuận tiện / phi xác suất (convenience / non-probability sampling)."
+        "Lấy mẫu ngẫu nhiên đơn giản (simple random sampling).",
+        "Lấy mẫu ngẫu nhiên phân tầng (stratified random sampling).",
+        "Lấy mẫu theo cụm (cluster sampling).",
+        "Lấy mẫu thuận tiện / phi xác suất (convenience sampling)."
       ],
       "answer": 3,
       "explanation": "Lấy mẫu thuận tiện (phi xác suất) thu thập dữ liệu từ những điểm dữ liệu dễ tiếp cận nhất. Phương pháp này không đảm bảo mẫu đại diện cho tổng thể nên không được khuyến khích, nhưng đôi khi vẫn được dùng khi thời gian hạn chế và ngân sách eo hẹp."
@@ -108,10 +108,10 @@
       "type": "single",
       "prompt": "Một kỳ thi rất khó khiến phần lớn sinh viên đạt điểm thấp, chỉ một vài sinh viên đạt điểm rất cao. Phân phối điểm thi này có đặc điểm gì?",
       "options": [
-        "Lệch trái (lệch âm) vì trung bình nhỏ hơn trung vị.",
-        "Đối xứng vì trung bình, trung vị và yếu vị bằng nhau.",
-        "Lệch phải (lệch dương) vì các giá trị cao ở đuôi phải kéo trung bình lên lớn hơn trung vị.",
-        "Phân phối đều vì mọi mức điểm đều có xác suất như nhau."
+        "Lệch trái (lệch âm) vì trung bình nhỏ hơn trung vị của mẫu.",
+        "Đối xứng vì trung bình, trung vị và yếu vị xấp xỉ bằng nhau.",
+        "Lệch phải (lệch dương) vì điểm cao kéo trung bình lớn hơn trung vị.",
+        "Phân phối đều vì các mức điểm đều có xác suất xuất hiện như nhau."
       ],
       "answer": 2,
       "explanation": "Khi dữ liệu lệch sang phải (lệch dương), phần lớn quan sát tập trung ở phía giá trị thấp, còn một vài giá trị cực lớn ở bên phải kéo trung bình lên cao hơn trung vị. Kỳ thi khó là ví dụ điển hình của phân phối lệch dương."
@@ -124,10 +124,10 @@
       "type": "single",
       "prompt": "Trong thống kê mô tả của Excel, độ nhọn (kurtosis) dương (so với phân phối chuẩn) cho biết điều gì về phân phối dữ liệu?",
       "options": [
-        "Phân phối “bẹt” hơn, các giá trị ở phần đuôi ít dị biệt hơn.",
-        "Phân phối đối xứng hoàn hảo quanh giá trị trung bình.",
-        "Dữ liệu chắc chắn không có bất kỳ giá trị ngoại lai nào.",
-        "Phân phối “cao” hoặc “nhọn” hơn, các giá trị ở phần đuôi có tính dị biệt cao hơn — thường gắn với rủi ro cao hơn."
+        "Phân phối bẹt hơn, các giá trị ở phần đuôi ít dị biệt hơn.",
+        "Phân phối cân xứng quanh giá trị trung bình của tập dữ liệu.",
+        "Tập dữ liệu không xuất hiện giá trị ngoại lai ở phần đuôi phân phối.",
+        "Phân phối cao, nhọn hơn; phần đuôi có giá trị dị biệt cao hơn."
       ],
       "answer": 3,
       "explanation": "Độ nhọn phản ánh độ dày của các đuôi phân phối. Trong Excel, độ nhọn được tính tương đối so với phân phối chuẩn: giá trị càng gần 0 thì hình dạng càng gần chuẩn; độ nhọn âm cho phân phối bẹt (đuôi ít dị biệt); độ nhọn dương cho phân phối cao/nhọn, đuôi có giá trị dị biệt cao hơn — quan trọng trong phân tích rủi ro (phân phối rủi ro cao có độ nhọn dương)."
@@ -157,9 +157,9 @@
       "prompt": "Trong một phân phối chuẩn có trung bình bằng 100 và độ lệch chuẩn bằng 15, một quan sát có giá trị 130 sẽ có điểm z (z-score) bằng bao nhiêu?",
       "options": [
         "0,87",
-        "1,5",
-        "3",
-        "2"
+        "1,50",
+        "3,00",
+        "2,00"
       ],
       "answer": 3,
       "explanation": "Điểm z cho biết quan sát cách trung bình bao nhiêu độ lệch chuẩn: z = (x − μ) / σ = (130 − 100) / 15 = 2. Nghĩa là quan sát này cao hơn trung bình 2 độ lệch chuẩn."
@@ -172,10 +172,10 @@
       "type": "single",
       "prompt": "Khi độ tin cậy tăng từ 95% lên 99% (các yếu tố khác không đổi), khoảng tin cậy cho trung bình tổng thể sẽ thay đổi thế nào?",
       "options": [
-        "Rộng hơn, vì mức tin cậy cao hơn đòi hỏi phạm vi rộng hơn để chắc chắn chứa tham số tổng thể.",
+        "Rộng hơn, vì mức tin cậy cao hơn đòi hỏi phạm vi rộng hơn.",
         "Hẹp hơn, vì độ tin cậy cao giúp ước lượng chính xác hơn.",
         "Không thay đổi, vì độ tin cậy không ảnh hưởng đến biên sai số.",
-        "Thu lại thành một ước lượng điểm duy nhất."
+        "Thu hẹp dần về ước lượng điểm khi độ tin cậy tăng lên."
       ],
       "answer": 0,
       "explanation": "Khoảng tin cậy = ước lượng điểm ± biên sai số. Độ tin cậy càng cao thì khoảng càng rộng (ví dụ 99% rộng hơn 75%), đánh đổi giữa độ tin cậy và độ chính xác. Ngược lại, độ lệch chuẩn càng nhỏ và kích thước mẫu càng lớn thì khoảng tin cậy càng hẹp."
@@ -189,9 +189,9 @@
       "prompt": "Một kiểm định giả thuyết cho kết quả p-value = 0,03. Với mức ý nghĩa alpha = 0,05, kết luận nào sau đây là đúng?",
       "options": [
         "Không bác bỏ giả thuyết không vì p-value nhỏ hơn alpha.",
-        "Bác bỏ giả thuyết không vì p-value lớn hơn alpha.",
-        "Bác bỏ giả thuyết không vì p-value ≤ alpha; kết quả được xem là có ý nghĩa thống kê.",
-        "Không thể kết luận gì nếu chưa biết kích thước mẫu."
+        "Bác bỏ giả thuyết không khi p-value lớn hơn mức alpha.",
+        "Bác bỏ giả thuyết không vì p-value ≤ alpha; kết quả có ý nghĩa.",
+        "Chưa thể kết luận gì nếu chưa biết kích thước mẫu nghiên cứu."
       ],
       "answer": 2,
       "explanation": "Quy tắc: nếu p-value > alpha thì không bác bỏ H0; nếu p-value ≤ alpha thì bác bỏ H0. Với p = 0,03 ≤ 0,05, ta bác bỏ giả thuyết không và kết luận dữ liệu cho thấy khác biệt/mối quan hệ có ý nghĩa thống kê. Lưu ý alpha phải được chọn trước khi chạy kiểm định, không được chọn theo p-value."
@@ -204,9 +204,9 @@
       "type": "single",
       "prompt": "Một quản lý muốn kiểm tra xem điểm bài kiểm tra an toàn của CÙNG một nhóm nhân viên có tăng lên đáng kể sau khóa đào tạo hay không (so sánh điểm trước và sau đào tạo của từng người). Nên dùng kiểm định nào?",
       "options": [
-        "Kiểm định t hai mẫu độc lập (independent two-sample t-test).",
-        "Kiểm định t ghép cặp (paired t-test).",
-        "Kiểm định ANOVA.",
+        "Kiểm định t hai mẫu độc lập (independent t-test).",
+        "Kiểm định t ghép cặp (paired-samples t-test).",
+        "Kiểm định phân tích phương sai (ANOVA).",
         "Kiểm định chi bình phương (chi-square test)."
       ],
       "answer": 1,
@@ -220,8 +220,8 @@
       "type": "single",
       "prompt": "Một chuỗi bán lẻ muốn xác định xem doanh số trung bình quý vừa qua có khác biệt đáng kể giữa BỐN cửa hàng ở bốn thành phố khác nhau hay không. Nên sử dụng kiểm định nào?",
       "options": [
-        "Kiểm định t ghép cặp.",
-        "Kiểm định chi bình phương.",
+        "Kiểm định t ghép cặp (paired t-test).",
+        "Kiểm định chi bình phương (chi-square test).",
         "Phân tích hồi quy tuyến tính đơn.",
         "Kiểm định ANOVA (phân tích phương sai)."
       ],
@@ -236,10 +236,10 @@
       "type": "single",
       "prompt": "Trong ví dụ hồi quy dự đoán tỷ lệ hoàn thành đại học dựa trên điểm SAT trung bình, kết quả cho R bình phương (R Square) = 0,642. Cách diễn giải nào đúng?",
       "options": [
-        "Khoảng 64,2% sự biến thiên của tỷ lệ hoàn thành đại học được giải thích bởi điểm SAT trung bình trong mô hình.",
-        "Mô hình dự đoán đúng 64,2% số trường đại học trong tập dữ liệu.",
-        "Điểm SAT trung bình cao hơn 64,2% so với mức trung bình toàn quốc.",
-        "Có 64,2% khả năng mô hình bị sai do yếu tố ngẫu nhiên."
+        "Khoảng 64,2% biến thiên của tỷ lệ hoàn thành được giải thích bởi điểm SAT.",
+        "Mô hình dự đoán đúng 64,2% số trường đại học trong tập dữ liệu khảo sát.",
+        "Điểm SAT trung bình của các trường cao hơn 64,2% so với mức trung bình chung.",
+        "Có 64,2% khả năng mô hình bị sai do yếu tố ngẫu nhiên trong dữ liệu."
       ],
       "answer": 0,
       "explanation": "R² đo lường độ phù hợp (goodness of fit) của mô hình, từ 0 (không giải thích được biến phụ thuộc) đến 1 (giải thích hoàn hảo). R² = 0,642 nghĩa là khoảng 64,2% sự biến thiên của tỷ lệ hoàn thành đại học được giải thích bởi biến độc lập SAT_AVG trong mô hình."
@@ -252,10 +252,10 @@
       "type": "single",
       "prompt": "Sai lầm loại I (Type I error) trong kiểm định giả thuyết xảy ra khi nào?",
       "options": [
-        "Không bác bỏ giả thuyết không khi giả thuyết không thực sự sai.",
-        "Bác bỏ giả thuyết không khi giả thuyết không thực sự sai.",
-        "Bác bỏ giả thuyết không khi giả thuyết không thực sự đúng trong tổng thể (dương tính giả).",
-        "Không bác bỏ giả thuyết không khi giả thuyết không thực sự đúng."
+        "Không bác bỏ giả thuyết không khi nó vốn đúng trong tổng thể.",
+        "Bác bỏ giả thuyết không khi nó vốn sai trong tổng thể.",
+        "Bác bỏ giả thuyết không khi nó vốn đúng trong tổng thể (dương tính giả).",
+        "Không bác bỏ giả thuyết không khi nó vốn sai trong tổng thể (âm tính giả)."
       ],
       "answer": 2,
       "explanation": "Sai lầm loại I (dương tính giả) là bác bỏ H0 khi H0 thực sự đúng trong tổng thể. Sai lầm loại II (âm tính giả) là không bác bỏ H0 khi giả thuyết đối thực sự đúng (tức H0 sai). Mức alpha càng cao thì nguy cơ sai lầm loại I càng tăng nhưng nguy cơ sai lầm loại II càng giảm."

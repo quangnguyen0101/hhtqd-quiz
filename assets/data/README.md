@@ -151,11 +151,15 @@ Xóa object khỏi mảng `questions`. Không cần sửa chỗ khác:
 ### Quy tắc nội dung nên theo
 
 - Bám sát PDF gốc trong `materials/`; ghi `topic` theo số mục trong tài liệu.
-- Mỗi câu chỉ kiểm tra **một** ý chính; tránh phương án "tất cả đều đúng/sai" nhàm chán.
-- Phương án nhiễu nên hợp lý, dựa trên các hiểu nhầm thường gặp.
-- Tránh dùng "luôn luôn", "không bao giờ" một cách tuyệt đối trừ khi đó chính là kiến thức cần kiểm tra.
+- Mỗi câu chỉ kiểm tra **một** ý chính và có **một đáp án đúng duy nhất** (toàn bộ ngân hàng hiện dùng `type: "single"`).
+- Phương án nhiễu nên hợp lý, dựa trên các hiểu nhầm thường gặp; bốn phương án đồng nhất về ngữ pháp, cấu trúc và độ dài — không để đáp án đúng dài hơn hẳn hoặc khác kiểu diễn đạt.
+- Không dùng phương án "tất cả đáp án trên", "không có đáp án nào đúng", "tất cả đều đúng/sai".
+- Tránh từ tuyệt đối trong phương án ("luôn luôn", "không bao giờ", "tất cả", "mọi", "chỉ", "duy nhất", "chắc chắn", "hoàn toàn", "không thể", "bắt buộc", "tuyệt đối", "bất kỳ") vì dễ bị loại bằng mẹo; diễn đạt trung tính, chính xác.
+- Hạn chế câu hỏi phủ định ("KHÔNG thuộc…"); nếu buộc phải dùng thì in hoa "KHÔNG" và giải thích rõ trong `explanation`.
 - Với câu tính toán: kiểm tra lại số liệu; dùng định dạng số thống nhất (bài đang dùng dấu chấm ngăn cách nghìn, dấu phẩy thập phân: `1.759,20`).
-- Trải đều đáp án đúng ở các vị trí A/B/C/D (validator sẽ cảnh báo nếu > 42% đáp án rơi vào cùng một vị trí).
+- Trải đều đáp án đúng ở các vị trí A/B/C/D (validator cảnh báo nếu > 42% đáp án rơi vào cùng một vị trí).
+- `explanation` không nên phụ thuộc vào thứ tự phương án (tránh "phương án A/B…" hoặc "lần lượt là…") để có thể xáo/đổi vị trí đáp án mà không phải sửa giải thích.
+- Validator cũng cảnh báo khi đáp án đúng dài/ngắn bất thường so với phương án nhiễu, độ dài các phương án chênh lệch quá lớn, hoặc phương án chứa từ tuyệt đối / dạng "tất cả đáp án trên".
 
 ---
 

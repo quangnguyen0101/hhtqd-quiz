@@ -154,7 +154,7 @@
       "lo": "LO.1.3",
       "difficulty": "medium",
       "type": "single",
-      "prompt": "Khi hơn 60% giá trị của một trường bị thiếu, giáo trình khuyên xử lý theo cách nào?",
+      "prompt": "Theo giáo trình, khi hơn 60% giá trị của một trường bị thiếu, cách xử lý nào được xem là an toàn hơn so với việc gán giá trị?",
       "options": [
         "Xóa bản ghi thiếu vì gán giá trị dễ làm sai lệch hình dạng dữ liệu.",
         "Gán giá trị bình quân của trường cho các ô thiếu để giữ đủ số bản ghi.",
@@ -162,7 +162,7 @@
         "Chuyển trường dữ liệu đó sang dạng định danh để không còn giá trị thiếu."
       ],
       "answer": 0,
-      "explanation": "Có ba cách xử lý giá trị thiếu: (1) để nguyên; (2) xóa các bản ghi thiếu; (3) gán giá trị thay thế (thường là giá trị bình quân). Nếu chỉ một tỷ lệ nhỏ bị thiếu, gán giá trị có thể chấp nhận được; nhưng nếu hơn 60% giá trị bị thiếu, an toàn hơn là xóa các bản ghi đó vì gán giá trị sẽ làm sai lệch mạnh hình dạng dữ liệu."
+      "explanation": "Giáo trình nêu ba cách xử lý giá trị thiếu: (1) để nguyên; (2) xóa bản ghi thiếu; (3) gán giá trị thay thế (thường là giá trị bình quân). Trong mục “Gán giá trị thay thế” (trang 24) và phần quy tắc chung (trang 25): nếu hơn 60% giá trị bị thiếu, an toàn hơn là xóa các bản ghi đó thay vì gán, vì việc gán giá trị sẽ có tác động lớn đến hình dạng của dữ liệu. Lưu ý: trang 23 cũng cảnh báo việc phải xóa từ 60% bản ghi trở lên có thể ảnh hưởng đáng kể đến phân tích — cả hai cách đều có rủi ro, nhưng khi đã hơn 60% giá trị bị thiếu thì giáo trình xem việc xóa bản ghi là an toàn hơn so với gán."
     },
     {
       "id": "c02-11",

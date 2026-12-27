@@ -260,6 +260,7 @@ img, svg { max-width: 100%; }
 }
 .icon-btn:hover { color: var(--ink); border-color: var(--line-strong); background: var(--surface-2); }
 .topbar-tools {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -270,13 +271,126 @@ img, svg { max-width: 100%; }
 .theme-toggle .icon-moon { display: block; }
 [data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
-.sound-toggle { margin-left: 0; transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease; }
+.sound-toggle, .music-toggle, .audio-settings-toggle { margin-left: 0; transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease; }
 .sound-toggle .icon-sound-on { display: block; }
 .sound-toggle .icon-sound-off { display: none; }
 .sound-toggle.is-off .icon-sound-on { display: none; }
 .sound-toggle.is-off .icon-sound-off { display: block; }
 .sound-toggle.is-off { color: var(--ink-3); }
-.sound-toggle:active { transform: scale(0.94); }
+.music-toggle .icon-music-on { display: block; }
+.music-toggle .icon-music-off { display: none; }
+.music-toggle.is-off .icon-music-on { display: none; }
+.music-toggle.is-off .icon-music-off { display: block; }
+.music-toggle.is-off { color: var(--ink-3); }
+.sound-toggle:active, .music-toggle:active, .audio-settings-toggle:active { transform: scale(0.94); }
+.audio-settings-toggle.is-active {
+  background: var(--surface-2);
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+/* Bảng âm lượng mở từ nút thanh trượt trên header */
+.audio-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 65;
+  width: min(310px, calc(100vw - 22px));
+  max-height: min(440px, calc(100vh - 76px));
+  max-height: min(440px, calc(100dvh - 76px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 14px 16px 13px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-2);
+}
+.audio-panel[hidden] { display: none; }
+.audio-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.audio-panel-head strong {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+.audio-panel-close {
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.audio-panel-close:hover { background: var(--surface-2); color: var(--ink); }
+.audio-control {
+  padding: 10px 0 4px;
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.audio-control.is-off .audio-control-head label { color: var(--ink-3); }
+.audio-control-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.audio-control-head label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.audio-state {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.audio-state.is-off { color: var(--ink-3); background: transparent; }
+.audio-range {
+  display: block;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+.audio-hint {
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  color: var(--ink-3);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+.audio-hint kbd {
+  padding: 1px 5px;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
 
 /* ---------- Main / views ---------- */
 .main { flex: 1 0 auto; outline: none; }
@@ -292,8 +406,8 @@ img, svg { max-width: 100%; }
 }
 
 @keyframes viewIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .loading-state {
@@ -2088,7 +2202,12 @@ img, svg { max-width: 100%; }
   .history-table td.num { white-space: normal; }
 }
 
-/* ---------- Điện thoại nhỏ (≤ 360px) ---------- */
+/* ---------- Điện thoại nhỏ: ẩn chữ thương hiệu để chừa chỗ cho 4 nút công cụ ---------- */
+@media (max-width: 420px) {
+  .brand-text { display: none; }
+}
+
+/* ---------- Điện thoại nhỏ (≤ 380px) ---------- */
 @media (max-width: 380px) {
   .view-inner { width: min(1180px, 100% - 22px); }
   .topbar-inner, .footer-inner { width: min(1180px, 100% - 22px); }
@@ -2136,6 +2255,8 @@ img, svg { max-width: 100%; }
   .btn { min-height: 44px; }
   .btn-sm { min-height: 40px; }
   .icon-btn { width: 42px; height: 42px; }
+  .audio-range { height: 40px; }
+  .audio-panel-close { width: 40px; height: 40px; }
   .chip { padding: 10px 14px; min-height: 40px; }
   .option { padding: 14px 15px; }
   .pal-btn { min-height: 44px; height: auto; }
@@ -2182,7 +2303,7 @@ img, svg { max-width: 100%; }
   .hero { padding-top: 2px; }
 }
 
-@media (max-height: 540px) and (orientation: landscape) and (max-width: 600px) {
+@media (max-height: 540px) and (orientation: landscape) and (max-width: 720px) {
   .brand-text { display: none; }
   .main-nav a { padding: 9px 6px; font-size: 0.76rem; }
 }

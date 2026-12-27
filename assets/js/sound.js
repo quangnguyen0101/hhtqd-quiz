@@ -1,8 +1,15 @@
 /* ==========================================================================
    HHTQD · Ôn tập — sound.js
-   Hiệu ứng âm thanh tổng hợp trực tiếp bằng Web Audio API (không cần file mp3).
-   Phong cách: gõ gỗ / marimba ấm, âm lượng nhỏ, không gây chói tai.
-   Phơi ra: window.QuizSound = { play(name), setEnabled(bool), isEnabled(), supported }
+   - Hiệu ứng âm thanh ngắn (gõ gỗ / marimba) khi làm bài.
+   - Nhạc nền ambient rất nhỏ: vòng hợp âm ấm Cmaj7 – Am7 – Fmaj7 – G6,
+     pad chậm + bass nhẹ + giai điệu marimba thưa, có echo mờ.
+   Tất cả được tổng hợp trực tiếp bằng Web Audio API (không cần file mp3),
+   với 2 bus âm lượng độc lập: hiệu ứng (sfx) và nhạc nền (music).
+   Phơi ra: window.QuizSound = {
+     play(name), setSfxEnabled(bool), setSfxVolume(0..1), setMusicEnabled(bool),
+     setMusicVolume(0..1), isSfxEnabled(), isMusicEnabled(), getSfxVolume(),
+     getMusicVolume(), unlock(), supported
+   }
    ========================================================================== */
 (() => {
   'use strict';
@@ -10,9 +17,20 @@
   const AudioCtx = window.AudioContext || window.webkitAudioContext;
   let ctx = null;
   let master = null;
-  let enabled = true;
-  let unlocked = false;
+  let sfxBus = null;
+  let musicBus = null;
 
+  let unlocked = false;
+  let sfxEnabled = true;
+  let musicEnabled = true;
+  let sfxVolume = 0.8;
+  let musicVolume = 0.16;
+
+  const clamp01 = (v) => Math.min(1, Math.max(0, Number.isFinite(Number(v)) ? Number(v) : 0));
+
+  // ---------------------------------------------------------------------------
+  // Khởi tạo AudioContext + các bus
+  // ---------------------------------------------------------------------------
   function ensureContext() {
     if (!AudioCtx) return null;
     if (!ctx) {
@@ -20,6 +38,14 @@
         ctx = new AudioCtx();
         master = ctx.createGain();
         master.gain.value = 0.9;
+
+        sfxBus = ctx.createGain();
+        sfxBus.gain.value = sfxVolume;
+        sfxBus.connect(master);
+
+        musicBus = ctx.createGain();
+        musicBus.gain.value = 0; // sẽ fade-in khi bật nhạc
+
         // Nén nhẹ để nhiều nốt vang cùng lúc không bị vỡ tiếng
         if (typeof ctx.createDynamicsCompressor === 'function') {
           const comp = ctx.createDynamicsCompressor();
@@ -33,9 +59,28 @@
         } else {
           master.connect(ctx.destination);
         }
+
+        // Bus nhạc nền: đường khô + delay mờ tạo không gian nhẹ
+        musicBus.connect(master);
+        if (typeof ctx.createDelay === 'function') {
+          const delay = ctx.createDelay(1.0);
+          delay.delayTime.value = 0.42;
+          const feedback = ctx.createGain();
+          feedback.gain.value = 0.26;
+          const wet = ctx.createGain();
+          wet.gain.value = 0.22;
+          const tone = ctx.createBiquadFilter();
+          tone.type = 'lowpass';
+          tone.frequency.value = 1600;
+          musicBus.connect(tone);
+          tone.connect(delay);
+          delay.connect(feedback);
+          feedback.connect(delay);
+          delay.connect(wet);
+          wet.connect(master);
+        }
       } catch (err) {
-        ctx = null;
-        master = null;
+        ctx = null; master = null; sfxBus = null; musicBus = null;
         return null;
       }
     }
@@ -45,11 +90,24 @@
     return ctx;
   }
 
-  // Một nốt đơn với đường bao ADSR đơn giản (attack nhanh, tắt dần theo hàm mũ)
+  function fadeParam(param, target, timeConstant) {
+    if (!ctx || !param) return;
+    const now = ctx.currentTime;
+    try {
+      param.cancelScheduledValues(now);
+      param.setTargetAtTime(target, now, Math.max(0.02, timeConstant));
+    } catch (err) {
+      param.value = target;
+    }
+  }
+
+  // ---------------------------------------------------------------------------
+  // Hiệu ứng âm thanh ngắn (bus sfx)
+  // ---------------------------------------------------------------------------
   function tone(opt) {
-    if (!enabled) return;
+    if (!sfxEnabled) return;
     const c = ensureContext();
-    if (!c) return;
+    if (!c || !sfxBus) return;
     const {
       freq,
       start = 0,
@@ -69,7 +127,7 @@
     g.gain.exponentialRampToValueAtTime(Math.max(0.0002, gain), t0 + attack);
     g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
     osc.connect(g);
-    g.connect(master);
+    g.connect(sfxBus);
     osc.start(t0);
     osc.stop(t0 + dur + 0.04);
     osc.onended = () => {
@@ -85,7 +143,7 @@
   }
 
   const sounds = {
-    // Chọn / bỏ chọn đáp án trong đề thi hoặc câu nhiều đáp án: tiếng gõ rất khẽ
+    // Chọn / bỏ chọn đáp án: tiếng gõ rất khẽ
     select() {
       tone({ freq: 620, endFreq: 540, dur: 0.06, gain: 0.045, type: 'triangle' });
     },
@@ -114,13 +172,13 @@
     tickUrgent() {
       tone({ freq: 1046.5, dur: 0.045, gain: 0.045, type: 'triangle' });
     },
-    // Hoàn thành bài luyện tập (mức khá): hai nốt ấm G4 → C5 kèm họa âm
+    // Hoàn thành bài luyện tập (mức khá): G4 → C5 ấm
     complete() {
       pluck(392, 0, 0.075, 0.32);
       pluck(523.25, 0.13, 0.09, 0.55);
       tone({ freq: 659.25, start: 0.13, dur: 0.5, gain: 0.024, type: 'sine' });
     },
-    // Đạt yêu cầu / điểm cao: hợp âm rải C5 – E5 – G5 – C6 rồi giữ hợp âm ấm
+    // Đạt yêu cầu / điểm cao: hợp âm rải C5 – E5 – G5 – C6
     pass() {
       pluck(523.25, 0, 0.085, 0.32);
       pluck(659.25, 0.11, 0.085, 0.32);
@@ -130,7 +188,7 @@
       tone({ freq: 783.99, start: 0.33, dur: 0.75, gain: 0.03, type: 'sine' });
       tone({ freq: 1568, start: 0.55, dur: 0.5, gain: 0.016, type: 'sine' });
     },
-    // Chưa đạt ngưỡng thi: ba nốt đi xuống nhẹ nhàng, mang tính động viên
+    // Chưa đạt ngưỡng thi: ba nốt đi xuống nhẹ nhàng, động viên
     fail() {
       pluck(392, 0, 0.075, 0.32);
       pluck(329.63, 0.15, 0.075, 0.34);
@@ -139,8 +197,176 @@
     },
   };
 
+  // ---------------------------------------------------------------------------
+  // Nhạc nền: vòng hợp âm ấm, chậm, không lời
+  // ---------------------------------------------------------------------------
+  const BPM = 72;
+  const BEAT = 60 / BPM;
+  const CHORD_BEATS = 8;
+  const MUSIC_CHORDS = [
+    {
+      // Cmaj7
+      pad: [130.81, 196.0, 246.94, 329.63],
+      bass: 65.41,
+      melody: [[0.5, 659.25], [2.5, 783.99], [4.5, 523.25], [6.5, 587.33]],
+    },
+    {
+      // Am7
+      pad: [110.0, 164.81, 196.0, 261.63],
+      bass: 55.0,
+      melody: [[0.5, 523.25], [2.5, 659.25], [4.5, 440.0], [6.5, 392.0]],
+    },
+    {
+      // Fmaj7
+      pad: [174.61, 220.0, 261.63, 329.63],
+      bass: 87.31,
+      melody: [[0.5, 440.0], [2.5, 523.25], [4.5, 659.25], [6.5, 523.25]],
+    },
+    {
+      // G6
+      pad: [196.0, 246.94, 293.66, 329.63],
+      bass: 98.0,
+      melody: [[0.5, 493.88], [2.5, 587.33], [4.5, 392.0], [6.5, 587.33]],
+    },
+  ];
+
+  let musicTimer = null;
+  let musicNextTime = 0;
+  let musicChordIndex = 0;
+
+  function musicPad(freq, t0, dur, gain) {
+    const c = ctx;
+    const env = c.createGain();
+    env.gain.setValueAtTime(0.0001, t0);
+    env.gain.linearRampToValueAtTime(gain, t0 + 1.5);
+    env.gain.setValueAtTime(gain, t0 + Math.max(1.5, dur - 2.0));
+    env.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    env.connect(musicBus);
+    const layers = [
+      { type: 'sine', detune: 3, gain: 1 },
+      { type: 'triangle', detune: -4, gain: 0.42 },
+    ];
+    layers.forEach((layer) => {
+      const osc = c.createOscillator();
+      const g = c.createGain();
+      osc.type = layer.type;
+      osc.frequency.setValueAtTime(freq, t0);
+      if (osc.detune) osc.detune.setValueAtTime(layer.detune, t0);
+      g.gain.value = layer.gain;
+      osc.connect(g);
+      g.connect(env);
+      osc.start(t0);
+      osc.stop(t0 + dur + 0.05);
+      osc.onended = () => {
+        try { osc.disconnect(); g.disconnect(); } catch (err) { /* bỏ qua */ }
+      };
+    });
+    setTimeout(() => {
+      try { env.disconnect(); } catch (err) { /* bỏ qua */ }
+    }, Math.max(0, (t0 + dur + 0.2 - c.currentTime) * 1000));
+  }
+
+  function musicBass(freq, t0, dur, gain) {
+    const c = ctx;
+    const osc = c.createOscillator();
+    const g = c.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(freq, t0);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.linearRampToValueAtTime(gain, t0 + 0.6);
+    g.gain.setValueAtTime(gain, t0 + Math.max(0.6, dur - 1.4));
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    osc.connect(g);
+    g.connect(musicBus);
+    osc.start(t0);
+    osc.stop(t0 + dur + 0.05);
+    osc.onended = () => {
+      try { osc.disconnect(); g.disconnect(); } catch (err) { /* bỏ qua */ }
+    };
+  }
+
+  function musicPluck(freq, t0, gain = 0.032, dur = 1.35) {
+    const c = ctx;
+    const notes = [
+      { f: freq, type: 'sine', g: gain, d: dur },
+      { f: freq * 2, type: 'triangle', g: gain * 0.16, d: dur * 0.45 },
+    ];
+    notes.forEach((n) => {
+      const osc = c.createOscillator();
+      const g = c.createGain();
+      osc.type = n.type;
+      osc.frequency.setValueAtTime(n.f, t0);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(Math.max(0.0002, n.g), t0 + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + n.d);
+      osc.connect(g);
+      g.connect(musicBus);
+      osc.start(t0);
+      osc.stop(t0 + n.d + 0.05);
+      osc.onended = () => {
+        try { osc.disconnect(); g.disconnect(); } catch (err) { /* bỏ qua */ }
+      };
+    });
+  }
+
+  function scheduleChord(index, t0) {
+    const chord = MUSIC_CHORDS[index % MUSIC_CHORDS.length];
+    const chordDur = CHORD_BEATS * BEAT;
+    chord.pad.forEach((f) => musicPad(f, t0, chordDur + 2.0, 0.021));
+    musicBass(chord.bass, t0, chordDur + 1.2, 0.03);
+    chord.melody.forEach(([beat, f]) => musicPluck(f, t0 + beat * BEAT, 0.032, 1.35));
+  }
+
+  function musicTick() {
+    if (!ctx || !musicBus || !musicEnabled || !unlocked || document.hidden) return;
+    const now = ctx.currentTime;
+    if (musicNextTime < now - 0.15) musicNextTime = now + 0.08;
+    let guard = 0;
+    while (musicNextTime < now + 1.4 && guard < 4) {
+      scheduleChord(musicChordIndex, musicNextTime);
+      musicChordIndex = (musicChordIndex + 1) % MUSIC_CHORDS.length;
+      musicNextTime += CHORD_BEATS * BEAT;
+      guard += 1;
+    }
+  }
+
+  function startMusic() {
+    if (!musicEnabled || !unlocked) return;
+    const c = ensureContext();
+    if (!c || !musicBus) return;
+    if (musicTimer) return;
+    musicNextTime = c.currentTime + 0.08;
+    musicChordIndex = 0;
+    fadeParam(musicBus.gain, musicVolume, 0.18); // fade-in nhẹ ~0.5 giây
+    musicTick();
+    musicTimer = setInterval(musicTick, 500);
+  }
+
+  function stopMusic(quick = false) {
+    if (musicTimer) {
+      clearInterval(musicTimer);
+      musicTimer = null;
+    }
+    if (ctx && musicBus) fadeParam(musicBus.gain, 0, quick ? 0.04 : 0.12);
+  }
+
+  // Tạm dừng khi chuyển tab, tự phát lại khi quay lại
+  if (typeof document !== 'undefined') {
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        if (musicTimer) { clearInterval(musicTimer); musicTimer = null; }
+        if (ctx && musicBus) fadeParam(musicBus.gain, 0, 0.05);
+      } else if (musicEnabled && unlocked && ctx) {
+        startMusic();
+      }
+    });
+  }
+
+  // ---------------------------------------------------------------------------
+  // API công khai
+  // ---------------------------------------------------------------------------
   function play(name) {
-    if (!enabled) return;
+    if (!sfxEnabled) return;
     const fn = sounds[name];
     if (!fn) return;
     try {
@@ -150,21 +376,50 @@
     }
   }
 
-  function setEnabled(next) {
-    enabled = !!next;
-    // Chỉ tạo AudioContext sau tương tác đầu tiên để tránh cảnh báo autoplay của trình duyệt
-    if (enabled && unlocked) ensureContext();
+  function setSfxEnabled(next) {
+    sfxEnabled = !!next;
+    if (sfxEnabled && unlocked) ensureContext();
   }
 
-  function isEnabled() {
-    return enabled;
+  function setSfxVolume(v) {
+    sfxVolume = clamp01(v);
+    if (ctx && sfxBus) fadeParam(sfxBus.gain, sfxVolume, 0.04);
   }
+
+  function setMusicEnabled(next) {
+    next = !!next;
+    if (musicEnabled === next) {
+      if (next && unlocked) startMusic();
+      return;
+    }
+    musicEnabled = next;
+    if (musicEnabled) {
+      if (unlocked) {
+        ensureContext();
+        startMusic();
+      }
+    } else {
+      stopMusic();
+    }
+  }
+
+  function setMusicVolume(v) {
+    musicVolume = clamp01(v);
+    if (ctx && musicBus && musicEnabled && unlocked && !document.hidden) {
+      fadeParam(musicBus.gain, musicVolume, 0.06);
+    }
+  }
+
+  function isSfxEnabled() { return sfxEnabled; }
+  function isMusicEnabled() { return musicEnabled; }
 
   // Trình duyệt chỉ cho phép phát âm thanh sau tương tác đầu tiên của người dùng
   function unlock() {
     if (unlocked) return;
     unlocked = true;
-    if (enabled) ensureContext();
+    if (!sfxEnabled && !musicEnabled) return;
+    ensureContext();
+    if (musicEnabled) startMusic();
   }
 
   if (typeof window !== 'undefined') {
@@ -174,8 +429,17 @@
 
   window.QuizSound = {
     play,
-    setEnabled,
-    isEnabled,
+    setSfxEnabled,
+    setSfxVolume,
+    setMusicEnabled,
+    setMusicVolume,
+    isSfxEnabled,
+    isMusicEnabled,
+    getSfxVolume: () => sfxVolume,
+    getMusicVolume: () => musicVolume,
+    // tương thích ngược với tên cũ
+    setEnabled: setSfxEnabled,
+    isEnabled: isSfxEnabled,
     unlock,
     supported: !!AudioCtx,
   };

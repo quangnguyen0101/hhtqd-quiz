@@ -48,7 +48,6 @@
     totalQuestions: 0,
   };
 
-  let store = loadStore();
   let session = loadJson(sessionStorage, SESSION_KEY);
   if (!session || !Array.isArray(session.qids)) session = null;
   let lastResult = loadJson(sessionStorage, RESULT_KEY);
@@ -69,8 +68,32 @@
   // ---------------------------------------------------------------------------
   // Lưu trữ cục bộ
   // ---------------------------------------------------------------------------
+  const DEFAULT_SETTINGS = {
+    theme: 'auto',
+    sound: true,
+    music: true,
+    sfxVolume: 0.8,
+    musicVolume: 0.16,
+  };
+
+  function clampVolume(value, fallback) {
+    const n = Number(value);
+    return Number.isFinite(n) ? Math.min(1, Math.max(0, n)) : fallback;
+  }
+
+  function normalizeSettings(raw) {
+    const merged = { ...DEFAULT_SETTINGS, ...(raw && typeof raw === 'object' ? raw : {}) };
+    return {
+      theme: merged.theme === 'light' || merged.theme === 'dark' ? merged.theme : 'auto',
+      sound: merged.sound !== false,
+      music: merged.music !== false,
+      sfxVolume: clampVolume(merged.sfxVolume, DEFAULT_SETTINGS.sfxVolume),
+      musicVolume: clampVolume(merged.musicVolume, DEFAULT_SETTINGS.musicVolume),
+    };
+  }
+
   function defaultStore() {
-    return { progress: {}, bookmarks: {}, attempts: [], settings: { theme: 'auto', sound: true } };
+    return { progress: {}, bookmarks: {}, attempts: [], settings: { ...DEFAULT_SETTINGS } };
   }
 
   function loadStore() {
@@ -84,7 +107,7 @@
         progress: parsed.progress && typeof parsed.progress === 'object' ? parsed.progress : {},
         bookmarks: parsed.bookmarks && typeof parsed.bookmarks === 'object' ? parsed.bookmarks : {},
         attempts: Array.isArray(parsed.attempts) ? parsed.attempts : [],
-        settings: { ...defaultStore().settings, ...(parsed.settings || {}) },
+        settings: normalizeSettings(parsed.settings),
       };
     } catch (err) {
       return defaultStore();
@@ -94,6 +117,8 @@
   function saveStore() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (err) { /* bỏ qua */ }
   }
+
+  let store = loadStore();
 
   function loadJson(storage, key) {
     try {
@@ -258,15 +283,75 @@
     return store.settings.sound !== false;
   }
 
-  function applySoundSetting() {
-    const on = isSoundOn();
-    if (window.QuizSound) window.QuizSound.setEnabled(on);
-    const btn = $('#sound-toggle');
-    if (!btn) return;
-    btn.classList.toggle('is-off', !on);
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    btn.setAttribute('aria-label', on ? 'Tắt âm thanh' : 'Bật âm thanh');
-    btn.title = on ? 'Tắt âm thanh (S)' : 'Bật âm thanh (S)';
+  function isMusicOn() {
+    return store.settings.music !== false;
+  }
+
+  function sfxVolumeValue() {
+    return clampVolume(store.settings.sfxVolume, DEFAULT_SETTINGS.sfxVolume);
+  }
+
+  function musicVolumeValue() {
+    return clampVolume(store.settings.musicVolume, DEFAULT_SETTINGS.musicVolume);
+  }
+
+  function pushAudioToEngine() {
+    const qs = window.QuizSound;
+    if (!qs) return;
+    if (typeof qs.setSfxEnabled === 'function') qs.setSfxEnabled(isSoundOn());
+    else if (typeof qs.setEnabled === 'function') qs.setEnabled(isSoundOn());
+    if (typeof qs.setSfxVolume === 'function') qs.setSfxVolume(sfxVolumeValue());
+    if (typeof qs.setMusicEnabled === 'function') qs.setMusicEnabled(isMusicOn());
+    if (typeof qs.setMusicVolume === 'function') qs.setMusicVolume(musicVolumeValue());
+  }
+
+  function updateAudioUi() {
+    const sfxOn = isSoundOn();
+    const musicOn = isMusicOn();
+    const sfxPct = Math.round(sfxVolumeValue() * 100);
+    const musicPct = Math.round(musicVolumeValue() * 100);
+
+    const soundBtn = $('#sound-toggle');
+    if (soundBtn) {
+      soundBtn.classList.toggle('is-off', !sfxOn);
+      soundBtn.setAttribute('aria-pressed', sfxOn ? 'true' : 'false');
+      soundBtn.setAttribute('aria-label', sfxOn ? 'Tắt âm thanh' : 'Bật âm thanh');
+      soundBtn.title = sfxOn ? 'Tắt âm thanh (S)' : 'Bật âm thanh (S)';
+    }
+
+    const musicBtn = $('#music-toggle');
+    if (musicBtn) {
+      musicBtn.classList.toggle('is-off', !musicOn);
+      musicBtn.setAttribute('aria-pressed', musicOn ? 'true' : 'false');
+      musicBtn.setAttribute('aria-label', musicOn ? 'Tắt nhạc nền' : 'Bật nhạc nền');
+      musicBtn.title = musicOn ? 'Tắt nhạc nền (N)' : 'Bật nhạc nền (N)';
+    }
+
+    const sfxRange = $('#sfx-volume');
+    if (sfxRange) sfxRange.value = String(sfxPct);
+    const musicRange = $('#music-volume');
+    if (musicRange) musicRange.value = String(musicPct);
+    const sfxLabel = $('#sfx-volume-label');
+    if (sfxLabel) sfxLabel.textContent = `Hiệu ứng · ${sfxPct}%`;
+    const musicLabel = $('#music-volume-label');
+    if (musicLabel) musicLabel.textContent = `Nhạc nền · ${musicPct}%`;
+    const sfxState = $('#sfx-state');
+    if (sfxState) {
+      sfxState.textContent = sfxOn ? 'Đang bật' : 'Đang tắt';
+      sfxState.classList.toggle('is-off', !sfxOn);
+    }
+    const musicState = $('#music-state');
+    if (musicState) {
+      musicState.textContent = musicOn ? 'Đang bật' : 'Đang tắt';
+      musicState.classList.toggle('is-off', !musicOn);
+    }
+    $('#sfx-control')?.classList.toggle('is-off', !sfxOn);
+    $('#music-control')?.classList.toggle('is-off', !musicOn);
+  }
+
+  function applyAudioSettings() {
+    pushAudioToEngine();
+    updateAudioUi();
   }
 
   function playSound(name) {
@@ -278,9 +363,54 @@
     const next = !isSoundOn();
     store.settings.sound = next;
     saveStore();
-    applySoundSetting();
+    applyAudioSettings();
     if (next) playSound('bookmark');
     showToast(next ? 'Đã bật âm thanh' : 'Đã tắt âm thanh');
+  }
+
+  function toggleMusic() {
+    const next = !isMusicOn();
+    store.settings.music = next;
+    saveStore();
+    applyAudioSettings();
+    showToast(next ? 'Đã bật nhạc nền' : 'Đã tắt nhạc nền');
+  }
+
+  let lastVolumePreview = 0;
+  function setChannelVolume(kind, value, preview = false) {
+    const fallback = kind === 'sfx' ? DEFAULT_SETTINGS.sfxVolume : DEFAULT_SETTINGS.musicVolume;
+    const next = clampVolume(value, fallback);
+    if (kind === 'sfx') {
+      store.settings.sfxVolume = next;
+      if (window.QuizSound && typeof window.QuizSound.setSfxVolume === 'function') window.QuizSound.setSfxVolume(next);
+      if (preview && isSoundOn()) {
+        const now = Date.now();
+        if (now - lastVolumePreview > 110) {
+          lastVolumePreview = now;
+          playSound('select');
+        }
+      }
+    } else {
+      store.settings.musicVolume = next;
+      if (window.QuizSound && typeof window.QuizSound.setMusicVolume === 'function') window.QuizSound.setMusicVolume(next);
+    }
+    saveStore();
+    updateAudioUi();
+  }
+
+  function setAudioPanel(open) {
+    const panel = $('#audio-panel');
+    const btn = $('#audio-settings-toggle');
+    if (!panel || !btn) return;
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.classList.toggle('is-active', open);
+    if (open) updateAudioUi();
+  }
+
+  function closeAudioPanel() {
+    const panel = $('#audio-panel');
+    if (panel && !panel.hidden) setAudioPanel(false);
   }
 
   darkQuery.addEventListener('change', () => {
@@ -422,6 +552,7 @@
   }
 
   function handleRoute() {
+    closeAudioPanel();
     const route = parseRoute();
     if (route === 'quiz' && !session) { location.replace('#/home'); return; }
     if (route === 'result' && !lastResult) { location.replace('#/home'); return; }
@@ -2179,12 +2310,12 @@
           danger: true,
         });
         if (!ok) return;
-        const { theme, sound } = store.settings;
+        const savedSettings = normalizeSettings(store.settings);
         store = defaultStore();
-        store.settings.theme = theme;
-        store.settings.sound = sound;
+        store.settings = savedSettings;
         saveStore();
-        applySoundSetting();
+        applyTheme();
+        applyAudioSettings();
         session = null;
         saveSession();
         lastResult = null;
@@ -2203,8 +2334,43 @@
     $('#theme-toggle').addEventListener('click', toggleTheme);
     const soundBtn = $('#sound-toggle');
     if (soundBtn) soundBtn.addEventListener('click', toggleSound);
+    const musicBtn = $('#music-toggle');
+    if (musicBtn) musicBtn.addEventListener('click', toggleMusic);
+
+    const audioToggle = $('#audio-settings-toggle');
+    if (audioToggle) {
+      audioToggle.addEventListener('click', () => {
+        const panel = $('#audio-panel');
+        setAudioPanel(!!(panel && panel.hidden));
+      });
+    }
+    const audioClose = $('#audio-panel-close');
+    if (audioClose) {
+      audioClose.addEventListener('click', () => {
+        setAudioPanel(false);
+        audioToggle?.focus();
+      });
+    }
+    const sfxRange = $('#sfx-volume');
+    if (sfxRange) sfxRange.addEventListener('input', () => setChannelVolume('sfx', Number(sfxRange.value) / 100, true));
+    const musicRange = $('#music-volume');
+    if (musicRange) musicRange.addEventListener('input', () => setChannelVolume('music', Number(musicRange.value) / 100));
+
+    document.addEventListener('pointerdown', (e) => {
+      const panel = $('#audio-panel');
+      if (!panel || panel.hidden) return;
+      if (panel.contains(e.target) || audioToggle?.contains(e.target)) return;
+      setAudioPanel(false);
+    });
+
     document.addEventListener('keydown', (e) => {
       if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
+      const panel = $('#audio-panel');
+      if (e.key === 'Escape' && panel && !panel.hidden) {
+        setAudioPanel(false);
+        audioToggle?.focus();
+        return;
+      }
       const dlg = $('#modal');
       if (dlg && dlg.open) return;
       const tag = (e.target && e.target.tagName ? e.target.tagName : '').toLowerCase();
@@ -2212,6 +2378,9 @@
       if (e.key === 's' || e.key === 'S') {
         e.preventDefault();
         toggleSound();
+      } else if (e.key === 'n' || e.key === 'N') {
+        e.preventDefault();
+        toggleMusic();
       }
     });
     bindModal();
@@ -2247,7 +2416,7 @@
   async function init() {
     applyTheme();
     bindShellEvents();
-    applySoundSetting();
+    applyAudioSettings();
     try {
       await loadData();
     } catch (err) {

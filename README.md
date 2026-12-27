@@ -3,7 +3,7 @@
 Web quiz tĩnh giúp ôn tập môn **Hệ hỗ trợ quyết định và trí tuệ kinh doanh** (DSS & BI), bám sát tài liệu gốc 7 chương (Chương 1–6 và Chương 11) và **ma trận đề thi cuối kỳ theo chuẩn đầu ra (LO)**.
 
 - 🌐 **Học trực tuyến (GitHub Pages):** <https://quangnguyen0101.github.io/hhtqd-quiz/>
-- 📚 **Ngân hàng câu hỏi:** 154 câu trắc nghiệm (có giải thích chi tiết) + sổ tay lý thuyết cho cả 7 chương.
+- 📚 **Ngân hàng câu hỏi:** 280 câu trắc nghiệm (có giải thích chi tiết) + sổ tay lý thuyết cho cả 7 chương.
 - 🎯 **Thi cuối kỳ mô phỏng:** 60 câu / 70 phút, rút ngẫu nhiên đúng số câu từng ô theo ma trận LO (xem bên dưới).
 - 💾 **Không cần máy chủ, không cần đăng nhập:** tiến độ học tập được lưu ngay trên trình duyệt của bạn.
 
@@ -15,7 +15,7 @@ Web quiz tĩnh giúp ôn tập môn **Hệ hỗ trợ quyết định và trí t
 
 | Tính năng | Mô tả |
 | --- | --- |
-| **Thi cuối kỳ mô phỏng** | 60 câu / 70 phút theo đúng ma trận LO: LO.1 (15) · LO.2 (15) · LO.3 (15) · LO.4 (15). Mỗi lần vào thi bốc ngẫu nhiên câu từ ngân hàng (154 câu), đảo thứ tự câu; đồng hồ đếm ngược, hết giờ tự động nộp; xem lại bài theo từng mục tiêu LO. |
+| **Thi cuối kỳ mô phỏng** | 60 câu / 70 phút theo đúng ma trận LO: LO.1 (15) · LO.2 (15) · LO.3 (15) · LO.4 (15). Mỗi lần vào thi bốc ngẫu nhiên câu từ ngân hàng (280 câu), đảo thứ tự câu; đồng hồ đếm ngược, hết giờ tự động nộp; xem lại bài theo từng mục tiêu LO. |
 | **Luyện tập** | Chọn chương, nguồn câu (tất cả / chưa nắm / sai gần nhất / đã đánh dấu), độ khó, số câu, trộn câu hỏi. Chấm ngay sau mỗi câu kèm đáp án đúng và giải thích. |
 | **Thi thử tự thiết kế** | Tự chọn chương, số câu (20 / 30 / 40 / 60 / tất cả), thời gian (tự động 1 phút/câu, 15–60 phút, không giới hạn), ngưỡng đạt. |
 | **Sổ tay ôn tập** | Tóm tắt ý chính, quy tắc – mô hình, công thức, thuật ngữ (có tìm kiếm) cho từng chương; link mở PDF gốc. |
@@ -30,23 +30,23 @@ Web quiz tĩnh giúp ôn tập môn **Hệ hỗ trợ quyết định và trí t
 
 | Nhóm LO | Mã LO | Nội dung | Câu trên đề | Ngân hàng | Chương |
 | --- | --- | --- | ---: | ---: | --- |
-| **LO.1** — Nền tảng & dữ liệu (15 câu) | LO.1.1.1 | Mô hình SOAR & trực quan hóa | 5 | 29 | C1.5, C1.6 |
-| | LO.1.2 | Giá trị, dữ liệu – thông tin, vai trò & 5 loại phân tích | 5 | 16 | C1.1–C1.4 |
-| | LO.1.3 | Nguồn dữ liệu, kiểu dữ liệu, ETL & đạo đức dữ liệu | 5 | 12 | C2 |
-| **LO.2** — Thống kê & phân tích khám phá (15 câu) | LO.2.1 | Lấy mẫu, thống kê & kiểm định | 5 | 16 | C3 |
-| | LO.2.2 | Phân tích mô tả | 5 | 11 | C4 (mô tả) |
-| | LO.2.3 | Phân tích chẩn đoán | 5 | 11 | C4 (chẩn đoán) |
-| **LO.3** — Dự đoán, đề xuất & công nghệ tiên tiến (15 câu) | LO.3.1 | Phân tích dự đoán | 5 | 11 | C5 (dự đoán) |
-| | LO.3.2 | Phân tích đề xuất | 5 | 11 | C5 (đề xuất) |
-| | LO.3.3 | Phân tích thích ứng/tự chủ & công nghệ xu hướng | 5 | 13 | C11 |
-| **LO.4** — Trực quan hóa & báo cáo (15 câu) | LO.4.1 | Biểu đồ & trực quan hóa khám phá/xác nhận | 8 | 13 | C6.1–C6.4 |
-| | LO.4.4 | Báo cáo, dashboard & kể chuyện dữ liệu | 7 | 11 | C6.5–C6.6 |
+| **LO.1** — Nền tảng & dữ liệu (15 câu) | LO.1.1.1 | Mô hình SOAR & trực quan hóa | 5 | 42 | C1.5, C1.6 |
+| | LO.1.2 | Giá trị, dữ liệu – thông tin, vai trò & 5 loại phân tích | 5 | 24 | C1.1–C1.4 |
+| | LO.1.3 | Nguồn dữ liệu, kiểu dữ liệu, ETL & đạo đức dữ liệu | 5 | 37 | C2 |
+| **LO.2** — Thống kê & phân tích khám phá (15 câu) | LO.2.1 | Lấy mẫu, thống kê & kiểm định | 5 | 31 | C3 |
+| | LO.2.2 | Phân tích mô tả | 5 | 19 | C4 (mô tả) |
+| | LO.2.3 | Phân tích chẩn đoán | 5 | 19 | C4 (chẩn đoán) |
+| **LO.3** — Dự đoán, đề xuất & công nghệ tiên tiến (15 câu) | LO.3.1 | Phân tích dự đoán | 5 | 19 | C5 (dự đoán) |
+| | LO.3.2 | Phân tích đề xuất | 5 | 19 | C5 (đề xuất) |
+| | LO.3.3 | Phân tích thích ứng/tự chủ & công nghệ xu hướng | 5 | 26 | C11 |
+| **LO.4** — Trực quan hóa & báo cáo (15 câu) | LO.4.1 | Biểu đồ & trực quan hóa khám phá/xác nhận | 8 | 23 | C6.1–C6.4 |
+| | LO.4.4 | Báo cáo, dashboard & kể chuyện dữ liệu | 7 | 21 | C6.5–C6.6 |
 | | LO.4.3 | Phối hợp nhóm & bảo vệ kết quả | 0 | 0 | — |
-| **Tổng** | | | **60** | **154** | 7 chương |
+| **Tổng** | | | **60** | **280** | 7 chương |
 
-Phân bổ câu hỏi theo chương: Chương 1 **45** · Chương 2 **12** · Chương 3 **16** · Chương 4 **22** · Chương 5 **22** · Chương 6 **24** · Chương 11 **13**.
+Phân bổ câu hỏi theo chương: Chương 1 **66** · Chương 2 **37** · Chương 3 **31** · Chương 4 **38** · Chương 5 **38** · Chương 6 **44** · Chương 11 **26**.
 
-Mỗi ô kiến thức có ngân hàng câu hỏi nhiều hơn số câu được rút (2×–5,8×), nhờ đó mỗi lần thi cuối kỳ mô phỏng cho một đề khác nhau nhưng vẫn bao quát đủ mọi phần của đề cương. Chạy `node scripts/validate-data.mjs` để xem bảng đối chiếu này bất cứ lúc nào.
+Mỗi ô kiến thức có ngân hàng câu hỏi nhiều hơn số câu được rút (3×–8,4×), nhờ đó mỗi lần thi cuối kỳ mô phỏng cho một đề khác nhau nhưng vẫn bao quát đủ mọi phần của đề cương. Chạy `node scripts/validate-data.mjs` để xem bảng đối chiếu này bất cứ lúc nào.
 
 ---
 

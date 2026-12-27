@@ -211,6 +211,214 @@
       ],
       "answer": 3,
       "explanation": "Dashboard thường tập trung vào các chỉ số hiệu suất chính (KPI) và có thể tương tác để xem doanh nghiệp từ nhiều góc độ. Cockpit (buồng lái quản trị) đưa dashboard lên tầm cao mới: mô hình hóa các động lực kinh doanh cốt lõi, dự đoán các kịch bản, xây dựng mô phỏng what-if, hiển thị và liên kết nhiều dashboard trong không gian trực quan để ban quản lý tập trung vào ngoại lệ, điểm cần can thiệp và cơ hội kinh doanh (P&G sử dụng từ năm 2008 với hai màn hình lớn 32 × 8 feet)."
+    },
+    {
+      "id": "c11-14",
+      "topic": "11.1 Phân tích kinh doanh thích ứng/tự chủ",
+      "lo": "LO.3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Phân tích thích ứng/tự chủ còn được gọi bằng tên nào khác?",
+      "options": [
+        "Phân tích đề xuất (prescriptive analytics).",
+        "Phân tích nhận thức (cognitive analytics).",
+        "Phân tích mô tả (descriptive analytics).",
+        "Phân tích chẩn đoán (diagnostic analytics)."
+      ],
+      "answer": 1,
+      "explanation": "Phân tích thích ứng/tự chủ (adaptive/autonomous analytics) còn được gọi là phân tích nhận thức (cognitive analytics): bắt chước khả năng phán đoán, lập luận của con người để tạo insight từ dữ liệu có cấu trúc và phi cấu trúc."
+    },
+    {
+      "id": "c11-15",
+      "topic": "11.1 Phân tích kinh doanh thích ứng/tự chủ",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo giáo trình, công nghệ lặp (reiterative technology) trong phân tích thích ứng/tự chủ vận hành theo trình tự nào?",
+      "options": [
+        "Thực thi → rà soát môi trường → thích ứng → thực thi quyết định mới.",
+        "Thu thập dữ liệu → làm sạch → trực quan hóa → báo cáo tĩnh cuối cùng.",
+        "Xác định câu hỏi → thu thập dữ liệu → phân tích → báo cáo một lần.",
+        "Dự đoán kết quả → kiểm định → xóa ngoại lai → cố định mô hình."
+      ],
+      "answer": 0,
+      "explanation": "Phân tích thích ứng/tự chủ dùng công nghệ lặp (reiterative technology): thực thi quyết định → rà soát môi trường → thích ứng → thực thi quyết định mới, liên tục học hỏi và tự điều chỉnh khi có dữ liệu/kết quả mới."
+    },
+    {
+      "id": "c11-16",
+      "topic": "11.2 Các phương pháp phân tích nâng cao",
+      "lo": "LO.3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Theo ma trận các hình thức AI, Gmail tự động phân loại email thành Primary, Social, Promotions thuộc loại nào?",
+      "options": [
+        "Tự động hóa tác vụ hiện có (automation).",
+        "Trí tuệ hỗ trợ (assisted intelligence).",
+        "Trí tuệ tăng cường (augmented intelligence).",
+        "Trí tuệ tự chủ (autonomous intelligence)."
+      ],
+      "answer": 1,
+      "explanation": "Gmail phân loại email theo quy tắc lập trình cứng và vẫn có con người quyết định xử lý email — thuộc trí tuệ hỗ trợ (assisted intelligence). Netflix gợi ý nội dung là trí tuệ tăng cường; robocar là trí tuệ tự chủ."
+    },
+    {
+      "id": "c11-17",
+      "topic": "11.2 Các phương pháp phân tích nâng cao",
+      "lo": "LO.3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Netflix gợi ý phim dựa trên lịch sử xem và người dùng tự quyết định có xem hay không. Đây là ví dụ của hình thức AI nào?",
+      "options": [
+        "Trí tuệ tự chủ (autonomous intelligence).",
+        "Tự động hóa tác vụ hiện có (automation).",
+        "Trí tuệ tăng cường (augmented intelligence).",
+        "Trí tuệ hỗ trợ (assisted intelligence)."
+      ],
+      "answer": 2,
+      "explanation": "Theo ma trận các hình thức AI: Netflix gợi ý nội dung dựa trên lịch sử xem (hệ thống học hỏi/thích ứng) nhưng vẫn có con người quyết định xem hay không → trí tuệ tăng cường (augmented intelligence)."
+    },
+    {
+      "id": "c11-18",
+      "topic": "11.2 Các phương pháp phân tích nâng cao",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo giáo trình, học máy (machine learning) là gì?",
+      "options": [
+        "Các thuật toán cố định do con người lập trình để thực hiện một tác vụ.",
+        "Hệ thống phần cứng robot thực hiện thao tác vật lý trong các nhà máy.",
+        "Cơ sở dữ liệu quan hệ lưu trữ dữ liệu có cấu trúc của doanh nghiệp.",
+        "Kỹ thuật thống kê giúp máy tính học từ dữ liệu mà không cần lập trình rõ ràng."
+      ],
+      "answer": 3,
+      "explanation": "Học máy (machine learning) bao gồm các kỹ thuật thống kê cho phép máy tính “học” từ dữ liệu mà không cần được lập trình rõ ràng, tự động hóa việc xây dựng mô hình phân tích; thường dùng khai phá dữ liệu để tìm mẫu hình, bất thường và mối quan hệ."
+    },
+    {
+      "id": "c11-19",
+      "topic": "11.2 Các phương pháp phân tích nâng cao",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Mạng nơ-ron nhân tạo (ANN) thường gồm những thành phần nào?",
+      "options": [
+        "Lớp đầu vào, các lớp ẩn ở giữa và lớp đầu ra.",
+        "Bảng dữ liệu, khóa chính và khóa ngoại liên kết.",
+        "Bộ lọc, bảng điều khiển và báo cáo tĩnh.",
+        "Thuật toán tìm kiếm, cơ sở dữ liệu và máy chủ."
+      ],
+      "answer": 0,
+      "explanation": "Mạng nơ-ron nhân tạo (ANN) gồm các nút xử lý kết nối với nhau thành lớp: lớp đầu vào, các lớp ở giữa (biến đổi dữ liệu dựa trên trọng số và ngưỡng học từ dữ liệu huấn luyện) và lớp đầu ra. ANN có nhiều hơn ba lớp được gọi là học sâu."
+    },
+    {
+      "id": "c11-20",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Mục đích của máy khuyến nghị (recommendation engine) là gì?",
+      "options": [
+        "Quản lý tồn kho và lịch giao hàng hóa trong toàn chuỗi cung ứng.",
+        "Dùng thuật toán dự đoán nội dung, sản phẩm người dùng có thể thích.",
+        "Tự động lập hóa đơn và thu tiền khách hàng theo định kỳ hàng tháng.",
+        "Mã hóa dữ liệu thanh toán của khách hàng trước khi truyền qua mạng."
+      ],
+      "answer": 1,
+      "explanation": "Máy khuyến nghị (recommendation engine) là công cụ lọc dữ liệu dùng thuật toán để dự đoán những gì người dùng có thể thích hoặc không thích; hệ thống có thể thích ứng theo thời gian thực dựa trên hành vi và sở thích của người dùng."
+    },
+    {
+      "id": "c11-21",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Chatbot rules-based khác chatbot AI-based ở điểm nào?",
+      "options": [
+        "Rules-based dùng cho tổng đài điện thoại; AI-based chạy trên website.",
+        "Hai loại dùng cùng công nghệ NLP nhưng khác giao diện hiển thị.",
+        "Rules-based theo kịch bản lập trình sẵn; AI-based dùng NLP linh hoạt.",
+        "Rules-based dùng NLP; AI-based trả lời theo kịch bản lập trình sẵn."
+      ],
+      "answer": 2,
+      "explanation": "Chatbot rules-based trả lời theo các lệnh/kịch bản được lập trình sẵn; chatbot AI-based dùng xử lý ngôn ngữ tự nhiên (NLP) để hiểu ngôn ngữ và phản hồi linh hoạt hơn. Cả hai có thể dùng ở nhiều kênh như website, ứng dụng, tổng đài."
+    },
+    {
+      "id": "c11-22",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "AIOps (AI for IT Operations) được sử dụng chủ yếu để làm gì?",
+      "options": [
+        "Tự động hóa quy trình tuyển dụng nhân sự và phỏng vấn ứng viên.",
+        "Phân tích cảm xúc khách hàng trên mạng xã hội và bình luận.",
+        "Mô phỏng rủi ro tài chính bằng lấy mẫu ngẫu nhiên nhiều lần.",
+        "Dùng AI phân tích thời gian thực hạ tầng IT và tìm nguyên nhân gốc rễ."
+      ],
+      "answer": 3,
+      "explanation": "AIOps (AI for IT Operations) dùng AI để thu thập, phân tích và báo cáo theo thời gian thực về cơ sở hạ tầng IT; giúp ưu tiên vấn đề, phát hiện rủi ro, ngoại lệ và tìm nguyên nhân gốc rễ."
+    },
+    {
+      "id": "c11-23",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Nhà máy “tắt đèn” (lights-out factory) có đặc điểm nào?",
+      "options": [
+        "Tự động hóa gần như hoàn chỉnh, cần rất ít giám sát của con người.",
+        "Dừng sản xuất vào ban đêm để tiết kiệm điện năng.",
+        "Sản xuất các sản phẩm thân thiện với môi trường vào ban đêm.",
+        "Do con người vận hành thủ công để tiết kiệm chi phí điện năng."
+      ],
+      "answer": 0,
+      "explanation": "Nhà máy “tắt đèn” (lights-out factory) là nhà máy được tự động hóa gần như hoàn toàn, yêu cầu sự giám sát tối thiểu của con người nên không cần thắp sáng — ví dụ nhà máy FANUC của Nhật Bản."
+    },
+    {
+      "id": "c11-24",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Bảo trì dự đoán (predictive maintenance) khác bảo trì phòng ngừa theo lịch cố định ở điểm nào?",
+      "options": [
+        "Giảm số lần bảo trì bằng cách bỏ qua các cảnh báo từ cảm biến.",
+        "Dùng dữ liệu và dấu hiệu tình trạng để cảnh báo trước khi hỏng.",
+        "Thay thế linh kiện theo lịch cố định bất kể tình trạng thiết bị.",
+        "Sửa chữa thiết bị sau khi máy đã dừng hoạt động vì hỏng hóc."
+      ],
+      "answer": 1,
+      "explanation": "Bảo trì dự đoán (predictive maintenance) dùng dữ liệu lịch sử, ngữ cảnh và các chỉ báo dựa trên tình trạng để cảnh báo nhu cầu bảo trì trước khi thiết bị thực sự hỏng, thay vì thay linh kiện theo lịch cố định hoặc sửa chữa sau khi hỏng."
+    },
+    {
+      "id": "c11-25",
+      "topic": "11.4 Các công nghệ xu hướng",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Quá trình đào (mining) trong blockchain xác minh điều gì?",
+      "options": [
+        "Xác minh danh tính thật của người gửi và người nhận giao dịch.",
+        "Xác minh giá trị pháp lý của hợp đồng thông minh trong khối.",
+        "Xác minh khối hợp lệ bằng bằng chứng công việc, không kiểm chứng dữ liệu.",
+        "Xác minh tính chính xác của toàn bộ dữ liệu nằm bên trong mỗi khối."
+      ],
+      "answer": 2,
+      "explanation": "Thợ đào (miner) giải bài toán phức tạp theo bằng chứng công việc (proof-of-work) để xác minh khối là hợp lệ và nhận thưởng. Quá trình đào KHÔNG xác minh tính chính xác của dữ liệu bên trong khối; dữ liệu được bảo vệ nhờ liên kết mã băm giữa các khối."
+    },
+    {
+      "id": "c11-26",
+      "topic": "11.4 Các công nghệ xu hướng",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Hợp đồng thông minh (smart contract) là gì?",
+      "options": [
+        "Hợp đồng giấy được số hóa và lưu trong máy tính cá nhân.",
+        "Thỏa thuận miệng được ghi âm và lưu trên điện toán đám mây.",
+        "Chứng chỉ số xác thực danh tính người dùng ví điện tử.",
+        "Hợp đồng pháp lý tự thực thi được lập trình trong blockchain."
+      ],
+      "answer": 3,
+      "explanation": "Hợp đồng thông minh (smart contract) là các hợp đồng pháp lý tự thực thi được lập trình sẵn trong blockchain: khi điều kiện được thỏa mãn, hợp đồng tự động thực hiện mà không cần bên trung gian can thiệp."
     }
   ]
 }

@@ -355,6 +355,262 @@
       ],
       "answer": 1,
       "explanation": "Phân tích đào sâu (drill-down analytics) khám phá chi tiết hơn trong dữ liệu bằng cách tóm tắt dữ liệu ở nhiều cấp độ khác nhau và tìm kiếm mẫu hình/mối quan hệ giữa các biến (thường dùng bảng chéo, bảng xoay, sắp xếp và thao tác dữ liệu). Ví dụ của giáo trình: dùng bảng chéo với bảng xoay để đánh giá mẫu xe nào có biên lợi nhuận gộp cao nhất — giống như bóc từng lớp của củ hành để tiến tới phần lõi."
+    },
+    {
+      "id": "c04-23",
+      "topic": "4.4 Phân tích mô tả",
+      "lo": "LO.2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Doanh thu của một công ty năm ngoái là 250.000 USD, năm nay là 300.000 USD. Theo phân tích theo chiều ngang, phần trăm thay đổi doanh thu là bao nhiêu?",
+      "options": [
+        "Tăng 20,0%",
+        "Tăng 16,7%",
+        "Tăng 25,0%",
+        "Tăng 30,0%"
+      ],
+      "answer": 0,
+      "explanation": "Công thức phân tích theo chiều ngang: % thay đổi = (Giá trị mới − Giá trị cũ) ÷ Giá trị cũ × 100 = (300.000 − 250.000) ÷ 250.000 × 100 = 20%."
+    },
+    {
+      "id": "c04-24",
+      "topic": "4.4 Phân tích mô tả",
+      "lo": "LO.2.2",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Trong phân tích theo chiều dọc (vertical analysis) trên báo cáo kết quả hoạt động kinh doanh, số gốc (base) là gì?",
+      "options": [
+        "Tổng nợ phải trả.",
+        "Doanh thu thuần.",
+        "Tổng tài sản.",
+        "Lợi nhuận ròng."
+      ],
+      "answer": 1,
+      "explanation": "Trong phân tích theo chiều dọc: trên báo cáo kết quả hoạt động kinh doanh (income statement), số gốc là doanh thu thuần; trên bảng cân đối kế toán (balance sheet), số gốc là tổng tài sản."
+    },
+    {
+      "id": "c04-25",
+      "topic": "4.4 Phân tích mô tả",
+      "lo": "LO.2.2",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Phân tích theo chiều ngang (horizontal analysis) còn được gọi là gì?",
+      "options": [
+        "Phân tích theo chiều dọc (vertical analysis).",
+        "Phân tích hồi quy (regression analysis).",
+        "Phân tích xu hướng (trend analysis).",
+        "Phân tích tỷ số (ratio analysis)."
+      ],
+      "answer": 2,
+      "explanation": "Phân tích theo chiều ngang còn gọi là phân tích xu hướng: so sánh sự thay đổi về số tiền và tỷ lệ phần trăm của cùng một khoản mục qua thời gian, thực hiện theo hàng ngang từ kỳ này sang kỳ tiếp theo."
+    },
+    {
+      "id": "c04-26",
+      "topic": "4.4 Phân tích mô tả",
+      "lo": "LO.2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phân tích tỷ số tài chính thường so sánh hiệu quả hoạt động của công ty với đối tượng nào?",
+      "options": [
+        "Các quốc gia khác nhau hoặc các ngành không liên quan.",
+        "Các giao dịch ngân hàng chưa được ghi nhận trong kỳ.",
+        "Các giá trị ngoại lai trong phân phối chữ số đầu tiên.",
+        "Doanh nghiệp cùng ngành hoặc chính công ty qua thời gian."
+      ],
+      "answer": 3,
+      "explanation": "Phân tích tỷ số tính các tỷ số tài chính quan trọng (ROA, ROS, vòng quay tài sản, nợ trên vốn chủ sở hữu...) để đánh giá hiệu quả hoạt động và so sánh với các doanh nghiệp cùng ngành hoặc với chính công ty qua thời gian."
+    },
+    {
+      "id": "c04-27",
+      "topic": "4.4 Phân tích mô tả",
+      "lo": "LO.2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Kỹ thuật nào sau đây thuộc phân tích mô tả (descriptive analytics)?",
+      "options": [
+        "Tính tỷ trọng giá vốn hàng bán trên doanh thu thuần.",
+        "Kiểm định t so sánh thời gian cung ứng của hai nhà cung cấp.",
+        "Đối chiếu sổ cái chung với sao kê ngân hàng.",
+        "Dùng khớp mờ để tìm tên khách hàng trùng lặp."
+      ],
+      "answer": 0,
+      "explanation": "Tính tỷ trọng giá vốn hàng bán trên doanh thu thuần là phân tích theo chiều dọc — một kỹ thuật mô tả nhằm tóm tắt cơ cấu báo cáo tài chính. Ba phương án còn lại đều là kỹ thuật chẩn đoán: kiểm định thống kê, đối chiếu ngân hàng và khớp mờ."
+    },
+    {
+      "id": "c04-28",
+      "topic": "4.4 Phân tích mô tả",
+      "lo": "LO.2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Bảng xoay (PivotTable) trong Excel thường được dùng để làm gì?",
+      "options": [
+        "Dự báo chuỗi thời gian bằng mô hình hồi quy bội.",
+        "Nhóm, tổng hợp và khám phá dữ liệu theo nhiều góc nhìn.",
+        "Kiểm định phân phối chuẩn của các trường dữ liệu số.",
+        "Tạo mẫu ngẫu nhiên đại diện từ tổng thể cần nghiên cứu."
+      ],
+      "answer": 1,
+      "explanation": "Bảng xoay (PivotTable) là công cụ mạnh trong Excel giúp cắt nhỏ, phân tách, lọc, nhóm và tổng hợp dữ liệu theo nhiều chiều để khám phá dữ liệu trong phân tích khám phá/mô tả."
+    },
+    {
+      "id": "c04-29",
+      "topic": "4.4 Phân tích mô tả",
+      "lo": "LO.2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong ví dụ Tyson Foods, tỷ trọng giá vốn hàng bán trên doanh thu thuần giảm từ 87,53% xuống 86,13% cho thấy điều gì?",
+      "options": [
+        "Doanh thu thuần giảm 86,13% so với cùng kỳ năm trước.",
+        "Giá vốn hàng bán tăng đúng 87,53% so với cùng kỳ năm trước.",
+        "Tỷ lệ giá vốn trên doanh thu giảm, biên lợi nhuận được cải thiện.",
+        "Tỷ lệ giá vốn tăng mạnh khiến lợi nhuận gộp của công ty suy giảm."
+      ],
+      "answer": 2,
+      "explanation": "Phân tích theo chiều dọc tính tỷ trọng giá vốn hàng bán trên doanh thu thuần. Tỷ trọng giảm từ 87,53% xuống 86,13% cho thấy tỷ lệ giá vốn trên doanh thu giảm — một xu hướng tích cực đối với biên lợi nhuận."
+    },
+    {
+      "id": "c04-30",
+      "topic": "4.4 Phân tích mô tả",
+      "lo": "LO.2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phân tích mô tả tập trung vào việc tóm tắt điều gì?",
+      "options": [
+        "Nguyên nhân gốc rễ của các vấn đề kinh doanh đã xảy ra.",
+        "Kết quả tương lai dựa trên mô hình dự đoán xác suất.",
+        "Hành động tối ưu dưới các ràng buộc nguồn lực hiện có.",
+        "Các đặc điểm chính và xu hướng quá khứ của dữ liệu kinh doanh."
+      ],
+      "answer": 3,
+      "explanation": "Phân tích mô tả đặc tả, tóm tắt và tổ chức các đặc trưng/thuộc tính của dữ liệu để hiểu kết quả kinh doanh trong quá khứ, trả lời câu hỏi “Điều gì đã xảy ra? Điều gì đang diễn ra?”. Các phương án còn lại lần lượt thuộc chẩn đoán, dự đoán và đề xuất."
+    },
+    {
+      "id": "c04-31",
+      "topic": "4.5 Từ phân tích mô tả đến phân tích chẩn đoán",
+      "lo": "LO.2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo Định luật Benford, chữ số đầu tiên nào ít xuất hiện nhất và chiếm khoảng bao nhiêu?",
+      "options": [
+        "Chữ số 9, khoảng 4,6%.",
+        "Chữ số 1, khoảng 30,1%.",
+        "Chữ số 5, khoảng 7,9%.",
+        "Chữ số 2, khoảng 17,6%."
+      ],
+      "answer": 0,
+      "explanation": "Theo Định luật Benford, tần suất chữ số đầu tiên giảm dần từ chữ số 1 (khoảng 30,1%) đến chữ số 9 (khoảng 4,58% ≈ 4,6%). Phân phối lý thuyết cho từng chữ số d là log10(1 + 1/d)."
+    },
+    {
+      "id": "c04-32",
+      "topic": "4.5 Từ phân tích mô tả đến phân tích chẩn đoán",
+      "lo": "LO.2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Mục đích của đối chiếu ngân hàng (bank reconciliation) là gì?",
+      "options": [
+        "Kiểm tra số thứ tự hóa đơn có tăng dần đều theo thời gian hay không.",
+        "So sánh sổ cái chung với sao kê để tìm khoản chưa khớp hoặc sai sót.",
+        "Kiểm tra phân phối chữ số đầu tiên của các hóa đơn thanh toán.",
+        "Tìm các tên khách hàng viết gần giống nhau trong bảng khách hàng."
+      ],
+      "answer": 1,
+      "explanation": "Đối chiếu ngân hàng so sánh sổ cái chung (tài khoản tiền mặt) với sao kê ngân hàng để nhận diện các khoản mục chưa khớp hoặc dấu hiệu sai sót, gian lận: séc đang lưu hành, tiền gửi đang lưu hành, NSF checks, EFT, giấy cam kết nợ & lãi, phí ngân hàng... Ba phương án còn lại lần lượt mô tả Benford, khớp mờ và kiểm tra trình tự."
+    },
+    {
+      "id": "c04-33",
+      "topic": "4.5 Từ phân tích mô tả đến phân tích chẩn đoán",
+      "lo": "LO.2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong đối chiếu ngân hàng, khoản tiền gửi công ty đã ghi nhận nhưng ngân hàng chưa xử lý được gọi là gì?",
+      "options": [
+        "Séc không đủ tiền bảo chi (NSF checks) bị từ chối.",
+        "Chuyển tiền điện tử (EFT) ngân hàng chưa ghi sổ.",
+        "Tiền gửi đang lưu hành (outstanding deposits).",
+        "Séc công ty đã viết đang lưu hành (outstanding checks)."
+      ],
+      "answer": 2,
+      "explanation": "Tiền gửi đang lưu hành (outstanding deposits) là khoản tiền gửi công ty đã ghi nhận vào sổ sách nhưng ngân hàng chưa xử lý. Séc đang lưu hành là séc công ty đã viết nhưng ngân hàng chưa thanh toán; NSF checks là séc không được thanh toán do người viết thiếu tiền."
+    },
+    {
+      "id": "c04-34",
+      "topic": "4.5 Từ phân tích mô tả đến phân tích chẩn đoán",
+      "lo": "LO.2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong đối chiếu ngân hàng bằng Excel, hàm nào thường được dùng kèm định dạng có điều kiện để làm nổi bật giao dịch chưa khớp?",
+      "options": [
+        "Hàm TRIM() kết hợp với hàm CLEAN() để làm sạch chuỗi.",
+        "Hàm VLOOKUP() kết hợp với bảng xoay dữ liệu.",
+        "Hàm AVERAGE() kết hợp với biểu đồ tần số.",
+        "Hàm MATCH() kết hợp định dạng có điều kiện."
+      ],
+      "answer": 3,
+      "explanation": "Đối chiếu ngân hàng bằng Excel thường dùng hàm MATCH() để kiểm tra sự hiện diện của giá trị giữa hai danh sách, kết hợp định dạng có điều kiện để làm nổi bật các giao dịch chưa khớp. TRIM/CLEAN dùng làm sạch chuỗi; AVERAGE tính trung bình; VLOOKUP tra cứu một chiều."
+    },
+    {
+      "id": "c04-35",
+      "topic": "4.5 Từ phân tích mô tả đến phân tích chẩn đoán",
+      "lo": "LO.2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phát hiện hai hóa đơn cùng nhà cung cấp, cùng số tiền được ghi nhận hai lần trong sổ cái là ví dụ của kỹ thuật chẩn đoán nào?",
+      "options": [
+        "Kiểm tra giao dịch trùng lặp (duplicate check).",
+        "Phân tích đào sâu (drill-down analytics).",
+        "Kiểm tra trình tự số hóa đơn (sequence check).",
+        "Khớp mờ tên khách hàng (fuzzy matching)."
+      ],
+      "answer": 0,
+      "explanation": "Kiểm tra giao dịch trùng lặp tìm các khoản tiền hoặc giao dịch giống nhau được ghi nhận từ hai lần trở lên — hữu ích để phát hiện thanh toán/ghi sổ trùng. Đào sâu là tóm tắt dữ liệu ở nhiều cấp độ; kiểm tra trình tự soi dãy số khóa; khớp mờ tìm tên/địa chỉ tương tự nhau."
+    },
+    {
+      "id": "c04-36",
+      "topic": "4.5 Từ phân tích mô tả đến phân tích chẩn đoán",
+      "lo": "LO.2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Các kỹ thuật thống kê thường được sử dụng trong phân tích chẩn đoán gồm những gì?",
+      "options": [
+        "Mô phỏng Monte Carlo và phân tích dòng tiền.",
+        "Tương quan, hồi quy và kiểm định giả thuyết.",
+        "Biểu đồ tròn, biểu đồ cột và bảng tổng phụ.",
+        "Phân tích độ nhạy, kịch bản và tìm kiếm mục tiêu."
+      ],
+      "answer": 1,
+      "explanation": "Nhóm kỹ thuật thứ hai của phân tích chẩn đoán là tìm kiếm mối liên kết, mẫu hình hoặc quan hệ chưa biết giữa các biến thông qua phân tích đào sâu và phân tích thống kê (tương quan, hồi quy, kiểm định giả thuyết...). Ba phương án còn lại lần lượt thiên về mô tả, đề xuất và mô phỏng tài chính."
+    },
+    {
+      "id": "c04-37",
+      "topic": "4.5 Từ phân tích mô tả đến phân tích chẩn đoán",
+      "lo": "LO.2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Nhà phân tích nghi ngờ thời gian xử lý đơn hàng khác nhau giữa hai nhà cung cấp và dùng kiểm định t để kiểm tra. Đây là kỹ thuật chẩn đoán nào?",
+      "options": [
+        "Phân tích dự đoán bằng mô hình hồi quy tuyến tính.",
+        "Phân tích đề xuất bằng phân tích tìm kiếm mục tiêu.",
+        "Phân tích thống kê bằng kiểm định giả thuyết (t-test).",
+        "Phân tích mô tả bằng biểu đồ tần số và bảng tổng phụ."
+      ],
+      "answer": 2,
+      "explanation": "Kiểm định t là một kiểm định giả thuyết thống kê, thuộc nhóm kỹ thuật phân tích thống kê trong phân tích chẩn đoán — dùng để kiểm tra xem thời gian xử lý trung bình giữa hai nhà cung cấp có khác biệt ý nghĩa hay không."
+    },
+    {
+      "id": "c04-38",
+      "topic": "4.5 Từ phân tích mô tả đến phân tích chẩn đoán",
+      "lo": "LO.2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Điểm bất thường (anomaly) khác giá trị ngoại lai (outlier) như thế nào theo giáo trình?",
+      "options": [
+        "Outlier rộng hơn, bao gồm các điểm dữ liệu khác biệt với quy chuẩn.",
+        "Anomaly là một quan sát nằm ngoài phạm vi phân phối dự kiến của nó.",
+        "Hai thuật ngữ đồng nghĩa với nhau và có thể dùng thay thế tùy ý.",
+        "Anomaly rộng hơn, là điều gì đó khác biệt hoặc lệch lạc so với kỳ vọng."
+      ],
+      "answer": 3,
+      "explanation": "Giá trị ngoại lai (outlier) là một quan sát/điểm dữ liệu nằm ngoài phạm vi phân phối dự kiến của nó. Điểm bất thường (anomaly) là khái niệm rộng hơn: điều gì đó khác biệt hoặc lệch lạc so với kỳ vọng/quy chuẩn (có thể do sai sót, sự thật hoặc gian lận)."
     }
   ]
 }

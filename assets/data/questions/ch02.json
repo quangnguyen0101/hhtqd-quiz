@@ -195,6 +195,406 @@
       ],
       "answer": 3,
       "explanation": "Đạo đức dữ liệu là trách nhiệm đạo đức liên quan đến việc thu thập, sử dụng và bảo vệ thông tin nhận dạng cá nhân (PII). Doanh nghiệp cần cân nhắc: có thông báo quyền riêng tư và cho phép từ chối thu thập không; nhà cung cấp dữ liệu bên thứ ba có thực hành đạo đức không; dữ liệu có được bảo mật, có biện pháp phòng ngừa sử dụng sai và hình phạt khi vi phạm không."
+    },
+    {
+      "id": "c02-13",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Đặc điểm nào đúng khi so sánh nguồn dữ liệu nội bộ với nguồn dữ liệu bên ngoài?",
+      "options": [
+        "Dữ liệu nội bộ thường dễ truy cập hơn và nhà phân tích hiểu rõ chất lượng hơn.",
+        "Dữ liệu nội bộ thường nằm ngoài công ty và tốn nhiều chi phí truy cập.",
+        "Dữ liệu bên ngoài thường dễ truy cập hơn dữ liệu nội bộ của công ty.",
+        "Dữ liệu bên ngoài do nhân viên công ty tự tạo ra trong quá trình vận hành."
+      ],
+      "answer": 0,
+      "explanation": "Dữ liệu nội bộ được lưu trữ bên trong công ty, thường dễ truy cập hơn và nhà phân tích hiểu rõ chất lượng cũng như thiếu sót của nó hơn so với dữ liệu bên ngoài."
+    },
+    {
+      "id": "c02-14",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Vì sao trong hệ thống ERP chỉ một số nhân viên được cấp quyền chỉnh sửa dữ liệu?",
+      "options": [
+        "Để duy trì tính toàn vẹn dữ liệu và phân tách trách nhiệm giữa các vai trò.",
+        "Để giảm dung lượng lưu trữ của cơ sở dữ liệu tập trung xuống mức thấp hơn.",
+        "Để nhân viên tự do chỉnh sửa dữ liệu mà không cần quy trình kiểm soát.",
+        "Để công ty không cần phân quyền truy cập giữa các phòng ban khác nhau."
+      ],
+      "answer": 0,
+      "explanation": "Nếu nhân viên nào cũng có thể chỉnh sửa dữ liệu ERP thì rất khó duy trì tính toàn vẹn cơ sở dữ liệu. Tách người có quyền chỉnh sửa khỏi người chỉ được xem là bước quan trọng để phân tách nhiệm vụ và bảo vệ hệ thống."
+    },
+    {
+      "id": "c02-15",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Trong cơ sở dữ liệu quan hệ, một trường (field) còn được gọi là gì?",
+      "options": [
+        "Tập hợp các hàng dữ liệu (row collection).",
+        "Thuộc tính hoặc biến (attribute/biến).",
+        "Bản ghi hoặc quan sát (record/observation).",
+        "Khóa ngoại hoặc liên kết (foreign key/link)."
+      ],
+      "answer": 1,
+      "explanation": "Trong cơ sở dữ liệu quan hệ: bảng gồm các cột (trường) và hàng (bản ghi). Trường còn được gọi là thuộc tính hoặc biến — các cột chứa đặc điểm mô tả quan sát; bản ghi là các hàng, mỗi hàng tương ứng một quan sát."
+    },
+    {
+      "id": "c02-16",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo giáo trình, dữ liệu bán cấu trúc (semi-structured data) có đặc điểm nào?",
+      "options": [
+        "Là dữ liệu tự do không có thẻ hay dấu hiệu mô tả nào đi kèm.",
+        "Tồn tại chủ yếu trong cơ sở dữ liệu quan hệ dưới dạng bảng có khóa.",
+        "Không có cấu trúc nội tại nhưng có thẻ (tags) hoặc điểm đánh dấu mô tả.",
+        "Được tổ chức cao và nằm gọn trong các bảng có hàng, cột rõ ràng."
+      ],
+      "answer": 2,
+      "explanation": "Dữ liệu bán cấu trúc đứng giữa dữ liệu có cấu trúc và phi cấu trúc: không có cấu trúc nội tại như các cột được dán nhãn, nhưng đi kèm các thẻ (tags) hoặc điểm đánh dấu (markers) giải thích dữ liệu biểu thị điều gì. HTML và email là ví dụ."
+    },
+    {
+      "id": "c02-17",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Hạn chế chính của hồ dữ liệu (data lake) theo giáo trình là gì?",
+      "options": [
+        "Hồ dữ liệu không lưu trữ được dữ liệu phi cấu trúc như hình ảnh.",
+        "Hồ dữ liệu không tích hợp được dữ liệu từ nhiều nguồn khác nhau.",
+        "Hồ dữ liệu lưu trữ chủ yếu dữ liệu có cấu trúc trong bảng quan hệ.",
+        "Càng lưu nhiều dữ liệu, rủi ro báo cáo chậm trễ và quá tải tin càng cao."
+      ],
+      "answer": 3,
+      "explanation": "Hồ dữ liệu linh hoạt và lưu được cả dữ liệu có cấu trúc lẫn phi cấu trúc, nhưng càng lưu nhiều dữ liệu thì rủi ro báo cáo chậm trễ và quá tải thông tin càng lớn, khiến nhà phân tích khó tập trung vào đúng dữ liệu cần thiết."
+    },
+    {
+      "id": "c02-18",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Công cụ nào được giáo trình nêu là khung mã nguồn mở tiên phong để lưu trữ và xử lý Big Data?",
+      "options": [
+        "Hadoop — khung mã nguồn mở để lưu trữ và xử lý Big Data.",
+        "OpenRefine — công cụ làm sạch dữ liệu dạng bảng.",
+        "Power Query — công cụ tích hợp trong Excel và Power BI.",
+        "Tableau Prep — công cụ chuẩn bị dữ liệu đi kèm Tableau."
+      ],
+      "answer": 0,
+      "explanation": "Hadoop là khung mã nguồn mở tiên phong để lưu trữ và xử lý Big Data, hỗ trợ các hồ dữ liệu phân tán; nhiều tổ chức vẫn sử dụng Hadoop cùng các giải pháp lưu trữ đám mây như AWS, Cloudera hoặc Microsoft Azure."
+    },
+    {
+      "id": "c02-19",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "hard",
+      "type": "single",
+      "prompt": "Theo giáo trình, khi phân tích dữ liệu phi cấu trúc trong hồ dữ liệu thì công cụ nào có thể không hữu ích?",
+      "options": [
+        "Cơ sở dữ liệu quan hệ tập trung chứa các bảng có cấu trúc.",
+        "Khối OLAP (OLAP cube) dùng cho dữ liệu đa chiều có cấu trúc.",
+        "Điện toán phân tán trên nhiều cơ sở dữ liệu để tăng tốc xử lý.",
+        "Khung Hadoop dùng để lưu trữ và xử lý dữ liệu lớn."
+      ],
+      "answer": 1,
+      "explanation": "Khối OLAP là cấu trúc dữ liệu đa chiều được nén cho phân tích có cấu trúc. Khi công ty lưu dữ liệu phi cấu trúc trong hồ dữ liệu, OLAP có thể không hữu ích; giáo trình khuyến nghị nâng cấp lên điện toán phân tán (ví dụ Hadoop) để lưu trữ và phân tích lượng dữ liệu lớn hơn."
+    },
+    {
+      "id": "c02-20",
+      "topic": "2.2 Thu thập dữ liệu",
+      "lo": "LO.1.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Hai định dạng dữ liệu được yêu cầu phổ biến nhất khi thu thập dữ liệu là gì?",
+      "options": [
+        "Dạng video (video) và dạng bản đồ (map).",
+        "Dạng cảm biến (sensor) và dạng nhật ký (log).",
+        "Dạng văn bản (text) và dạng bảng (tabular).",
+        "Dạng hình ảnh (image) và dạng âm thanh (audio)."
+      ],
+      "answer": 2,
+      "explanation": "Dù dữ liệu được lưu trữ nội bộ hay mua từ bên ngoài, nhà phân tích cần thu thập hoặc yêu cầu dữ liệu ở định dạng cụ thể; hai định dạng được yêu cầu phổ biến nhất là dạng văn bản (text) và dạng bảng (tabular)."
+    },
+    {
+      "id": "c02-21",
+      "topic": "2.2 Thu thập dữ liệu",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Vì sao định dạng .csv và .txt thường được ưu tiên hơn .xlsx khi chia sẻ dữ liệu?",
+      "options": [
+        "Vì chúng nén dữ liệu tốt hơn và tiết kiệm dung lượng lưu trữ hơn.",
+        "Vì chúng chứa được nhiều định dạng màu sắc và biểu đồ hơn.",
+        "Vì chúng tự động làm sạch dữ liệu và xóa các giá trị bị thiếu.",
+        "Vì chúng độc lập với nền tảng và không cần phần mềm cụ thể để mở."
+      ],
+      "answer": 3,
+      "explanation": "Các định dạng tập tin chung như .csv và .txt độc lập với nền tảng, không yêu cầu một chương trình cụ thể như Excel hay Google Sheets nên thích hợp hơn khi chia sẻ dữ liệu giữa nhiều công cụ và ngôn ngữ lập trình."
+    },
+    {
+      "id": "c02-22",
+      "topic": "2.2 Thu thập dữ liệu",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Vì sao nhà phân tích thường ưa dùng dữ liệu thô (raw data) hơn dữ liệu gộp (aggregated data)?",
+      "options": [
+        "Vì dữ liệu thô cho phép tự chọn cách gộp và phát hiện ngoại lai, bất thường.",
+        "Vì dữ liệu thô đã được tổng hợp sẵn thành các tổng phụ dễ đọc hơn.",
+        "Vì dữ liệu thô ít tốn dung lượng lưu trữ hơn dữ liệu gộp rất nhiều.",
+        "Vì dữ liệu thô không cần làm sạch và có thể phân tích ngay lập tức."
+      ],
+      "answer": 0,
+      "explanation": "Dữ liệu gộp là các điểm dữ liệu riêng lẻ đã được kết hợp thành tổng phụ (số đếm, tổng, bình quân). Dùng dữ liệu thô giúp nhà phân tích tự chọn cách gộp phù hợp, nhìn thấy toàn bộ tập dữ liệu và phát hiện các ngoại lai, bất thường."
+    },
+    {
+      "id": "c02-23",
+      "topic": "2.2 Thu thập dữ liệu",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Quy tắc nào đúng khi tổ chức dữ liệu dạng bảng?",
+      "options": [
+        "Mỗi hàng nên ghi tên thuộc tính còn mỗi cột chứa một quan sát riêng lẻ.",
+        "Mỗi ô nên chứa một giá trị riêng biệt, không nhồi nhiều giá trị trong cùng ô.",
+        "Mỗi ô có thể chứa nhiều giá trị miễn là các giá trị cách nhau bằng dấu phẩy.",
+        "Số ô trong mỗi hàng có thể khác số cột tùy theo lượng dữ liệu thu được."
+      ],
+      "answer": 1,
+      "explanation": "Với dữ liệu dạng bảng, mỗi cột là một thuộc tính và mỗi hàng là một quan sát; mỗi hàng phải có số ô bằng đúng số cột. Mỗi ô chỉ nên chứa một giá trị duy nhất — ví dụ nếu nhân viên có nhiều email thì tách thành nhiều trường thay vì nhồi tất cả vào một ô."
+    },
+    {
+      "id": "c02-24",
+      "topic": "2.3 Các loại dữ liệu có cấu trúc",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Số bảo hiểm xã hội, mã sinh viên và số bằng lái xe thuộc loại dữ liệu nào?",
+      "options": [
+        "Dữ liệu số dạng khoảng (interval data).",
+        "Dữ liệu số dạng tỷ lệ (ratio data).",
+        "Dữ liệu phân loại định danh (nominal).",
+        "Dữ liệu phân loại thứ bậc (ordinal)."
+      ],
+      "answer": 2,
+      "explanation": "Dù được viết bằng chữ số, số bảo hiểm xã hội, mã sinh viên hay số bằng lái xe không có ý nghĩa số học mà chỉ dùng để định danh duy nhất một hạng mục. Vì vậy chúng là dữ liệu phân loại định danh (nominal)."
+    },
+    {
+      "id": "c02-25",
+      "topic": "2.3 Các loại dữ liệu có cấu trúc",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Nhiệt độ theo độ Fahrenheit và điểm thi SAT là ví dụ của loại dữ liệu nào?",
+      "options": [
+        "Dữ liệu tỷ lệ (ratio data).",
+        "Dữ liệu định danh (nominal data).",
+        "Dữ liệu thứ bậc (ordinal data).",
+        "Dữ liệu khoảng (interval data)."
+      ],
+      "answer": 3,
+      "explanation": "Dữ liệu khoảng có khoảng cách bằng nhau giữa các điểm dữ liệu nhưng số 0 không có ý nghĩa “không có gì”. Nhiệt độ 0°F vẫn là một nhiệt độ; điểm SAT bắt đầu từ 400 đến 1600 nên 0 điểm là vô nghĩa — cả hai là dữ liệu khoảng."
+    },
+    {
+      "id": "c02-26",
+      "topic": "2.3 Các loại dữ liệu có cấu trúc",
+      "lo": "LO.1.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Doanh thu, chi phí, tiền lương và thuế là ví dụ của loại dữ liệu nào?",
+      "options": [
+        "Dữ liệu tỷ lệ (ratio data).",
+        "Dữ liệu khoảng (interval data).",
+        "Dữ liệu định danh (nominal data).",
+        "Dữ liệu thứ bậc (ordinal data)."
+      ],
+      "answer": 0,
+      "explanation": "Dữ liệu tỷ lệ có khoảng cách bằng nhau và số 0 có ý nghĩa thật, nhờ đó có thể tính tỷ số. Tiền tệ như doanh thu, chi phí, tiền lương, thuế... là các ví dụ điển hình của dữ liệu tỷ lệ."
+    },
+    {
+      "id": "c02-27",
+      "topic": "2.3 Các loại dữ liệu có cấu trúc",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong Tableau, thuật ngữ “dimension” và “measure” lần lượt chỉ loại biến nào?",
+      "options": [
+        "Khóa chính và khóa ngoại của bảng.",
+        "Biến phân loại và biến số.",
+        "Biến số và biến phân loại.",
+        "Biến định danh và biến thứ bậc."
+      ],
+      "answer": 1,
+      "explanation": "Trong Tableau, dimension (chiều) là bất kỳ thuộc tính nào được xác định là dạng phân loại; measure (phép đo) là bất kỳ thuộc tính nào được xác định là dạng số."
+    },
+    {
+      "id": "c02-28",
+      "topic": "2.3 Các loại dữ liệu có cấu trúc",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trường chỉ có hai tùy chọn Có/Không như “Prime” trong ví dụ Tide PODS trên Amazon được gọi là gì?",
+      "options": [
+        "Khóa ngoại (foreign key) của bảng sản phẩm.",
+        "Điểm ngoại lai (outlier) trong tập dữ liệu.",
+        "Cờ (flag) — một dạng dữ liệu phân loại.",
+        "Phép đo (measure) — một biến số liên tục."
+      ],
+      "answer": 2,
+      "explanation": "Trong mini case Tide PODS, “flag” (cờ) là thuật ngữ chỉ trường chỉ có hai tùy chọn — ví dụ mặt hàng có phải Prime hay không, hoặc đang còn hàng hay hết hàng. Cờ thuộc dữ liệu phân loại."
+    },
+    {
+      "id": "c02-29",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "hard",
+      "type": "single",
+      "prompt": "Trong bước xác thực dữ liệu, “tính đầy đủ” (data completeness) và “tính toàn vẹn” (data integrity) khác nhau thế nào?",
+      "options": [
+        "Đầy đủ là dữ liệu không bị thao túng; toàn vẹn là trích xuất đủ từ nguồn.",
+        "Đầy đủ là dữ liệu không có giá trị thiếu; toàn vẹn là dữ liệu không có lỗi định dạng.",
+        "Đầy đủ là dữ liệu có khóa chính; toàn vẹn là dữ liệu có khóa ngoại khớp bảng.",
+        "Đầy đủ là trích xuất đủ dữ liệu từ nguồn; toàn vẹn là dữ liệu không bị thao túng."
+      ],
+      "answer": 3,
+      "explanation": "Tính đầy đủ dữ liệu (data completeness) nghĩa là dữ liệu cần phân tích đã được trích xuất đầy đủ từ nguồn ban đầu; tính toàn vẹn dữ liệu (data integrity) nghĩa là không có dữ liệu nào bị thao túng hoặc giả mạo trong quá trình trích xuất."
+    },
+    {
+      "id": "c02-30",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Mục đích của tổng kiểm (checksum) trong quá trình trích xuất dữ liệu là gì?",
+      "options": [
+        "Phát hiện lỗi mất mát hoặc thay đổi dữ liệu khi trích xuất và truyền dữ liệu.",
+        "Tính giá trị trung bình của các trường số để điền vào các ô đang bị thiếu.",
+        "Mã hóa dữ liệu khách hàng trước khi chia sẻ cho nhà cung cấp bên thứ ba.",
+        "Sắp xếp các bản ghi theo thứ tự ngày tháng trước khi tiến hành phân tích."
+      ],
+      "answer": 0,
+      "explanation": "Checksum (tổng kiểm) là một chữ số đại diện cho tổng của các chữ số trong phần dữ liệu được trích xuất, giúp phát hiện lỗi trong quá trình trích xuất và truyền dữ liệu. Ví dụ đơn giản: chuỗi 7351 có tổng chữ số 7+3+5+1=16, lấy chữ số cuối 6 làm checksum."
+    },
+    {
+      "id": "c02-31",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Sự khác nhau giữa hàm cắt (TRIM) và hàm làm sạch (CLEAN) trong Excel là gì?",
+      "options": [
+        "TRIM định dạng số âm bằng dấu trừ; CLEAN chuẩn hóa ngày theo ISO 8601.",
+        "TRIM xử lý khoảng trắng thừa; CLEAN loại bỏ ký tự không in được.",
+        "TRIM xóa ký tự không in được; CLEAN xử lý khoảng trắng thừa trong ô.",
+        "TRIM chuyển chữ hoa thành chữ thường; CLEAN xóa các bản ghi trùng lặp."
+      ],
+      "answer": 1,
+      "explanation": "Hàm TRIM loại bỏ khoảng trắng ở hai bên và khoảng trắng thừa trong chuỗi (giữ một khoảng trắng đơn giữa các từ). Hàm CLEAN loại bỏ các ký tự không in được như tab, ngắt dòng... nhưng không ảnh hưởng đến khoảng trắng; thường dùng kết hợp TRIM(CLEAN(A1))."
+    },
+    {
+      "id": "c02-32",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo giáo trình, cách định dạng nào được khuyến nghị cho số âm khi làm sạch dữ liệu?",
+      "options": [
+        "Đổi số âm thành số dương và thêm chữ N ở phía trước.",
+        "Ghi số âm dưới dạng văn bản có dấu ngoặc kép.",
+        "Dùng dấu trừ trước số, ví dụ −5.50 thay vì (5.50).",
+        "Đặt số âm trong dấu ngoặc đơn, ví dụ (5.50)."
+      ],
+      "answer": 2,
+      "explanation": "Khi làm sạch dữ liệu, giáo trình khuyến nghị định dạng số âm bằng dấu trừ thay vì dấu ngoặc đơn: viết −5.50 thay cho (5.50) để thuận tiện cho phân tích."
+    },
+    {
+      "id": "c02-33",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "hard",
+      "type": "single",
+      "prompt": "Mục đích của bước phân tích khám phá sơ bộ trong quy trình chuẩn bị dữ liệu là gì?",
+      "options": [
+        "Tính toán sẵn các khối OLAP để tăng tốc báo cáo động.",
+        "Xóa các giá trị ngoại lai để dữ liệu trở nên đồng nhất trước khi phân tích.",
+        "Chuyển dữ liệu từ dạng bảng sang dạng văn bản phi cấu trúc.",
+        "Kiểm tra dữ liệu có đủ và liên quan để trả lời câu hỏi ban đầu hay không."
+      ],
+      "answer": 3,
+      "explanation": "Sau khi đảm bảo chất lượng, xác thực và làm sạch dữ liệu, bước phân tích khám phá sơ bộ giúp định hình lại câu hỏi ban đầu: đánh giá các trị thống kê mô tả để hiểu hình dạng dữ liệu, kiểm tra dữ liệu có đủ và liên quan để trả lời câu hỏi hay không."
+    },
+    {
+      "id": "c02-34",
+      "topic": "2.5 Các công cụ chuẩn bị dữ liệu cho phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo giáo trình, ưu thế lớn nhất của Tableau so với Excel là gì?",
+      "options": [
+        "Khả năng trực quan hóa dữ liệu mạnh mẽ và mặc định hiển thị dạng trực quan.",
+        "Khả năng lưu trữ dữ liệu lớn hơn nhờ giới hạn hàng cao hơn Excel.",
+        "Khả năng tính toán thống kê nâng cao mà Excel không có công cụ nào.",
+        "Khả năng quản lý dữ liệu nhân sự và tài chính thay hệ thống ERP."
+      ],
+      "answer": 0,
+      "explanation": "Tableau có nhiều công cụ phân tích tương tự Excel, nhưng lợi thế lớn nhất là trực quan hóa dữ liệu: Tableau gần như luôn mặc định hiển thị dữ liệu ở định dạng trực quan thay vì dạng bảng."
+    },
+    {
+      "id": "c02-35",
+      "topic": "2.5 Các công cụ chuẩn bị dữ liệu cho phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Công cụ nào tích hợp trong Excel và Power BI cho phép kết nối, làm sạch, biến đổi dữ liệu và ghi lại từng bước?",
+      "options": [
+        "Alteryx — công cụ chuẩn bị dữ liệu kèm phân tích dự đoán.",
+        "Microsoft Power Query — kết nối, làm sạch và biến đổi dữ liệu.",
+        "Tableau Prep — chuẩn bị dữ liệu chuyên sâu cho Tableau Desktop.",
+        "Hadoop — khung mã nguồn mở lưu trữ và xử lý Big Data."
+      ],
+      "answer": 1,
+      "explanation": "Microsoft Power Query được tích hợp trong Excel và Power BI Desktop trên Windows; nó cho phép kết nối nhiều nguồn dữ liệu, thao tác, làm sạch, nối dữ liệu và theo dõi từng bước biến đổi để áp dụng lại cho dữ liệu mới."
+    },
+    {
+      "id": "c02-36",
+      "topic": "2.6 Thu thập và bảo vệ dữ liệu có đạo đức",
+      "lo": "LO.1.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Hành vi nào phù hợp với nguyên tắc thu thập và bảo vệ dữ liệu có đạo đức?",
+      "options": [
+        "Chia sẻ dữ liệu khách hàng cho đối tác mà không cần biện pháp bảo vệ nào.",
+        "Bỏ qua thực tiễn đạo đức của nhà cung cấp dữ liệu bên thứ ba.",
+        "Thông báo quyền riêng tư và cho phép cá nhân từ chối thu thập dữ liệu.",
+        "Thu thập thông tin cá nhân cần thiết mà không cần thông báo cho khách hàng."
+      ],
+      "answer": 2,
+      "explanation": "Đạo đức dữ liệu đòi hỏi công ty thông báo quyền riêng tư khi thu thập dữ liệu cá nhân và cho phép cá nhân từ chối (opt out); đồng thời phải kiểm tra thực tiễn đạo đức của nhà cung cấp bên thứ ba, có biện pháp bảo vệ dữ liệu và phòng ngừa sử dụng sai."
+    },
+    {
+      "id": "c02-37",
+      "topic": "2.6 Thu thập và bảo vệ dữ liệu có đạo đức",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Thông tin nào sau đây được giáo trình xếp vào thông tin nhận dạng cá nhân (PII)?",
+      "options": [
+        "Tổng sản phẩm quốc nội, tỷ lệ lạm phát và dân số toàn quốc.",
+        "Mã màu sản phẩm, tên danh mục ngành và giá cổ phiếu niêm yết.",
+        "Nhiệt độ trung bình tháng, lượng mưa và tốc độ gió theo mùa.",
+        "Họ tên, ngày sinh, địa chỉ, số điện thoại và thông tin thẻ tín dụng."
+      ],
+      "answer": 3,
+      "explanation": "Thông tin nhận dạng cá nhân (personally identifiable information — PII) mà công ty có thể thu thập gồm họ tên, ngày sinh, địa chỉ, số điện thoại, số bảo hiểm xã hội và thông tin thẻ tín dụng. Các phương án còn lại là dữ liệu kinh tế, sản phẩm hoặc khí hậu không định danh cá nhân."
     }
   ]
 }

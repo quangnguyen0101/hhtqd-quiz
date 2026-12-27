@@ -722,6 +722,342 @@
       ],
       "answer": 3,
       "explanation": "AI là thuật ngữ chung chỉ các hệ thống máy tính có khả năng cảm nhận môi trường, suy nghĩ, học hỏi và hành động để phản ứng lại những gì chúng cảm nhận và các mục tiêu của chúng; các hệ thống AI dường như bắt chước quá trình suy nghĩ của con người."
+    },
+    {
+      "id": "c01-46",
+      "topic": "1.1 Doanh nghiệp tạo ra giá trị",
+      "lo": "LO.1.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo giáo trình, nhà phân tích kinh doanh (business analyst) được định nghĩa là gì?",
+      "options": [
+        "Chuyên gia nhân sự tuyển dụng và đào tạo đội ngũ bán hàng cho doanh nghiệp.",
+        "Chuyên gia dữ liệu sàng lọc và sử dụng dữ liệu giúp tổ chức ra quyết định hiệu quả.",
+        "Chuyên gia công nghệ xây dựng hệ thống ERP và vận hành hạ tầng máy chủ của doanh nghiệp.",
+        "Chuyên gia tài chính lập báo cáo kế toán và kiểm toán hoạt động của doanh nghiệp."
+      ],
+      "answer": 1,
+      "explanation": "Giáo trình định nghĩa nhà phân tích kinh doanh là chuyên gia dữ liệu chuyên sàng lọc và sử dụng dữ liệu để giúp một tổ chức đưa ra các quyết định kinh doanh hiệu quả (mục 1.1)."
+    },
+    {
+      "id": "c01-47",
+      "topic": "1.2 Phân biệt dữ liệu và thông tin",
+      "lo": "LO.1.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo Hal Varian (Google), khi dữ liệu trở nên dồi dào thì điều gì mới là thứ khan hiếm?",
+      "options": [
+        "Khả năng chắt lọc trí tuệ từ dữ liệu.",
+        "Khả năng lưu trữ dữ liệu trên máy chủ.",
+        "Khả năng thu thập thêm dữ liệu mới.",
+        "Khả năng tăng tốc độ kết nối mạng."
+      ],
+      "answer": 0,
+      "explanation": "Hal Varian (UC Berkeley và Kinh tế trưởng của Google) nói: “Dữ liệu thì có rất nhiều; thứ khan hiếm là khả năng chắt lọc trí tuệ từ chúng.”"
+    },
+    {
+      "id": "c01-48",
+      "topic": "1.2 Phân biệt dữ liệu và thông tin",
+      "lo": "LO.1.2",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Trong chuỗi giá trị thông tin, “kiến thức” (knowledge) được hiểu là gì?",
+      "options": [
+        "Kết luận cuối cùng sau khi xem xét kỹ lưỡng các kiến thức đã có.",
+        "Sự thấu hiểu hoặc am tường về thông tin có được qua học hỏi.",
+        "Các con số và sự kiện thô chưa mang nhiều ý nghĩa khi đứng riêng lẻ.",
+        "Dữ liệu được gộp, sắp xếp và gắn với bối cảnh kinh doanh phù hợp."
+      ],
+      "answer": 1,
+      "explanation": "Trong chuỗi giá trị thông tin: dữ liệu là các con số, sự kiện thô; thông tin là dữ liệu được tổ chức có ý nghĩa trong bối cảnh; kiến thức là sự thấu hiểu hoặc am tường về thông tin có được qua học hỏi; quyết định là kết luận cuối cùng sau khi xem xét kiến thức."
+    },
+    {
+      "id": "c01-49",
+      "topic": "1.1 Doanh nghiệp tạo ra giá trị",
+      "lo": "LO.1.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Ví dụ nào sau đây được giáo trình nêu như một quy trình kinh doanh (business process)?",
+      "options": [
+        "Amazon xếp hạng các sản phẩm bán chạy nhất trong năm.",
+        "Tesla tăng giá cổ phiếu sau khi công bố kết quả kinh doanh.",
+        "Toyota thu mua các bộ phận sẽ được sử dụng để sản xuất mẫu xe Camry.",
+        "Apple công bố báo cáo tài chính quý mới nhất cho các cổ đông."
+      ],
+      "answer": 2,
+      "explanation": "Quy trình kinh doanh là tập hợp các hoạt động được phối hợp, chuẩn hóa, thực hiện bởi con người và thiết bị để hoàn thành nhiệm vụ cụ thể. “Toyota thu mua các bộ phận sẽ được sử dụng để sản xuất mẫu xe Camry” là một ví dụ trong danh sách quy trình kinh doanh của giáo trình (mục 1.1); các phương án còn lại là hoạt động công bố thông tin hoặc biến động thị trường."
+    },
+    {
+      "id": "c01-50",
+      "topic": "1.3 Tóm tắt vai trò nhà phân tích kinh doanh",
+      "lo": "LO.1.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo giáo trình, nhà khoa học dữ liệu (data scientist) là gì?",
+      "options": [
+        "Chuyên gia truyền thông chịu trách nhiệm quảng bá sản phẩm và thương hiệu công ty.",
+        "Chuyên gia kế toán chịu trách nhiệm ghi nhận giao dịch và lập báo cáo thuế.",
+        "Chuyên gia nhân sự phụ trách tuyển dụng và đánh giá hiệu suất nhân viên.",
+        "Chuyên gia dữ liệu biết làm việc, thao tác và kiểm định dữ liệu về mặt thống kê."
+      ],
+      "answer": 3,
+      "explanation": "Nhà khoa học dữ liệu (data scientist) là chuyên gia dữ liệu biết cách làm việc với dữ liệu, thao tác và kiểm định dữ liệu về mặt thống kê (mục 1.3)."
+    },
+    {
+      "id": "c01-51",
+      "topic": "1.4 Phân tích trong các chức năng kinh doanh",
+      "lo": "LO.1.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo giáo trình, phân tích kế toán (accounting analytics) giải quyết các câu hỏi trong những lĩnh vực nào?",
+      "options": [
+        "Kế toán tài chính, kế toán quản trị, kiểm toán và thuế.",
+        "Tiếp thị, bán hàng, chăm sóc khách hàng và quảng cáo.",
+        "Tuyển dụng, đào tạo, lương thưởng và quan hệ lao động.",
+        "Tìm nguồn cung ứng, sản xuất, phân phối và logistics."
+      ],
+      "answer": 0,
+      "explanation": "Phân tích kế toán sử dụng phân tích kinh doanh để đánh giá kết quả tài chính và giải quyết các câu hỏi kế toán liên quan đến kế toán tài chính, kế toán quản trị, kiểm toán và thuế (mục 1.4)."
+    },
+    {
+      "id": "c01-52",
+      "topic": "1.4 Phân tích trong các chức năng kinh doanh",
+      "lo": "LO.1.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phân tích tài chính (financial analytics) hỗ trợ doanh nghiệp chủ yếu bằng cách nào?",
+      "options": [
+        "Ghi nhận giao dịch kế toán và kiểm tra sai sót, gian lận trên báo cáo.",
+        "Đo lường, đánh giá, cải thiện kết quả tài chính và đánh giá đầu tư tương lai.",
+        "Đo lường, cải thiện hiệu suất vận hành và tối ưu hóa chuỗi cung ứng.",
+        "Thấu hiểu sở thích, xu hướng khách hàng để thiết kế chiến dịch quảng bá."
+      ],
+      "answer": 1,
+      "explanation": "Phân tích tài chính giúp công ty đo lường, đánh giá và cải thiện kết quả tài chính, đồng thời đánh giá các khoản đầu tư tương lai (thiết bị mới, máy bay...) dựa trên rủi ro và kết quả kỳ vọng (mục 1.4)."
+    },
+    {
+      "id": "c01-53",
+      "topic": "1.3 Tóm tắt vai trò nhà phân tích kinh doanh",
+      "lo": "LO.1.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Nhận định nào đúng về quan hệ giữa nhà phân tích kinh doanh và nhà khoa học dữ liệu theo giáo trình?",
+      "options": [
+        "Nhà khoa học dữ liệu hiểu nhu cầu người ra quyết định rõ hơn nhà phân tích kinh doanh.",
+        "Nhà khoa học dữ liệu phụ trách phiên dịch kết quả cho người ra quyết định.",
+        "Nhà phân tích kinh doanh thường không thành thạo thống kê nâng cao bằng nhà khoa học dữ liệu.",
+        "Nhà phân tích kinh doanh giỏi thống kê toán học nâng cao hơn nhà khoa học dữ liệu."
+      ],
+      "answer": 2,
+      "explanation": "Theo mục 1.3, nhà phân tích kinh doanh hiểu các quyết định quản lý và quen thuộc với dữ liệu, nhưng thường không thành thạo các phương pháp thống kê và toán học nâng cao bằng nhà khoa học dữ liệu; vì vậy họ đóng vai trò cầu nối/phiên dịch giữa nhà khoa học dữ liệu và người ra quyết định."
+    },
+    {
+      "id": "c01-54",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Theo EY, khả năng “đặt câu hỏi đúng” tương ứng với bước nào trong mô hình SOAR?",
+      "options": [
+        "Thu thập dữ liệu (Obtain the data).",
+        "Phân tích dữ liệu (Analyze the data).",
+        "Báo cáo kết quả (Report the results).",
+        "Xác định câu hỏi (Specify the question)."
+      ],
+      "answer": 3,
+      "explanation": "Bốn năng lực tư duy phân tích theo EY tương ứng một-một với SOAR: Đặt câu hỏi đúng → Xác định câu hỏi; Trích xuất, chuyển đổi và nạp dữ liệu → Thu thập dữ liệu; Áp dụng kỹ thuật phân tích phù hợp → Phân tích dữ liệu; Diễn giải và chia sẻ kết quả → Báo cáo kết quả."
+    },
+    {
+      "id": "c01-55",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Hoạt động nào sau đây thuộc bước Xác định câu hỏi (Specify the question) trong SOAR?",
+      "options": [
+        "Đặt ra câu hỏi kinh doanh có thể được trả lời bằng dữ liệu.",
+        "Đánh giá tính liên quan và độ tin cậy của nguồn dữ liệu thu thập được.",
+        "Dùng các kỹ thuật thống kê để tìm mẫu hình trong dữ liệu đã có.",
+        "Truyền đạt kết quả phân tích đến người ra quyết định và các bên liên quan."
+      ],
+      "answer": 0,
+      "explanation": "Bước Specify the question là đặt ra câu hỏi kinh doanh có thể được trả lời bằng dữ liệu; câu hỏi càng rõ và cụ thể càng giúp chọn đúng dữ liệu và loại phân tích. Các phương án còn lại thuộc các bước Obtain, Analyze hoặc Report."
+    },
+    {
+      "id": "c01-56",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Mục tiêu chính của bước Báo cáo kết quả (Report the results) trong SOAR là gì?",
+      "options": [
+        "Xác định câu hỏi kinh doanh có thể trả lời bằng dữ liệu hiện có.",
+        "Truyền đạt kết quả đến người ra quyết định và các bên liên quan.",
+        "Thu thập thêm dữ liệu mới để mở rộng phạm vi câu hỏi ban đầu.",
+        "Dùng thuật toán thống kê để kiểm định quan hệ giữa các biến số."
+      ],
+      "answer": 1,
+      "explanation": "Report the results là bước truyền đạt các kết quả tìm được đến người ra quyết định và các bên quan tâm khác một cách hiệu quả. Các phương án còn lại thuộc các bước Obtain, Analyze hoặc Specify."
+    },
+    {
+      "id": "c01-57",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Câu hỏi nào sau đây thuộc phân tích mô tả (descriptive analytics)?",
+      "options": [
+        "Nhu cầu sản phẩm năm tới của chúng ta sẽ là bao nhiêu?",
+        "Giá đăng ký nào giúp tối ưu hóa doanh thu của dịch vụ?",
+        "Doanh số quý trước của từng cửa hàng là bao nhiêu?",
+        "Tại sao chi phí vận chuyển quý này lại tăng so với quý trước?"
+      ],
+      "answer": 2,
+      "explanation": "Phân tích mô tả trả lời “Điều gì đã xảy ra? Điều gì đang diễn ra?”. Hỏi doanh số quý trước là câu hỏi mô tả; câu “Tại sao…” thuộc chẩn đoán, “Nhu cầu năm tới…” thuộc dự đoán, còn câu tối ưu giá thuộc đề xuất."
+    },
+    {
+      "id": "c01-58",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Câu hỏi nào sau đây thuộc phân tích dự đoán (predictive analytics)?",
+      "options": [
+        "Chúng ta đã trả bao nhiêu tiền thuế liên bang trong năm ngoái?",
+        "Tại sao tổng số thuế lại tăng dù doanh số không tăng?",
+        "Chúng ta nên thuê nhà kho ngắn hạn hay dài hạn?",
+        "Khả năng công ty bị cơ quan thuế kiểm toán là bao nhiêu?"
+      ],
+      "answer": 3,
+      "explanation": "Phân tích dự đoán trả lời câu hỏi về khả năng/xác suất một sự kiện xảy ra trong tương lai như “Chúng ta có khả năng bị cơ quan thuế kiểm toán không?”. Câu về số thuế đã trả năm ngoái thuộc mô tả; câu “Tại sao…” thuộc chẩn đoán; câu chọn hợp đồng thuê kho thuộc đề xuất."
+    },
+    {
+      "id": "c01-59",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Ví dụ nào sau đây minh họa câu hỏi của phân tích đề xuất (prescriptive analytics)?",
+      "options": [
+        "Nên sản xuất tại Hoa Kỳ hay thuê ngoài ở quốc gia khác?",
+        "Tại sao chi phí nhân công năm ngoái lại tăng vượt dự kiến?",
+        "Độ tuổi trung bình khách hàng năm ngoái là bao nhiêu?",
+        "Xác suất công ty phá sản trong hai năm tới là bao nhiêu?"
+      ],
+      "answer": 0,
+      "explanation": "Phân tích đề xuất trả lời “Chúng ta nên làm gì dựa trên những gì kỳ vọng sẽ xảy ra?” và tối ưu hóa dựa trên ràng buộc. Câu về nơi sản xuất là bài toán lựa chọn hành động; các phương án còn lại thuộc chẩn đoán, mô tả và dự đoán."
+    },
+    {
+      "id": "c01-60",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "hard",
+      "type": "single",
+      "prompt": "Đặc điểm nào sau đây gắn với phân tích thích ứng/tự chủ (adaptive/autonomous analytics)?",
+      "options": [
+        "Tính giá bán tối ưu cho một chương trình khuyến mãi cố định.",
+        "Liên tục cập nhật dự đoán tồn kho khi dữ liệu nhu cầu mới phát sinh.",
+        "Tổng hợp doanh thu quý trước theo từng cửa hàng và sản phẩm.",
+        "Tìm nguyên nhân khiến chi phí vận chuyển tăng so với quý trước."
+      ],
+      "answer": 1,
+      "explanation": "Phân tích thích ứng/tự chủ dùng AI và học thích ứng để liên tục học hỏi từ dữ liệu, tự điều chỉnh khi có dữ liệu/kết quả mới. Ví dụ trong giáo trình: liên tục cập nhật dự đoán lượng hàng tồn kho cần thiết để đáp ứng sát nhu cầu khách hàng. Các phương án còn lại mang tính mô tả, chẩn đoán hoặc đề xuất."
+    },
+    {
+      "id": "c01-61",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "hard",
+      "type": "single",
+      "prompt": "Trong mô hình thăng tiến phân tích, “viễn kiến” (foresight) gắn với loại phân tích nào?",
+      "options": [
+        "Phân tích thích ứng và phân tích tự chủ.",
+        "Phân tích mô tả và phân tích đề xuất.",
+        "Phân tích dự đoán và phân tích đề xuất.",
+        "Phân tích mô tả và phân tích chẩn đoán."
+      ],
+      "answer": 2,
+      "explanation": "Hindsight (hồi kiến) gắn với phân tích mô tả; insight (nội kiến) gắn với chẩn đoán; foresight (viễn kiến) gắn với dự đoán và đề xuất; rightsight (tuệ kiến) gắn với phân tích thích ứng/tự chủ."
+    },
+    {
+      "id": "c01-62",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Ba phần mềm phân tích được giáo trình lấy làm trọng tâm là gì?",
+      "options": [
+        "SAS, SPSS và Stata cho phân tích thống kê.",
+        "Python, R và SQL cho khoa học dữ liệu.",
+        "SAP, Oracle và Workday cho hệ thống ERP.",
+        "Microsoft Excel, Tableau và Microsoft Power BI."
+      ],
+      "answer": 3,
+      "explanation": "Mặc dù sách giới thiệu nhiều phần mềm, trọng tâm là Excel, Tableau và Power BI — ba công cụ phân tích phổ biến được nhà phân tích kinh doanh sử dụng rộng rãi (mục 1.5)."
+    },
+    {
+      "id": "c01-63",
+      "topic": "1.6 Trực quan hóa dữ liệu",
+      "lo": "LO.1.1.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Theo bảng mục đích trực quan hóa dữ liệu, biểu đồ cột/thanh phù hợp nhất để làm gì?",
+      "options": [
+        "So sánh giá trị giữa các đối tượng.",
+        "Thể hiện tỷ lệ thành phần của một tổng thể.",
+        "Thể hiện phân bố của các giá trị quan sát.",
+        "Thể hiện xu hướng giá trị theo thời gian."
+      ],
+      "answer": 0,
+      "explanation": "Minh họa 1.8 cho thấy: biểu đồ cột/thanh dùng để so sánh giá trị (ví dụ Toyota hay Tesla bán nhiều xe hơn); biểu đồ tròn thể hiện tỷ lệ thành phần; biểu đồ tần suất thể hiện phân bố; đồ thị đường thể hiện xu hướng theo thời gian; biểu đồ phân tán thể hiện mối quan hệ."
+    },
+    {
+      "id": "c01-64",
+      "topic": "1.6 Trực quan hóa dữ liệu",
+      "lo": "LO.1.1.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong nghiên cứu của Burgstahler và Dichev, chỉ số ROE được tính bằng công thức nào?",
+      "options": [
+        "Lợi nhuận gộp chia cho tổng tài sản ngắn hạn.",
+        "Lợi nhuận ròng chia cho vốn chủ sở hữu.",
+        "Lợi nhuận ròng chia cho tổng doanh thu thuần.",
+        "Tổng doanh thu thuần chia cho vốn chủ sở hữu."
+      ],
+      "answer": 1,
+      "explanation": "ROE (return on equity) là tỷ suất lợi nhuận trên vốn chủ sở hữu, được tính bằng lợi nhuận ròng chia cho vốn chủ sở hữu. Burgstahler và Dichev dùng ROE để vẽ phân phối lợi nhuận của các công ty giai đoạn 1976–1994."
+    },
+    {
+      "id": "c01-65",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong mini case Walmart, dữ liệu mạng xã hội về bánh cake pops được dùng để làm gì?",
+      "options": [
+        "Kiểm tra tính chính xác của hàng tồn kho tại các kho phân phối.",
+        "Thay thế dữ liệu bán hàng nội bộ trong hệ thống ERP của công ty.",
+        "Nhận diện sản phẩm thịnh hành để quyết định bày bán tại cửa hàng.",
+        "Dự báo giá cổ phiếu Walmart để tối ưu hóa danh mục đầu tư."
+      ],
+      "answer": 2,
+      "explanation": "Walmart phân tích dữ liệu mạng xã hội để nhận diện các sản phẩm đang thịnh hành, chẳng hạn bánh cake pops, rồi quyết định bày bán trên kệ và tăng doanh thu. Đây là ví dụ về dữ liệu liên quan (relevant data)."
+    },
+    {
+      "id": "c01-66",
+      "topic": "1.5 Mô hình phân tích SOAR",
+      "lo": "LO.1.1.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Thuật toán giành chiến thắng trong cuộc thi Netflix Prize (2006–2009) là gì?",
+      "options": [
+        "AlphaGo — hệ thống học tăng cường của DeepMind cho cờ vây.",
+        "Watson Analytics — nền tảng hỏi đáp ngôn ngữ tự nhiên của IBM.",
+        "Siri Suggestions — công cụ gợi ý của Apple trên iPhone.",
+        "BellKor’s Pragmatic Chaos — nhóm cải thiện CineMatch hơn 10%."
+      ],
+      "answer": 3,
+      "explanation": "Trong mini case Netflix Prize, các thí sinh dùng nhiều phương pháp phân tích để cải thiện CineMatch; thuật toán thắng cuộc là BellKor’s Pragmatic Chaos, giành giải 1 triệu USD nhờ cải thiện hệ thống gợi ý hơn 10%."
     }
   ],
   "note": "Ngân hàng câu hỏi Chương 1 — gắn nhãn LO theo ma trận đề thi cuối kỳ (blueprint.json)."

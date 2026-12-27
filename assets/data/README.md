@@ -86,7 +86,7 @@ Mỗi câu hỏi là một object:
 
 ```json
 {
-  "id": "c03-17",
+  "id": "c03-32",
   "topic": "3.3 Hiểu về thống kê cơ bản",
   "lo": "LO.2.1",
   "difficulty": "medium",
@@ -100,7 +100,7 @@ Mỗi câu hỏi là một object:
 
 | Trường | Kiểu | Bắt buộc | Quy tắc |
 | --- | --- | --- | --- |
-| `id` | chuỗi | ✅ | Duy nhất toàn bộ ngân hàng; dạng `cXX-NN` (ví dụ `c03-17`, `c11-01`). Nên đánh số tăng dần, không tái sử dụng id cũ cho câu mới. |
+| `id` | chuỗi | ✅ | Duy nhất toàn bộ ngân hàng; dạng `cXX-NN` (ví dụ `c03-32`, `c11-27`). Nên đánh số tăng dần, không tái sử dụng id cũ cho câu mới. |
 | `topic` | chuỗi | ✅ | Mục/bài học tương ứng, hiển thị trên thẻ câu hỏi và phần xem lại. Ví dụ `"4.5 Từ phân tích mô tả đến phân tích chẩn đoán"`. |
 | `lo` | chuỗi | ✅ | Mã LO **có trong `blueprint.json`** (ví dụ `"LO.1.3"`, `"LO.3.2"`). Quyết định câu hỏi thuộc ô nào của đề cuối kỳ. |
 | `difficulty` | chuỗi | ✅ | `"easy"` (Dễ), `"medium"` (Trung bình) hoặc `"hard"` (Khó). |
@@ -132,7 +132,7 @@ Mỗi câu hỏi là một object:
 ### Thêm câu hỏi
 
 1. Mở `questions/chXX.json` của chương tương ứng.
-2. Chọn `id` mới chưa dùng (ví dụ chương 3 đang có tới `c03-16` → thêm `c03-17`).
+2. Chọn `id` mới chưa dùng (ví dụ chương 3 đang có tới `c03-31` → thêm `c03-32`).
 3. Copy một object câu hỏi mẫu, sửa nội dung; nhớ điền `lo` đúng mã trong `blueprint.json`.
 4. Nếu muốn câu hỏi xuất hiện trong đề thi cuối kỳ, `lo` phải thuộc một mục được kiểm tra (`count > 0`); câu có `lo` của mục 0 câu vẫn dùng để luyện tập nhưng sẽ không được rút vào đề.
 5. Chạy `node scripts/validate-data.mjs`.
@@ -246,12 +246,12 @@ node scripts/validate-data.mjs
 Ví dụ đầu ra rút gọn:
 
 ```text
-Chương 3 · 16 câu hỏi — độ khó: dễ 2 / TB 13 / khó 1 — single 16 / multi 0
-  Phân bổ theo LO: LO.2.1: 16
+Chương 3 · 31 câu hỏi — độ khó: dễ 7 / TB 23 / khó 1 — single 31 / multi 0
+  Phân bổ theo LO: LO.2.1: 31
   Sổ tay: 10 ý chính, 5 nhóm quy tắc, 21 thuật ngữ.
 ...
 === Ma trận đề thi cuối kỳ (blueprint.json) ===
-Đề: 60 câu / 70 phút — ngân hàng hiện có: 154 câu.
+Đề: 60 câu / 70 phút — ngân hàng hiện có: 280 câu.
 Mã LO       | Câu trên đề | Ngân hàng | Dự phòng | Chương | Nội dung
 LO.2.1      |            5 |        16 |       11 | 3      | Lấy mẫu, thống kê & kiểm định
 ...

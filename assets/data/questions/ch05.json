@@ -355,6 +355,262 @@
       ],
       "answer": 1,
       "explanation": "Câu hỏi về địa điểm đặt kho/nhà máy để tối ưu chi phí và thời gian là bài toán tối ưu hóa trong điều kiện ràng buộc — thuộc phân tích đề xuất (trong chương 8–10 có ví dụ dùng Solver của Excel để tối ưu tuyến đường vận chuyển). Các phương án còn lại thuộc phân tích mô tả (doanh số quý trước), phân tích chẩn đoán (tại sao chi phí tăng) và phân tích dự đoán (nhu cầu năm tới)."
+    },
+    {
+      "id": "c05-23",
+      "topic": "5.2 Phân tích dự đoán",
+      "lo": "LO.3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Một công ty dự đoán khách hàng “sẽ rời bỏ dịch vụ” hay “sẽ tiếp tục sử dụng” dựa trên lịch sử sử dụng. Đây là ví dụ của kỹ thuật dự đoán nào?",
+      "options": [
+        "Phân loại (classification) hai lớp khách hàng.",
+        "Hồi quy (regression) để ước lượng số tiền.",
+        "Phân tích chuỗi thời gian (time series).",
+        "Phân tích đề xuất (prescriptive analytics)."
+      ],
+      "answer": 0,
+      "explanation": "Phân loại xếp đối tượng vào một vài lớp/nhóm rời rạc — ở đây là hai lớp “rời bỏ” và “tiếp tục sử dụng”. Hồi quy cho kết quả dạng số; chuỗi thời gian dựa trên quá khứ của cùng một biến; phân tích đề xuất tìm hành động tối ưu."
+    },
+    {
+      "id": "c05-24",
+      "topic": "5.2 Phân tích dự đoán",
+      "lo": "LO.3.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Dự đoán doanh thu bán hàng (triệu USD) dựa trên chi phí quảng cáo và số nhân viên bán hàng là ví dụ của kỹ thuật nào?",
+      "options": [
+        "Phân tích nhóm thuần tập (cohort).",
+        "Phân tích hồi quy (regression).",
+        "Phân tích phân loại (classification).",
+        "Phân tích chuỗi thời gian (time series)."
+      ],
+      "answer": 1,
+      "explanation": "Hồi quy ước lượng một kết quả dạng số với nhiều giá trị có thể xảy ra dựa trên các biến đầu vào. Dự đoán doanh thu (số tiền) từ chi phí quảng cáo và số nhân viên bán hàng là bài toán hồi quy, có thể dùng nhiều biến độc lập."
+    },
+    {
+      "id": "c05-25",
+      "topic": "5.2 Phân tích dự đoán",
+      "lo": "LO.3.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Dự báo nhiệt độ ngày mai dựa trên dữ liệu nhiệt độ của chính địa điểm đó trong 30 ngày qua là ví dụ của kỹ thuật nào?",
+      "options": [
+        "Phân tích hồi quy bội (multiple regression) nhiều biến.",
+        "Phân tích đề xuất (prescriptive analytics).",
+        "Phân tích chuỗi thời gian (time series analysis).",
+        "Phân tích phân loại (classification) hai nhóm."
+      ],
+      "answer": 2,
+      "explanation": "Phân tích chuỗi thời gian dự đoán các giá trị tương lai dựa trên các giá trị quá khứ của cùng một biến (ở đây là nhiệt độ của chính địa điểm đó). Hồi quy bội dùng nhiều biến đầu vào khác nhau; phân loại cho kết quả nhóm/lớp."
+    },
+    {
+      "id": "c05-26",
+      "topic": "5.3 Tỷ lệ cơ sở và ngụy biện tỷ lệ cơ sở",
+      "lo": "LO.3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Ngụy biện tỷ lệ cơ sở (base rate fallacy) xảy ra khi nào?",
+      "options": [
+        "Dự đoán dựa quá nhiều vào tỷ lệ cơ sở mà bỏ qua dữ liệu mới.",
+        "Mô hình phân loại dự đoán đúng tỷ lệ cơ sở của tổng thể.",
+        "Nhà phân tích tính tỷ lệ phần trăm sai số của mô hình dự báo.",
+        "Dự đoán đặt quá ít trọng số vào tỷ lệ cơ sở, ưu tiên thông tin mới."
+      ],
+      "answer": 3,
+      "explanation": "Tỷ lệ cơ sở là xác suất xảy ra sự kiện dựa trên mức trung bình lịch sử. Ngụy biện tỷ lệ cơ sở xảy ra khi dự đoán đặt quá ít trọng số vào tỷ lệ cơ sở mà ưu tiên thông tin mới hoặc thông tin khác, khiến dự đoán có thể lệch xa thực tế."
+    },
+    {
+      "id": "c05-27",
+      "topic": "5.3 Tỷ lệ cơ sở và ngụy biện tỷ lệ cơ sở",
+      "lo": "LO.3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Nếu tỷ lệ phá sản cơ sở hằng năm của một nhóm công ty là 2%, trong 1.000 công ty tương tự mỗi năm kỳ vọng có khoảng bao nhiêu công ty phá sản nếu điều kiện không đổi?",
+      "options": [
+        "Khoảng 20 công ty.",
+        "Khoảng 2 công ty.",
+        "Khoảng 50 công ty.",
+        "Khoảng 200 công ty."
+      ],
+      "answer": 0,
+      "explanation": "Tỷ lệ cơ sở 2% có nghĩa là trung bình cứ 100 công ty tương tự thì có khoảng 2 công ty phá sản mỗi năm. Với 1.000 công ty, kỳ vọng khoảng 2% × 1.000 = 20 công ty."
+    },
+    {
+      "id": "c05-28",
+      "topic": "5.2 Phân tích dự đoán",
+      "lo": "LO.3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Nếu một biến kinh doanh có “tính bền vững” (persistence) cao trong chuỗi thời gian, điều đó gợi ý gì?",
+      "options": [
+        "Giá trị tương lai nằm ngoài khoảng giới hạn tin cậy của mô hình.",
+        "Xu hướng quá khứ có khả năng tiếp tục trong tương lai.",
+        "Biến sẽ lập tức đảo chiều trong kỳ dự báo tới.",
+        "Mô hình dự báo được đảm bảo chính xác ở mức 100%."
+      ],
+      "answer": 1,
+      "explanation": "Persistence (tính bền vững) là khả năng lặp lại/tính liên tục và độ bền của biến quan trọng theo thời gian. Persistence cao gợi ý các xu hướng quá khứ của doanh số, thu nhập hay dòng tiền có khả năng tiếp tục trong tương lai — cơ sở cho dự báo chuỗi thời gian."
+    },
+    {
+      "id": "c05-29",
+      "topic": "5.2 Phân tích dự đoán",
+      "lo": "LO.3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phân tích dự đoán mang tính chất nào so với phân tích khám phá?",
+      "options": [
+        "Tổng hợp dữ liệu quá khứ và không đưa ra dự báo tương lai.",
+        "Không sử dụng dữ liệu lịch sử trong quá trình ước lượng.",
+        "Mang tính xác suất, có yếu tố rủi ro về kết quả.",
+        "Mang tính tất định, cho ra một kết quả chính xác cố định."
+      ],
+      "answer": 2,
+      "explanation": "Phân tích khám phá (mô tả, chẩn đoán) mang tính tất định với dữ liệu đã quan sát, còn phân tích xác nhận (dự đoán, đề xuất) mang tính xác suất và luôn có yếu tố không chắc chắn về sự kiện/kết quả trong tương lai."
+    },
+    {
+      "id": "c05-30",
+      "topic": "5.2 Phân tích dự đoán",
+      "lo": "LO.3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong tiếp thị, xu hướng phân khúc vi mô (micro-segmentation) dựa trên yếu tố nào?",
+      "options": [
+        "Mã số bưu chính và năm sinh của khách hàng.",
+        "Doanh thu thuần của toàn công ty theo quý.",
+        "Số lượng nhân viên bán hàng theo khu vực.",
+        "Ý định hành vi của từng khách hàng."
+      ],
+      "answer": 3,
+      "explanation": "Phân tích phân loại giúp phân cụm khách hàng thành các phân khúc tương đồng dựa trên điểm chạm hoặc mẫu hình mua hàng. Xu hướng mới là phân khúc vi mô (micro-segmentation) dựa trên ý định hành vi của khách hàng."
+    },
+    {
+      "id": "c05-31",
+      "topic": "5.4 Phân tích đề xuất",
+      "lo": "LO.3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Năm kỹ thuật phân tích đề xuất phổ biến gồm những kỹ thuật nào?",
+      "options": [
+        "Phân tích giả định, dòng tiền, kịch bản, tìm kiếm mục tiêu và độ nhạy.",
+        "Phân loại, hồi quy, chuỗi thời gian, mạng nơ-ron và học sâu.",
+        "Thống kê mô tả, kiểm định t, ANOVA, chi bình phương và hồi quy.",
+        "Đối chiếu ngân hàng, Benford, khớp mờ, kiểm tra trình tự và trùng lặp."
+      ],
+      "answer": 0,
+      "explanation": "Năm kỹ thuật phân tích đề xuất phổ biến: (1) phân tích giả định what-if (gồm cận biên/gia tăng); (2) phân tích dòng tiền (NPV, IRR); (3) phân tích kịch bản; (4) phân tích tìm kiếm mục tiêu (goal-seek); (5) phân tích độ nhạy."
+    },
+    {
+      "id": "c05-32",
+      "topic": "5.4 Phân tích đề xuất",
+      "lo": "LO.3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phân tích giả định (what-if analysis) được sử dụng để làm gì?",
+      "options": [
+        "Kiểm định xem trung bình của ba nhóm có khác biệt ý nghĩa không.",
+        "Đánh giá ảnh hưởng của thay đổi tiềm năng ở đầu vào đến đầu ra.",
+        "Xác định đầu vào cần thiết để đạt một đầu ra mong muốn trước.",
+        "Dự đoán giá trị tương lai của một biến từ quá khứ của chính biến đó."
+      ],
+      "answer": 1,
+      "explanation": "Phân tích giả định (what-if) đánh giá xem những thay đổi tiềm năng ở đầu vào (ví dụ phối thức tiếp thị, chi phí, giá) có thể ảnh hưởng thế nào đến đầu ra (doanh thu, lợi nhuận). Phân tích cận biên, tìm kiếm mục tiêu và độ nhạy đều là các dạng của phân tích giả định."
+    },
+    {
+      "id": "c05-33",
+      "topic": "5.4 Phân tích đề xuất",
+      "lo": "LO.3.2",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Hai chỉ tiêu tài chính thường được dùng trong phân tích dòng tiền để đánh giá một khoản đầu tư là gì?",
+      "options": [
+        "Khoảng nội tứ phân vị (IQR) và điểm z của quan sát.",
+        "Hệ số tương quan và R bình phương của mô hình hồi quy.",
+        "Giá trị hiện tại ròng (NPV) và suất sinh lợi nội tại (IRR).",
+        "Tỷ suất sinh lời trên tài sản (ROA) và doanh thu thuần."
+      ],
+      "answer": 2,
+      "explanation": "Phân tích dòng tiền đánh giá các dòng tiền tương lai của khoản đầu tư/chi tiêu tiềm năng, thường sử dụng giá trị hiện tại ròng (NPV) hoặc suất sinh lợi nội tại (IRR) — ví dụ so sánh học tiếp MBA với đi làm ngay, hoặc mua thiết bị mới hay không."
+    },
+    {
+      "id": "c05-34",
+      "topic": "5.4 Phân tích đề xuất",
+      "lo": "LO.3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Đặc điểm cốt lõi của phân tích tìm kiếm mục tiêu (goal-seek) là gì?",
+      "options": [
+        "Thay đổi một đầu vào để xem biến kết quả phản ứng thế nào.",
+        "Thay đổi đồng thời nhiều đầu vào theo các kịch bản khác nhau.",
+        "Đánh giá dòng tiền tương lai bằng NPV hoặc IRR.",
+        "Xác định đầu vào cần thiết để đạt một đầu ra mong muốn."
+      ],
+      "answer": 3,
+      "explanation": "Phân tích tìm kiếm mục tiêu (goal-seek) hoạt động theo hướng ngược: xác định kết quả/đầu ra mong muốn trước (ví dụ lợi nhuận = 0), rồi truy ngược tìm giá trị đầu vào cần thiết (ví dụ doanh số hòa vốn)."
+    },
+    {
+      "id": "c05-35",
+      "topic": "5.4 Phân tích đề xuất",
+      "lo": "LO.3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Một nhà phân tích muốn biết lãi suất cho vay thay đổi từ 5% lên 7% sẽ ảnh hưởng thế nào đến lợi nhuận. Kỹ thuật nào phù hợp nhất?",
+      "options": [
+        "Phân tích độ nhạy (sensitivity analysis).",
+        "Phân tích kịch bản (scenario analysis).",
+        "Phân tích dòng tiền (cash-flow analysis).",
+        "Phân tích khối dữ liệu OLAP đa chiều."
+      ],
+      "answer": 0,
+      "explanation": "Phân tích độ nhạy xem xét việc thay đổi MỘT đầu vào (ở đây là lãi suất từ 5% lên 7%) ảnh hưởng thế nào đến biến kết quả (lợi nhuận). Phân tích kịch bản thay đổi đồng thời nhiều đầu vào; phân tích dòng tiền đánh giá dòng tiền dự án bằng NPV/IRR."
+    },
+    {
+      "id": "c05-36",
+      "topic": "5.4 Phân tích đề xuất",
+      "lo": "LO.3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Một sản phẩm có giá bán 150.000 đồng/đơn vị, biến phí 90.000 đồng/đơn vị và định phí 24.000.000 đồng. Sản lượng hòa vốn là bao nhiêu?",
+      "options": [
+        "600 sản phẩm",
+        "400 sản phẩm",
+        "300 sản phẩm",
+        "500 sản phẩm"
+      ],
+      "answer": 1,
+      "explanation": "Số dư đảm phí đơn vị = Giá bán − Biến phí = 150.000 − 90.000 = 60.000 đồng. Sản lượng hòa vốn = Định phí ÷ Số dư đảm phí đơn vị = 24.000.000 ÷ 60.000 = 400 sản phẩm. Đây là bài toán ngược điển hình của phân tích tìm kiếm mục tiêu (goal-seek)."
+    },
+    {
+      "id": "c05-37",
+      "topic": "5.4 Phân tích đề xuất",
+      "lo": "LO.3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Điều nào sau đây là ví dụ của ràng buộc (constraint) trong phân tích đề xuất?",
+      "options": [
+        "Số lượng khách hàng đã mua trong quý trước.",
+        "Doanh thu thuần đạt được trong quý vừa qua.",
+        "Ngân sách tiếp thị hữu hạn của doanh nghiệp.",
+        "Giá cổ phiếu của công ty trong năm ngoái."
+      ],
+      "answer": 2,
+      "explanation": "Ràng buộc là giới hạn nguồn lực hoặc điều kiện mà doanh nghiệp phải tuân theo khi tối ưu hóa, ví dụ ngân sách tiếp thị hữu hạn, vốn hạn chế, công suất nhà máy hoặc nhân lực. Các phương án còn lại là dữ liệu quá khứ cần mô tả, không phải ràng buộc của bài toán đề xuất."
+    },
+    {
+      "id": "c05-38",
+      "topic": "5.4 Phân tích đề xuất",
+      "lo": "LO.3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Mục tiêu chính của phân tích đề xuất là gì?",
+      "options": [
+        "Mô tả và tóm tắt những điều đã xảy ra trong quá khứ.",
+        "Ước lượng xác suất xảy ra một sự kiện trong tương lai.",
+        "Tìm nguyên nhân gốc rễ của kết quả kinh doanh trong quá khứ.",
+        "Xác định lựa chọn tối ưu dưới ràng buộc, điều kiện thay đổi."
+      ],
+      "answer": 3,
+      "explanation": "Phân tích đề xuất xác định lựa chọn/hành động tốt nhất có thể dựa trên các ràng buộc (nguồn lực hữu hạn) và điều kiện thay đổi (thị hiếu, luật thuế, lãi suất, tỷ giá...). Các phương án còn lại lần lượt thuộc mô tả, dự đoán và chẩn đoán."
     }
   ]
 }

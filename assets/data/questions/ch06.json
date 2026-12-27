@@ -387,6 +387,326 @@
       ],
       "answer": 2,
       "explanation": "Giáo trình lưu ý: dù có thể đưa rất nhiều phép đo vào dashboard, nó nên tập trung vào các phép đo hiệu suất chính thiết yếu cho phân tích và ra quyết định. Nếu không, bảng điều khiển có thể gây quá tải thông tin, từ đó cản trở thay vì hỗ trợ ra quyết định. Ba phương án còn lại đều là đặc điểm/ thực hành tốt của dashboard."
+    },
+    {
+      "id": "c06-25",
+      "topic": "6.1 Những điều cơ bản về trực quan hóa dữ liệu",
+      "lo": "LO.4.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Trục tung (vertical axis) của biểu đồ dữ liệu có cấu trúc thường hiển thị gì?",
+      "options": [
+        "Các giá trị số của đại lượng được biểu diễn.",
+        "Các nhãn như tên công ty, năm hoặc danh mục.",
+        "Phần chú giải giải thích ý nghĩa màu sắc.",
+        "Tên của báo cáo và nguồn dữ liệu sử dụng."
+      ],
+      "answer": 0,
+      "explanation": "Trục hoành (horizontal axis) thường hiển thị các nhãn (tên công ty, năm, danh mục...), còn trục tung (vertical axis) hiển thị các giá trị số của đại lượng được biểu diễn."
+    },
+    {
+      "id": "c06-26",
+      "topic": "6.1 Những điều cơ bản về trực quan hóa dữ liệu",
+      "lo": "LO.4.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Trong biểu đồ, phạm vi giá trị được hiển thị trên trục (ví dụ từ 0 đến 40.000) được gọi là gì?",
+      "options": [
+        "Điểm dữ liệu (data point) — một giá trị đơn lẻ.",
+        "Thang đo (scale) — phạm vi giá trị trên trục.",
+        "Vạch chia (tick marks) — các mức tăng cách đều.",
+        "Chuỗi dữ liệu (data series) — tập dữ liệu thô."
+      ],
+      "answer": 1,
+      "explanation": "Thang đo (scale) là phạm vi giá trị được thể hiện trên trục (ví dụ 0–40.000 USD). Vạch chia (tick marks) là các mức tăng của thang đo được liệt kê cách đều nhau (0; 5.000; 10.000...)."
+    },
+    {
+      "id": "c06-27",
+      "topic": "6.2 Phân biệt các loại biểu đồ",
+      "lo": "LO.4.1",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Khi vẽ biểu đồ đường cho dữ liệu chuỗi thời gian, các điểm dữ liệu nên được sắp xếp theo thứ tự nào?",
+      "options": [
+        "Theo thứ tự bảng chữ cái của danh mục.",
+        "Theo mức độ quan trọng của từng quan sát.",
+        "Theo trình tự thời gian tăng dần.",
+        "Theo thứ tự giá trị từ lớn đến nhỏ."
+      ],
+      "answer": 2,
+      "explanation": "Biểu đồ đường phù hợp với dữ liệu chuỗi thời gian và luôn phải được sắp xếp theo trình tự thời gian để thể hiện đúng xu hướng thay đổi. Dữ liệu định tính không có mối liên hệ thời gian không nên dùng biểu đồ đường."
+    },
+    {
+      "id": "c06-28",
+      "topic": "6.2 Phân biệt các loại biểu đồ",
+      "lo": "LO.4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Khi tạo biểu đồ thanh để so sánh doanh số của năm công ty, cách sắp xếp nào thường giúp so sánh dễ hơn?",
+      "options": [
+        "Sắp xếp theo thứ tự bảng chữ cái tên công ty.",
+        "Sắp xếp ngẫu nhiên để tránh gây thiên kiến.",
+        "Sắp xếp theo thứ tự thời gian thành lập doanh nghiệp.",
+        "Sắp xếp các thanh theo giá trị tăng dần hoặc giảm dần."
+      ],
+      "answer": 3,
+      "explanation": "Với dữ liệu phân loại dùng để so sánh giá trị, nên sắp xếp các thanh theo giá trị số (tăng dần hoặc giảm dần) để người đọc dễ nhận ra thứ hạng và so sánh; dữ liệu chuỗi thời gian sắp theo thời gian, dữ liệu thứ bậc theo thứ tự tự nhiên."
+    },
+    {
+      "id": "c06-29",
+      "topic": "6.2 Phân biệt các loại biểu đồ",
+      "lo": "LO.4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Biểu đồ thanh chồng 100% phù hợp nhất để làm gì?",
+      "options": [
+        "So sánh tỷ trọng các thành phần giữa nhiều nhóm.",
+        "Thể hiện phân bố của một biến số liên tục theo khoảng.",
+        "Thể hiện xu hướng biến động của dữ liệu theo thời gian.",
+        "Thể hiện mối tương quan giữa hai biến số kinh doanh."
+      ],
+      "answer": 0,
+      "explanation": "Biểu đồ thanh chồng 100% (100% stacked bar chart) chia mỗi thanh thành các phần theo danh mục con và chuẩn hóa tổng mỗi thanh bằng 100%, rất phù hợp để so sánh tỷ trọng thành phần giữa các nhóm khác nhau."
+    },
+    {
+      "id": "c06-30",
+      "topic": "6.2 Phân biệt các loại biểu đồ",
+      "lo": "LO.4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Sự khác biệt chính giữa bản đồ ký hiệu (symbol map) và bản đồ tô màu vùng (choropleth map) là gì?",
+      "options": [
+        "Hai loại bản đồ có cách biểu diễn và mục đích giống hệt nhau.",
+        "Bản đồ ký hiệu đặt ký hiệu tại khu vực; bản đồ tô màu dùng màu cho cả vùng.",
+        "Bản đồ ký hiệu dùng màu cho cả vùng; bản đồ tô màu đặt ký hiệu tại điểm.",
+        "Bản đồ ký hiệu dùng cho dữ liệu văn bản; bản đồ tô màu dùng cho dữ liệu số."
+      ],
+      "answer": 1,
+      "explanation": "Bản đồ ký hiệu (symbol map) đặt các ký hiệu (ví dụ vòng tròn lớn nhỏ) tại từng khu vực địa lý để so sánh tương đối; bản đồ tô màu vùng (choropleth/filled map) dùng đổ bóng, nhuộm màu hoặc hoa văn cho toàn bộ vùng để thể hiện khác biệt giá trị giữa các khu vực."
+    },
+    {
+      "id": "c06-31",
+      "topic": "6.3 Trực quan hóa phân tích kinh doanh khám phá",
+      "lo": "LO.4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Biểu đồ hộp (box-and-whisker plot) chủ yếu được dùng để làm gì?",
+      "options": [
+        "Thể hiện từng từ xuất hiện phổ biến trong văn bản.",
+        "So sánh giá trị trung bình của hai biến phân loại.",
+        "Thể hiện phân tán dữ liệu qua tứ phân vị và ngoại lai.",
+        "Thể hiện tỷ trọng các phần trong một tổng thể."
+      ],
+      "answer": 2,
+      "explanation": "Biểu đồ hộp dựa trên tứ phân vị: phần hộp là khoảng nội tứ phân vị (Q1–Q3), râu kéo tới các giá trị trong hàng rào dưới/trên, còn các dấu chấm nằm ngoài râu là giá trị ngoại lai. Nó giúp thấy nhanh mức phân tán và ngoại lai của dữ liệu số."
+    },
+    {
+      "id": "c06-32",
+      "topic": "6.3 Trực quan hóa phân tích kinh doanh khám phá",
+      "lo": "LO.4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong Excel, công cụ nào cho phép nhấp vào một thanh biểu đồ để đào sâu chi tiết dữ liệu?",
+      "options": [
+        "Biểu đồ tần số (Histogram).",
+        "Bản đồ cây phân cấp (Tree map).",
+        "Đám mây từ khóa (Word cloud).",
+        "Biểu đồ xoay (Pivot chart)."
+      ],
+      "answer": 3,
+      "explanation": "Biểu đồ xoay (pivot chart) gắn với bảng xoay cho phép cắt nhỏ, phân tách, lọc dữ liệu và nhấp vào thanh biểu đồ để đào sâu chi tiết — một công cụ khám phá mạnh trong Excel."
+    },
+    {
+      "id": "c06-33",
+      "topic": "6.3 Trực quan hóa phân tích kinh doanh khám phá",
+      "lo": "LO.4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Tính mùa vụ (seasonality) trong dữ liệu chuỗi thời gian là gì?",
+      "options": [
+        "Xu hướng tăng/giảm lặp lại vào cùng thời điểm mỗi năm.",
+        "Sự thay đổi ngẫu nhiên không có quy luật giữa các kỳ.",
+        "Mức chênh lệch giữa giá trị lớn nhất và nhỏ nhất.",
+        "Xu hướng tăng trưởng dài hạn của dữ liệu qua nhiều năm."
+      ],
+      "answer": 0,
+      "explanation": "Tính mùa vụ (seasonality) là hiện tượng dữ liệu có xu hướng tăng hoặc giảm lặp lại vào cùng một thời điểm mỗi năm — ví dụ doanh số xẻng xúc tuyết bán chạy vào mùa đông. Biểu đồ đường giúp nhận ra mẫu hình mùa vụ này."
+    },
+    {
+      "id": "c06-34",
+      "topic": "6.4 Trực quan hóa phân tích kinh doanh xác nhận",
+      "lo": "LO.4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Biểu đồ đường dự báo (forecast chart) trong phân tích xác nhận thường hiển thị những gì?",
+      "options": [
+        "Mối quan hệ giữa hai biến số và đường hồi quy phù hợp.",
+        "Giá trị dự báo tương lai kèm giới hạn tin cậy trên/dưới.",
+        "Các quan sát ngoại lai và hàng rào tứ phân vị của dữ liệu.",
+        "Tỷ trọng của từng danh mục trong tổng doanh thu công ty."
+      ],
+      "answer": 1,
+      "explanation": "Biểu đồ đường dự báo trong phân tích xác nhận thể hiện diễn biến quá khứ và giá trị dự báo tương lai, thường kèm giới hạn tin cậy trên và dưới để phản ánh mức độ không chắc chắn của dự báo."
+    },
+    {
+      "id": "c06-35",
+      "topic": "6.6 Truyền đạt dữ liệu bằng ngôn từ",
+      "lo": "LO.4.4",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Thành phần nào sau đây nên được nêu đầu tiên trong bản tóm tắt quản trị?",
+      "options": [
+        "Toàn bộ bảng đầu ra hồi quy và kiểm định thống kê.",
+        "Danh sách tài liệu tham khảo và phụ lục kỹ thuật.",
+        "Tuyên bố vấn đề, câu hỏi hoặc cơ hội khởi xướng dự án.",
+        "Mô tả chi tiết phương pháp phân tích được lựa chọn."
+      ],
+      "answer": 2,
+      "explanation": "Bản tóm tắt quản trị thường bắt đầu bằng tuyên bố về vấn đề, câu hỏi hoặc cơ hội đã khởi xướng dự án phân tích; sau đó là mô tả ngắn gọn tính liên quan với khán giả, tóm tắt kết quả và khuyến nghị hành động."
+    },
+    {
+      "id": "c06-36",
+      "topic": "6.6 Truyền đạt dữ liệu bằng ngôn từ",
+      "lo": "LO.4.4",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Bản tóm tắt quản trị nên tránh sử dụng những gì?",
+      "options": [
+        "Tuyên bố ngắn gọn về vấn đề và mục tiêu dự án.",
+        "Khuyến nghị ngắn gọn về phương hướng hành động.",
+        "Tóm tắt các kết quả chính của dự án phân tích.",
+        "Biệt ngữ kỹ thuật, từ viết tắt và thuật ngữ khó hiểu."
+      ],
+      "answer": 3,
+      "explanation": "Khi viết bản tóm tắt quản trị, cần điều chỉnh cách truyền đạt cho phù hợp khán giả mục tiêu và tránh biệt ngữ, từ viết tắt hoặc thuật ngữ thống kê mà khán giả có thể không hiểu. Ba phương án còn lại là các thành phần nên có của bản tóm tắt."
+    },
+    {
+      "id": "c06-37",
+      "topic": "6.6 Truyền đạt dữ liệu bằng ngôn từ",
+      "lo": "LO.4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Ngoài bản tóm tắt quản trị, một báo cáo đầy đủ cần có thêm thành phần nào?",
+      "options": [
+        "Mô tả phương pháp, kết quả chi tiết và khuyến nghị đầy đủ.",
+        "Danh sách khách hàng và thông tin liên hệ cá nhân của họ.",
+        "Bảng màu sắc và phông chữ dùng trong các biểu đồ.",
+        "Các thước đo KPI hiển thị trên bảng điều khiển."
+      ],
+      "answer": 0,
+      "explanation": "Ngoài bản tóm tắt quản trị làm phần mở đầu, báo cáo đầy đủ còn gồm: mô tả phương pháp được chọn; tóm tắt chi tiết hơn các kết quả (dữ liệu đầu ra, hình ảnh trực quan kèm diễn giải); và các khuyến nghị chi tiết, nhấn mạnh ý nghĩa và tác động của dự án."
+    },
+    {
+      "id": "c06-38",
+      "topic": "6.6 Truyền đạt dữ liệu bằng ngôn từ",
+      "lo": "LO.4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong báo cáo đầy đủ, khi đưa một hình ảnh trực quan hóa vào, báo cáo nên kèm thêm gì?",
+      "options": [
+        "Chú thích kỹ thuật về phần mềm tạo biểu đồ và cách cài đặt.",
+        "Phần tóm tắt bằng lời giải thích nội dung hình ảnh.",
+        "Mã nguồn tạo biểu đồ để người đọc tự kiểm tra số liệu.",
+        "Danh sách dữ liệu thô dùng để vẽ biểu đồ đó cho khách hàng."
+      ],
+      "answer": 1,
+      "explanation": "Khi đưa hình ảnh trực quan hóa vào báo cáo đầy đủ, cần cung cấp thêm phần tóm tắt bằng lời giải thích những thông tin mà hình ảnh thể hiện — ví dụ nếu biểu đồ đường lệch dương hoặc lệch âm thì giải thích độ lệch đó biểu thị điều gì."
+    },
+    {
+      "id": "c06-39",
+      "topic": "6.6 Truyền đạt dữ liệu bằng ngôn từ",
+      "lo": "LO.4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Khi trình bày kết quả cho CEO, cách truyền đạt nào thường phù hợp nhất?",
+      "options": [
+        "Dùng nhiều thuật ngữ thống kê chuyên sâu để thể hiện năng lực.",
+        "Liệt kê từng bước xử lý dữ liệu trong phần mềm phân tích.",
+        "Ngắn gọn, tập trung vào thông điệp chính và khuyến nghị hành động.",
+        "Dài và chi tiết với đầy đủ bảng hồi quy, kiểm định."
+      ],
+      "answer": 2,
+      "explanation": "Khán giả mục tiêu quyết định định dạng, ngôn ngữ và mức độ chi tiết của báo cáo. Với CEO, báo cáo thường cần ngắn gọn, tập trung vào thông điệp chính, kết quả và khuyến nghị hành động; các bảng kỹ thuật chi tiết phù hợp hơn với báo cáo đầy đủ hoặc khán giả chuyên môn."
+    },
+    {
+      "id": "c06-40",
+      "topic": "6.6 Truyền đạt dữ liệu bằng ngôn từ",
+      "lo": "LO.4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Thứ tự nào hợp lý cho một báo cáo đầy đủ?",
+      "options": [
+        "Phương pháp → tóm tắt quản trị → khuyến nghị → kết quả chi tiết.",
+        "Kết quả chi tiết → khuyến nghị → phương pháp → tóm tắt quản trị.",
+        "Khuyến nghị → kết quả chi tiết → tóm tắt quản trị → phương pháp.",
+        "Tóm tắt quản trị → phương pháp → kết quả chi tiết → khuyến nghị."
+      ],
+      "answer": 3,
+      "explanation": "Báo cáo đầy đủ thường mở đầu bằng bản tóm tắt quản trị, tiếp đến là mô tả phương pháp, tóm tắt chi tiết kết quả (dữ liệu đầu ra, trực quan hóa kèm diễn giải) và cuối cùng là các khuyến nghị chi tiết."
+    },
+    {
+      "id": "c06-41",
+      "topic": "6.6 Truyền đạt dữ liệu bằng ngôn từ",
+      "lo": "LO.4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Khi trình bày kết quả cho khán giả không chuyên về thống kê, nên làm gì?",
+      "options": [
+        "Dùng ngôn ngữ đơn giản, tránh biệt ngữ và giải thích thuật ngữ.",
+        "Trình bày công thức thống kê chi tiết để đảm bảo tính chính xác.",
+        "Giữ nguyên thuật ngữ chuyên ngành vì đó là chuẩn mực báo cáo.",
+        "Gửi bảng dữ liệu thô để người đọc tự rút ra kết luận."
+      ],
+      "answer": 0,
+      "explanation": "Với khán giả không chuyên, cần tránh biệt ngữ, từ viết tắt và thuật ngữ thống kê khó hiểu; hãy diễn giải kết quả bằng ngôn ngữ đơn giản, gắn với câu hỏi kinh doanh và khuyến nghị hành động."
+    },
+    {
+      "id": "c06-42",
+      "topic": "6.5 Trình bày dữ liệu trong bảng điều khiển",
+      "lo": "LO.4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Bảng điều khiển tương tác khác báo cáo tĩnh ở điểm nào?",
+      "options": [
+        "Người dùng phải in ra giấy mới xem được báo cáo.",
+        "Người dùng có thể lọc và xem tập con dữ liệu theo nhu cầu.",
+        "Nội dung báo cáo cố định và không thay đổi sau khi tạo.",
+        "Báo cáo hiển thị một hình ảnh trực quan đơn lẻ."
+      ],
+      "answer": 1,
+      "explanation": "Báo cáo tĩnh có nội dung tạo một lần và không cập nhật; bảng điều khiển tương tác cho phép người dùng lọc dữ liệu, đi sâu vào chi tiết và xem các tập con dữ liệu khác nhau — bộ lọc thường tác động đồng thời lên nhiều hình ảnh trực quan."
+    },
+    {
+      "id": "c06-43",
+      "topic": "6.6 Truyền đạt dữ liệu bằng ngôn từ",
+      "lo": "LO.4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Mục tiêu chính của kể chuyện dữ liệu (data storytelling) là gì?",
+      "options": [
+        "Gây ấn tượng bằng đồ thị 3D và nhiều hiệu ứng màu sắc bắt mắt.",
+        "Che giấu những dữ liệu bất lợi để bảo vệ kết luận đã chọn.",
+        "Truyền đạt thông điệp dữ liệu chính xác, khách quan, thuyết phục.",
+        "Làm cho báo cáo dài và chi tiết hơn bảng dữ liệu gốc ban đầu."
+      ],
+      "answer": 2,
+      "explanation": "Kể chuyện dữ liệu hiệu quả phải truyền đạt thông điệp vừa chính xác vừa khách quan: dùng đúng loại biểu đồ, dán nhãn chính xác, đưa vào đủ dữ liệu liên quan, chia tỷ lệ trục hợp lý với điểm bắt đầu thích hợp và hiểu rõ khán giả mục tiêu."
+    },
+    {
+      "id": "c06-44",
+      "topic": "6.5 Trình bày dữ liệu trong bảng điều khiển",
+      "lo": "LO.4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Theo Alberto Cairo (How Charts Lie), nguyên nhân nào có thể khiến biểu đồ gây hiểu lầm?",
+      "options": [
+        "Sử dụng đầy đủ dữ liệu liên quan và ghi nhãn trục rõ ràng.",
+        "Chọn thang đo bắt đầu từ 0 và khoảng cách tự nhiên, nhất quán.",
+        "Dùng màu đỏ cho lợi nhuận âm và màu xanh cho kết quả tích cực.",
+        "Thiết kế kém, che giấu dữ liệu hoặc không rõ mức độ bất định."
+      ],
+      "answer": 3,
+      "explanation": "Alberto Cairo chỉ ra các “thủ phạm” khiến biểu đồ nói dối, gây nhầm lẫn hoặc thao túng: thiết kế kém, dùng dữ liệu không chính xác/không phù hợp, che giấu dữ liệu, gợi mẫu hình gây hiểu lầm, hỗ trợ kết luận có sẵn và truyền đạt không rõ ràng về sự không chắc chắn. Ba phương án còn lại là thực hành tốt."
     }
   ]
 }

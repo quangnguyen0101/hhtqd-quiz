@@ -154,15 +154,15 @@
       "lo": "LO.1.3",
       "difficulty": "medium",
       "type": "single",
-      "prompt": "Theo giáo trình, khi hơn 60% giá trị của một trường bị thiếu, cách xử lý nào được xem là an toàn hơn so với việc gán giá trị?",
+      "prompt": "Theo giáo trình, nhận định nào sau đây đúng khi hơn 60% giá trị của một trường bị thiếu?",
       "options": [
-        "Xóa bản ghi thiếu vì gán giá trị dễ làm sai lệch hình dạng dữ liệu.",
-        "Gán giá trị bình quân của trường cho các ô thiếu để giữ đủ số bản ghi.",
-        "Để nguyên giá trị thiếu vì điều đó phản ánh đúng thực tế nhất.",
-        "Chuyển trường dữ liệu đó sang dạng định danh để không còn giá trị thiếu."
+        "Xóa bản ghi thiếu được xem là an toàn hơn gán giá trị, dù xóa nhiều bản ghi vẫn ảnh hưởng đến phân tích.",
+        "Gán giá trị bình quân được xem là an toàn hơn xóa bản ghi, vì giữ lại được đủ kích thước mẫu.",
+        "Để nguyên giá trị thiếu được ưu tiên khi tỷ lệ giá trị thiếu vượt quá ngưỡng 60% của trường.",
+        "Chuyển trường dữ liệu sang dạng định danh để loại bỏ giá trị thiếu trước khi phân tích."
       ],
       "answer": 0,
-      "explanation": "Giáo trình nêu ba cách xử lý giá trị thiếu: (1) để nguyên; (2) xóa bản ghi thiếu; (3) gán giá trị thay thế (thường là giá trị bình quân). Trong mục “Gán giá trị thay thế” (trang 24) và phần quy tắc chung (trang 25): nếu hơn 60% giá trị bị thiếu, an toàn hơn là xóa các bản ghi đó thay vì gán, vì việc gán giá trị sẽ có tác động lớn đến hình dạng của dữ liệu. Lưu ý: trang 23 cũng cảnh báo việc phải xóa từ 60% bản ghi trở lên có thể ảnh hưởng đáng kể đến phân tích — cả hai cách đều có rủi ro, nhưng khi đã hơn 60% giá trị bị thiếu thì giáo trình xem việc xóa bản ghi là an toàn hơn so với gán."
+      "explanation": "Giáo trình nêu ba cách xử lý giá trị thiếu: để nguyên, xóa bản ghi thiếu hoặc gán giá trị thay thế (thường là giá trị bình quân). Trong mục “Gán giá trị thay thế” (trang 24) và quy tắc chung (trang 25): nếu hơn 60% giá trị bị thiếu, xóa các bản ghi được xem là an toàn hơn so với gán giá trị, vì gán sẽ tác động lớn đến hình dạng dữ liệu. Tuy nhiên, trang 23 cũng cảnh báo xóa từ 60% bản ghi trở lên có thể ảnh hưởng đáng kể đến phân tích — cả hai cách đều có rủi ro; câu hỏi chỉ hỏi theo đúng nhận định so sánh của giáo trình, không khẳng định xóa là không có rủi ro."
     },
     {
       "id": "c02-11",

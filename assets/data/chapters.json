@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-27",
+  "note": "Manifest trung tâm của web quiz. Thêm chương mới: tạo file questions/chXX.json + handbook/chXX.json, sau đó đổi status thành 'available' và điền đường dẫn.",
+  "chapters": [
+    {
+      "id": 1,
+      "number": "1",
+      "slug": "xac-dinh-cau-hoi",
+      "title": "Xác định câu hỏi",
+      "fullTitle": "Xác định câu hỏi: Sử dụng phân tích kinh doanh để giải quyết các câu hỏi kinh doanh",
+      "description": "Giá trị kinh doanh, phân biệt dữ liệu – thông tin – kiến thức, vai trò nhà phân tích, 5 loại hình phân tích, mô hình SOAR và trực quan hóa dữ liệu.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch01.json",
+      "handbookFile": "assets/data/handbook/ch01.json",
+      "pdf": "materials/chuong-01-xac-dinh-cau-hoi.pdf",
+      "pdfLabel": "Chương 1 — bản PDF gốc"
+    },
+    {
+      "id": 2,
+      "number": "2",
+      "slug": "thu-thap-du-lieu",
+      "title": "Thu thập dữ liệu",
+      "fullTitle": "Thu thập dữ liệu: Giới thiệu về các nguồn dữ liệu kinh doanh",
+      "description": "Nguồn dữ liệu nội bộ và bên ngoài, ERP, cơ sở dữ liệu quan hệ, Big Data, kiểu dữ liệu, ETL và đạo đức dữ liệu.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch02.json",
+      "handbookFile": "assets/data/handbook/ch02.json",
+      "pdf": "materials/chuong-02-thu-thap-du-lieu.pdf",
+      "pdfLabel": "Chương 2 — bản PDF gốc"
+    },
+    {
+      "id": 3,
+      "number": "3",
+      "slug": "thong-ke-co-ban",
+      "title": "Thống kê cơ bản",
+      "fullTitle": "Phân tích dữ liệu: Thống kê cơ bản và các công cụ cần thiết trong phân tích kinh doanh",
+      "description": "Tổng thể và mẫu, phương pháp lấy mẫu, thiên kiến, thống kê mô tả, phân phối xác suất, khoảng tin cậy, kiểm định giả thuyết, tương quan và hồi quy.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch03.json",
+      "handbookFile": "assets/data/handbook/ch03.json",
+      "pdf": "materials/chuong-03-thong-ke-co-ban.pdf",
+      "pdfLabel": "Chương 3 — bản PDF gốc"
+    },
+    {
+      "id": 4,
+      "number": "4",
+      "slug": "phan-tich-kham-pha",
+      "title": "Phân tích khám phá",
+      "fullTitle": "Phân tích dữ liệu: Phân tích kinh doanh khám phá (Phân tích mô tả và chẩn đoán)",
+      "description": "Phân tích mô tả và chẩn đoán, hệ thống dữ liệu doanh nghiệp, phân tích ngang/dọc, điểm bất thường, đối chiếu ngân hàng, Định luật Benford và đào sâu dữ liệu.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch04.json",
+      "handbookFile": "assets/data/handbook/ch04.json",
+      "pdf": "materials/chuong-04-phan-tich-kham-pha.pdf",
+      "pdfLabel": "Chương 4 — bản PDF gốc"
+    },
+    {
+      "id": 5,
+      "number": "5",
+      "slug": "phan-tich-xac-nhan",
+      "title": "Phân tích xác nhận",
+      "fullTitle": "Phân tích dữ liệu: Phân tích kinh doanh xác nhận (Phân tích dự đoán và phân tích đề xuất)",
+      "description": "Phân tích dự đoán (phân loại, hồi quy, chuỗi thời gian), tỷ lệ cơ sở, phân tích đề xuất (giả định, dòng tiền, kịch bản, tìm kiếm mục tiêu, độ nhạy).",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch05.json",
+      "handbookFile": "assets/data/handbook/ch05.json",
+      "pdf": "materials/chuong-05-phan-tich-xac-nhan.pdf",
+      "pdfLabel": "Chương 5 — bản PDF gốc"
+    },
+    {
+      "id": 6,
+      "number": "6",
+      "slug": "bao-cao-ket-qua",
+      "title": "Báo cáo kết quả",
+      "fullTitle": "Báo cáo kết quả: Sử dụng trực quan hóa dữ liệu",
+      "description": "Nguyên tắc trực quan hóa, phân loại biểu đồ, trực quan hóa khám phá và xác nhận, bảng điều khiển, tóm tắt quản trị và báo cáo đầy đủ.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch06.json",
+      "handbookFile": "assets/data/handbook/ch06.json",
+      "pdf": "materials/chuong-06-bao-cao-ket-qua.pdf",
+      "pdfLabel": "Chương 6 — bản PDF gốc"
+    },
+    {
+      "id": 11,
+      "number": "11",
+      "slug": "phan-tich-kinh-doanh-nang-cao",
+      "title": "Phân tích kinh doanh nâng cao",
+      "fullTitle": "Chương 11: Phân tích kinh doanh nâng cao",
+      "description": "Phân tích thích ứng/tự chủ, AI & học máy, ứng dụng theo chức năng, RPA, buồng lái quản trị, phân tích giọng nói/hình ảnh và blockchain.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch11.json",
+      "handbookFile": "assets/data/handbook/ch11.json",
+      "pdf": "materials/chuong-11-phan-tich-kinh-doanh-nang-cao.pdf",
+      "pdfLabel": "Chương 11 — bản PDF gốc"
+    }
+  ]
+}

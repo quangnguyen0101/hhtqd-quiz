@@ -1,0 +1,150 @@
+{
+  "title": "Thi cuối kỳ — Hệ hỗ trợ quyết định & Trí tuệ kinh doanh",
+  "examFormat": "Trắc nghiệm tiếng Việt 60 câu, 70 phút, được dùng tài liệu giấy (không cần máy tính bỏ túi) — in bản đích C1–C6, C11.",
+  "totalQuestions": 60,
+  "durationMin": 70,
+  "passThreshold": 70,
+  "source": "Ma trận đề thi cuối kỳ theo chuẩn đầu ra (LO) — trích từ đề cương môn học",
+  "groups": [
+    {
+      "code": "LO.1",
+      "short": "LO.1 · Nền tảng & dữ liệu",
+      "title": "Áp dụng các khái niệm cơ bản về phân tích kinh doanh để xác định câu hỏi kinh doanh và chuẩn bị nguồn dữ liệu.",
+      "count": 15,
+      "items": [
+        {
+          "code": "LO.1.1.1",
+          "short": "Mô hình SOAR & trực quan hóa",
+          "title": "Mô tả các thành phần của mô hình phân tích SOAR để hình thành khung tư duy có hệ thống trong việc giải quyết vấn đề kinh doanh.",
+          "count": 5,
+          "sections": "C1.5, C1.6",
+          "chapters": [1],
+          "assessed": true
+        },
+        {
+          "code": "LO.1.2",
+          "short": "Giá trị, dữ liệu – thông tin, vai trò & 5 loại phân tích",
+          "title": "Xác định câu hỏi kinh doanh có thể giải quyết thông qua việc phân tích quy trình nghiệp vụ và mục tiêu tạo ra giá trị của tổ chức.",
+          "count": 5,
+          "sections": "C1.1–C1.4",
+          "chapters": [1],
+          "assessed": true
+        },
+        {
+          "code": "LO.1.3",
+          "short": "Nguồn dữ liệu, kiểu dữ liệu, ETL & đạo đức dữ liệu",
+          "title": "Thu thập và chuẩn bị dữ liệu từ các nguồn phù hợp (nội bộ/bên ngoài), đảm bảo các bước xử lý và tuân thủ các nguyên tắc đạo đức dữ liệu.",
+          "count": 5,
+          "sections": "C2",
+          "chapters": [2],
+          "assessed": true
+        }
+      ]
+    },
+    {
+      "code": "LO.2",
+      "short": "LO.2 · Thống kê & phân tích khám phá",
+      "title": "Phân tích hiệu quả kinh doanh bằng cách sử dụng các công cụ thống kê và kỹ thuật phân tích khám phá.",
+      "count": 15,
+      "items": [
+        {
+          "code": "LO.2.1",
+          "short": "Lấy mẫu, thống kê & kiểm định",
+          "title": "Vận dụng các nguyên lý thống kê để lựa chọn phương pháp lấy mẫu và kiểm định phù hợp nhằm giảm thiểu sai lệch trong phân tích.",
+          "count": 5,
+          "sections": "C3",
+          "chapters": [3],
+          "assessed": true
+        },
+        {
+          "code": "LO.2.2",
+          "short": "Phân tích mô tả",
+          "title": "Thực hiện phân tích mô tả để tóm tắt các đặc điểm chính và xu hướng quá khứ của dữ liệu thông qua các chỉ số và biểu đồ trực quan.",
+          "count": 5,
+          "sections": "C4 (mô tả)",
+          "chapters": [4],
+          "assessed": true
+        },
+        {
+          "code": "LO.2.3",
+          "short": "Phân tích chẩn đoán",
+          "title": "Xác định nguyên nhân gốc rễ của vấn đề hoặc mối liên hệ giữa các biến số kinh doanh bằng các kỹ thuật phân tích chẩn đoán.",
+          "count": 5,
+          "sections": "C4 (chẩn đoán)",
+          "chapters": [4],
+          "assessed": true
+        }
+      ]
+    },
+    {
+      "code": "LO.3",
+      "short": "LO.3 · Dự đoán, đề xuất & công nghệ tiên tiến",
+      "title": "Xây dựng các giải pháp chiến lược bằng cách sử dụng phân tích xác nhận và các công nghệ tiên tiến.",
+      "count": 15,
+      "items": [
+        {
+          "code": "LO.3.1",
+          "short": "Phân tích dự đoán",
+          "title": "Xây dựng các mô hình phân tích dự đoán để ước lượng các kết quả hoặc sự kiện có thể xảy ra.",
+          "count": 5,
+          "sections": "C5 (dự đoán)",
+          "chapters": [5],
+          "assessed": true
+        },
+        {
+          "code": "LO.3.2",
+          "short": "Phân tích đề xuất",
+          "title": "Đề xuất các phương án hành động tối ưu cho doanh nghiệp bằng cách sử dụng phân tích đề xuất để giải quyết các vấn đề cụ thể.",
+          "count": 5,
+          "sections": "C5 (đề xuất)",
+          "chapters": [5],
+          "assessed": true
+        },
+        {
+          "code": "LO.3.3",
+          "short": "Phân tích thích ứng/tự chủ & công nghệ xu hướng",
+          "title": "Đánh giá tiềm năng ứng dụng của các công nghệ phân tích thích ứng/tự chủ trong các chức năng kinh doanh.",
+          "count": 5,
+          "sections": "C11",
+          "chapters": [11],
+          "assessed": true
+        }
+      ]
+    },
+    {
+      "code": "LO.4",
+      "short": "LO.4 · Trực quan hóa & báo cáo",
+      "title": "Thiết kế các chiến lược giao tiếp hiệu quả thông qua trực quan hóa dữ liệu và báo cáo.",
+      "count": 15,
+      "items": [
+        {
+          "code": "LO.4.1",
+          "short": "Biểu đồ & trực quan hóa khám phá/xác nhận",
+          "title": "Thiết kế các bảng điều khiển/biểu đồ phù hợp với từng loại hình phân tích (khám phá hoặc xác nhận).",
+          "count": 8,
+          "sections": "C6.1–C6.4",
+          "chapters": [6],
+          "assessed": true
+        },
+        {
+          "code": "LO.4.4",
+          "short": "Báo cáo, dashboard & kể chuyện dữ liệu",
+          "title": "Soạn thảo báo cáo/trình bày kết quả phân tích một cách thuyết phục để chuyển tải thông điệp rõ ràng.",
+          "count": 7,
+          "sections": "C6.5, C6.6",
+          "chapters": [6],
+          "assessed": true
+        },
+        {
+          "code": "LO.4.3",
+          "short": "Phối hợp nhóm & bảo vệ kết quả",
+          "title": "Phối hợp với các thành viên trong nhóm để trình bày và bảo vệ kết quả phân tích trước hội đồng hoặc khách hàng.",
+          "count": 0,
+          "sections": "—",
+          "chapters": [],
+          "assessed": false
+        }
+      ]
+    }
+  ]
+}

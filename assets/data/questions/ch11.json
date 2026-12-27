@@ -1,0 +1,216 @@
+{
+  "chapter": 11,
+  "title": "Chương 11 — Phân tích kinh doanh nâng cao",
+  "updated": "2026-12-27",
+  "note": "Ngân hàng câu hỏi Chương 11 — phục vụ LO.3.3 (ứng dụng phân tích thích ứng/tự chủ & công nghệ xu hướng).",
+  "questions": [
+    {
+      "id": "c11-01",
+      "topic": "11.1 Phân tích kinh doanh thích ứng/tự chủ",
+      "lo": "LO.3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Đặc điểm nào sau đây mô tả đúng phân tích thích ứng/tự chủ (adaptive/autonomous analytics)?",
+      "options": [
+        "Chỉ sử dụng các thuật toán cố định do con người lập trình sẵn và không bao giờ thay đổi theo dữ liệu mới.",
+        "Chỉ xử lý dữ liệu có cấu trúc trong bảng tính và không liên quan đến trí tuệ nhân tạo.",
+        "Còn gọi là phân tích nhận thức (cognitive analytics): bắt chước phán đoán, lập luận của con người và dùng các thuật toán liên tục học hỏi, tự điều chỉnh khi có dữ liệu/kết quả mới để tạo insight từ dữ liệu có cấu trúc lẫn phi cấu trúc.",
+        "Là bước phân tích đầu tiên trả lời câu hỏi “Điều gì đã xảy ra?” trong mô hình SOAR."
+      ],
+      "answer": 2,
+      "explanation": "Phân tích thích ứng/tự chủ (còn gọi là phân tích nhận thức) bắt chước khả năng của con người như phán đoán và lập luận để tạo insight từ dữ liệu có cấu trúc và phi cấu trúc. Khác với hệ thống dự đoán dựa trên thuật toán do con người viết sẵn, nó gồm các thuật toán liên tục học hỏi và nhanh chóng tự điều chỉnh để tối ưu hiệu suất khi có dữ liệu/kết quả mới; nó cung cấp tầm nhìn chuẩn xác (rightsight)."
+    },
+    {
+      "id": "c11-02",
+      "topic": "11.1 Phân tích kinh doanh thích ứng/tự chủ",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong mô hình thăng tiến phân tích, loại tầm nhìn nào gắn với phân tích thích ứng/tự chủ?",
+      "options": [
+        "Hindsight (hồi kiến) — nhìn lại báo cáo lịch sử.",
+        "Insight (nội kiến) — báo cáo thời gian thực/động.",
+        "Foresight (viễn kiến) — dự đoán các kết quả tương lai.",
+        "Rightsight (tuệ kiến) — tầm nhìn chuẩn xác: đặt đúng câu hỏi cho dữ liệu, đúng thời điểm, đúng nơi, đúng đối tượng, đúng bối cảnh để thông tin hữu ích đến đúng người, đúng định dạng, đúng lúc."
+      ],
+      "answer": 3,
+      "explanation": "Hindsight đến từ phân tích mô tả (báo cáo lịch sử); insight đến từ phân tích chẩn đoán (báo cáo thời gian thực/động); foresight đến từ phân tích dự đoán và đề xuất; còn rightsight (tuệ kiến) đến từ phân tích thích ứng/tự chủ — học cách đặt đúng câu hỏi cho dữ liệu của bạn, vào đúng thời điểm, ở đúng nơi, cho đúng đối tượng/sự kiện, trong đúng bối cảnh."
+    },
+    {
+      "id": "c11-03",
+      "topic": "11.2 Các phương pháp phân tích nâng cao",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong các ví dụ sau, ví dụ nào là biểu hiện của “trí tuệ tự chủ” (autonomous intelligence) theo phân loại các hình thức AI của giáo trình?",
+      "options": [
+        "Gmail của Google phân loại email thành các thẻ Primary, Social và Promotions.",
+        "Xe tự lái (robocar) tự vận hành mà không cần con người ngồi sau tay lái.",
+        "Netflix gợi ý nội dung dựa trên lịch sử xem của người dùng, có con người quyết định xem hay không.",
+        "Hệ thống tự động tái đặt hàng tồn kho theo một bộ quy tắc cứng được lập trình sẵn."
+      ],
+      "answer": 1,
+      "explanation": "Theo ma trận các hình thức AI: Gmail phân loại email là trí tuệ hỗ trợ (assisted intelligence — hệ thống lập trình cứng, có con người ra quyết định); gợi ý của Netflix là trí tuệ tăng cường (augmented intelligence — hệ thống học hỏi, vẫn có con người tham gia); tự động tái đặt hàng theo quy tắc cứng là tự động hóa tác vụ hiện có; robocar là trí tuệ tự chủ (hệ thống học hỏi, không có con người tham gia) — hiện tại ở dạng chuyên biệt cho một tác vụ (task-specific)."
+    },
+    {
+      "id": "c11-04",
+      "topic": "11.2 Các phương pháp phân tích nâng cao",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Học sâu (deep learning) được định nghĩa như thế nào trong Chương 11?",
+      "options": [
+        "Các mạng nơ-ron nhân tạo có cấu trúc sâu (nhiều hơn ba lớp), có thể được huấn luyện để nhận dạng, phân loại và mô tả dữ liệu phi cấu trúc như văn bản, hình ảnh và giọng nói.",
+        "Một mạng nơ-ron nhân tạo chỉ gồm đúng một lớp nút xử lý, ra đời từ những năm 1950.",
+        "Một thuật toán hồi quy tuyến tính đơn giản dùng cho bảng tính Excel.",
+        "Một loại cơ sở dữ liệu quan hệ dùng để lưu trữ dữ liệu có cấu trúc."
+      ],
+      "answer": 0,
+      "explanation": "Mạng nơ-ron nhân tạo (ANN) gồm các nút xử lý kết nối với nhau thành các lớp: lớp đầu vào, các lớp ở giữa (biến đổi dữ liệu dựa trên trọng số và ngưỡng học từ dữ liệu huấn luyện) và lớp đầu ra. ANN có nhiều hơn ba lớp được gọi là học sâu (deep learning); nó có thể được huấn luyện để nhận dạng, phân loại, mô tả dữ liệu phi cấu trúc như văn bản, hình ảnh, giọng nói (càng nhiều ví dụ huấn luyện, độ chính xác càng cao)."
+    },
+    {
+      "id": "c11-05",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phân tích nhóm thuần tập (cohort analysis) trong tiếp thị khác phân khúc khách hàng (customer segmentation) ở điểm nào?",
+      "options": [
+        "Cohort analysis chỉ dùng dữ liệu văn bản, còn phân khúc khách hàng chỉ dùng dữ liệu số.",
+        "Cohort analysis chỉ áp dụng cho khách hàng doanh nghiệp B2B, còn phân khúc khách hàng chỉ áp dụng cho cá nhân.",
+        "Cohort analysis chia khách hàng thành các nhóm có chung một đặc điểm theo thời gian (ví dụ cùng tháng mua hàng lần đầu) để theo dõi các hành vi như tỷ lệ mua lại, rời bỏ dịch vụ; còn phân khúc khách hàng thường dựa trên các đặc điểm đơn giản hơn như độ tuổi hay tần suất mua hàng.",
+        "Hai kỹ thuật này hoàn toàn giống nhau, chỉ khác tên gọi."
+      ],
+      "answer": 2,
+      "explanation": "Nhóm thuần tập (cohort) là nhóm khách hàng có chung một đặc điểm theo thời gian; phân tích cohort chia khách hàng chính xác hơn thành các nhóm nhỏ theo thời gian (ví dụ những người mua lần đầu trong cùng một tháng) rồi theo dõi tỷ lệ mua lại qua các tháng, tỷ lệ rời bỏ dịch vụ (churn)... Nhờ đó nhà tiếp thị điều chỉnh nỗ lực tiếp thị cho từng nhóm. Phân khúc khách hàng truyền thống dựa trên các đặc điểm đơn giản hơn như độ tuổi, tần suất mua hàng."
+    },
+    {
+      "id": "c11-06",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Định giá động (dynamic pricing) — chiến lược định giá được AI hỗ trợ như ở Airbnb — dựa trên những yếu tố nào?",
+      "options": [
+        "Chỉ dựa trên chi phí sản xuất cố định của doanh nghiệp.",
+        "Chỉ dựa trên số lượng nhân viên đang làm việc trong ca.",
+        "Chỉ dựa trên nhiệt độ thời tiết tại nơi bán hàng.",
+        "Nhu cầu thị trường hiện tại, mẫu hình mua sắm của khách hàng và giá của đối thủ cạnh tranh (Airbnb còn xét vị trí, đặc điểm nhà, sự kiện địa phương, đánh giá và hình ảnh)."
+      ],
+      "answer": 3,
+      "explanation": "Định giá động là chiến lược thiết lập mức giá linh hoạt cho sản phẩm/dịch vụ dựa trên nhu cầu thị trường hiện tại, mẫu hình mua sắm của khách hàng và giá của đối thủ cạnh tranh. AI phân tích mẫu hình dữ liệu khách hàng để ước lượng mức độ tiếp nhận ưu đãi và trả lời câu hỏi khách hàng có khả năng trả bao nhiêu; Airbnb xem xét vị trí, đặc điểm nhà, sự kiện địa phương, đánh giá và hình ảnh."
+    },
+    {
+      "id": "c11-07",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "hard",
+      "type": "single",
+      "prompt": "MindBridge Ai Auditor sử dụng AI để phân tích toàn bộ giao dịch và gán điểm rủi ro. Theo chú giải rủi ro của công cụ này, các ngưỡng phân loại rủi ro cao / trung bình / thấp lần lượt là:",
+      "options": [
+        "Trên 70% là rủi ro cao; 40%–70% trung bình; dưới 40% thấp.",
+        "Trên 50% là rủi ro cao; 30%–50% trung bình; dưới 30% thấp.",
+        "Trên 30% là rủi ro cao; 10%–30% trung bình; dưới 10% thấp.",
+        "Không có ngưỡng phần trăm; rủi ro chỉ được xếp theo giá trị tiền tệ của giao dịch."
+      ],
+      "answer": 1,
+      "explanation": "Trong bảng điều khiển Tổng quan về rủi ro của MindBridge Ai Auditor: điểm rủi ro lớn hơn 50% được coi là rủi ro cao, từ 30% đến 50% là rủi ro trung bình và dưới 30% là rủi ro thấp. Công cụ kết hợp chuyên môn nghiệp vụ của kế toán viên với thống kê dùng học máy và AI tổ hợp (ensemble AI) để tạo các nhóm rủi ro, biểu đồ theo tháng, theo tài khoản và biểu đồ phân tán."
+    },
+    {
+      "id": "c11-08",
+      "topic": "11.4 Các công nghệ xu hướng",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Tự động hóa quy trình bằng robot (RPA) phù hợp nhất với loại tác vụ nào?",
+      "options": [
+        "Tác vụ kỹ thuật số, lặp đi lặp lại, khối lượng lớn, đầu vào tự động, quy trình ổn định ít thay đổi, ít ngoại lệ và tỷ lệ lỗi do con người xử lý cao.",
+        "Tác vụ đòi hỏi phán đoán sáng tạo, đàm phán phức tạp và thích ứng với tình huống mới.",
+        "Tư vấn chiến lược dài hạn cho ban giám đốc và hội đồng quản trị.",
+        "Xây dựng mô hình học sâu để nhận dạng hình ảnh y tế."
+      ],
+      "answer": 0,
+      "explanation": "RPA là phần mềm bắt chước cách con người thực hiện các tác vụ trong quy trình kinh doanh, đặc biệt là các tác vụ dựa trên quy tắc (rule-based). Nó hoạt động tốt nhất với giao dịch kỹ thuật số ổn định, lặp đi lặp lại, khối lượng lớn, đầu vào tự động, dùng nhiều gói phần mềm, rất ít lỗi/ngoại lệ, quy trình ít thay đổi và tỷ lệ lỗi do con người cao. Lợi ích gồm ít lỗi hơn, xử lý nhanh hơn, tuân thủ quy định và hoạt động 24/7."
+    },
+    {
+      "id": "c11-09",
+      "topic": "11.4 Các công nghệ xu hướng",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phát biểu nào sau đây đúng về mô phỏng Monte Carlo?",
+      "options": [
+        "Là phương pháp xác định duy nhất một kết quả chính xác cho dự án mà không cần xét yếu tố ngẫu nhiên.",
+        "Chỉ được sử dụng để tính lương và các khoản khấu trừ thuế cho nhân viên.",
+        "Là kỹ thuật dùng lấy mẫu ngẫu nhiên kết hợp thống kê để ước lượng hàm toán học, dự tính xác suất của các sự kiện không chắc chắn; được John von Neumann và Stanislaw Ulam phát triển cho Dự án Manhattan.",
+        "Là công cụ dùng để đào Bitcoin và xác minh các khối trong blockchain."
+      ],
+      "answer": 2,
+      "explanation": "Mô phỏng Monte Carlo dùng lấy mẫu ngẫu nhiên kết hợp thống kê để ước lượng các hàm toán học, dự tính xác suất của các sự kiện không chắc chắn (giống như tung đồng xu hàng triệu lần). Nó được John von Neumann và Stanislaw Ulam phát triển cho Dự án Manhattan, đặt tên theo khu du lịch Monaco. Khi được chạy nhiều lần, nó cho biết phân bố xác suất của thời gian hoàn thành dự án, chi phí, lợi nhuận... để hỗ trợ ra quyết định trong điều kiện không chắc chắn."
+    },
+    {
+      "id": "c11-10",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phân tích sinh tồn (survival analysis) được ứng dụng trong quản trị nhân sự (HR) chủ yếu để làm gì?",
+      "options": [
+        "Tính chính xác tiền lương và các khoản khấu trừ thuế của từng nhân viên.",
+        "Ước tính xác suất một sự kiện xảy ra theo thời gian, ví dụ tỷ lệ nhân viên nghỉ việc (employee turnover) tại các thời điểm khác nhau, được trực quan hóa bằng đường cong sinh tồn tích lũy.",
+        "Phát hiện gian lận trong báo cáo tài chính của công ty.",
+        "Dự báo giá cổ phiếu và tối ưu hóa danh mục đầu tư."
+      ],
+      "answer": 1,
+      "explanation": "Phân tích sinh tồn là kỹ thuật phân tích dự đoán nâng cao giúp ước tính xác suất một sự kiện xảy ra theo thời gian, dùng đường cong sinh tồn tích lũy (cumulative survival curve) để trực quan hóa. Trong HR, nó giúp ước tính tỷ lệ nghỉ việc của nhân viên tại các thời điểm khác nhau (ví dụ sau 1 năm còn 87% nhân viên mới, sau 2 năm còn một nửa) để phát triển chiến lược tuyển dụng và giữ chân nhân sự."
+    },
+    {
+      "id": "c11-11",
+      "topic": "11.3 Phân tích thích ứng/tự chủ trong các chức năng kinh doanh",
+      "lo": "LO.3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Cố vấn tài chính tự động (robo-adviser) là gì?",
+      "options": [
+        "Nền tảng kỹ thuật số cung cấp dịch vụ hoạch định tài chính/đầu tư tự động bằng thuật toán, dựa trên tình hình tài chính hiện tại và mục tiêu tương lai của khách hàng.",
+        "Robot vật lý đặt tại quầy giao dịch ngân hàng để thay thế giao dịch viên.",
+        "Một loại tiền mã hóa được tạo ra bởi các công ty chứng khoán.",
+        "Phần mềm kế toán dùng để in hóa đơn và lưu trữ chứng từ."
+      ],
+      "answer": 0,
+      "explanation": "Robo-adviser (cố vấn tài chính tự động) là nền tảng kỹ thuật số cung cấp dịch vụ hoạch định tài chính tự động, điều khiển bằng thuật toán dựa trên tình hình tài chính hiện tại và mục tiêu tương lai của khách hàng. Ví dụ: Danh mục đầu tư thông minh của Charles Schwab chủ động quản lý đầu tư dựa trên câu trả lời của khách hàng về mục tiêu, thời hạn và mức chấp nhận rủi ro."
+    },
+    {
+      "id": "c11-12",
+      "topic": "11.4 Các công nghệ xu hướng",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phát biểu nào sau đây đúng về blockchain?",
+      "options": [
+        "Quá trình đào (mining) xác minh tính chính xác của dữ liệu bên trong mỗi khối.",
+        "Mọi giao dịch của doanh nghiệp đều nên được đưa lên blockchain.",
+        "Mỗi khối chứa mã băm (hash) riêng và mã băm của khối trước; thay đổi dữ liệu sẽ làm thay đổi mã băm và phá vỡ chuỗi, nên dữ liệu rất khó bị sửa đổi (tính bất biến).",
+        "Blockchain chỉ có thể tồn tại ở dạng công khai, không thể xây dựng blockchain riêng tư."
+      ],
+      "answer": 2,
+      "explanation": "Mỗi khối trong blockchain có mã băm riêng (ví dụ mã băm 256-bit dài 64 ký tự) và chứa mã băm của khối trước đó, tạo thành chuỗi liên kết. Nếu dữ liệu trong một khối bị thay đổi, mã băm thay đổi và không khớp với khối sau, làm đứt gãy chuỗi — tính chất này gọi là tính bất biến (immutability). Lưu ý: quá trình đào chỉ xác minh khối là hợp lệ (được các thành viên đồng thuận), KHÔNG xác minh tính chính xác của dữ liệu bên trong; không phải giao dịch nào cũng cần blockchain; blockchain có thể công khai (Bitcoin) hoặc riêng tư (MedRec, Hyperledger)."
+    },
+    {
+      "id": "c11-13",
+      "topic": "11.4 Các công nghệ xu hướng",
+      "lo": "LO.3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Buồng lái quản trị (cockpit) khác bảng điều khiển (dashboard) truyền thống ở điểm nào?",
+      "options": [
+        "Cockpit chỉ là một dashboard tĩnh đơn giản, không có khả năng tương tác.",
+        "Cockpit không sử dụng hình ảnh trực quan hóa mà chỉ dùng văn bản.",
+        "Cockpit chỉ hiển thị các chỉ số quá khứ và không hỗ trợ mô phỏng.",
+        "Cockpit mô hình hóa các động lực kinh doanh cốt lõi, dự đoán điều có thể xảy ra theo các kịch bản, xây dựng mô phỏng giả định (what-if) và liên kết nhiều dashboard để cung cấp bức tranh toàn cảnh, giúp nhà quản lý ra quyết định kịp thời."
+      ],
+      "answer": 3,
+      "explanation": "Dashboard thường tập trung vào các chỉ số hiệu suất chính (KPI) và có thể tương tác để xem doanh nghiệp từ nhiều góc độ. Cockpit (buồng lái quản trị) đưa dashboard lên tầm cao mới: mô hình hóa các động lực kinh doanh cốt lõi, dự đoán các kịch bản, xây dựng mô phỏng what-if, hiển thị và liên kết nhiều dashboard trong không gian trực quan để ban quản lý tập trung vào ngoại lệ, điểm cần can thiệp và cơ hội kinh doanh (P&G sử dụng từ năm 2008 với hai màn hình lớn 32 × 8 feet)."
+    }
+  ]
+}

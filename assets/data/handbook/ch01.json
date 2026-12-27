@@ -1,0 +1,206 @@
+{
+  "chapter": 1,
+  "title": "Xác định câu hỏi",
+  "summary": [
+    "Doanh nghiệp tồn tại để tạo ra giá trị. Giá trị doanh nghiệp gồm mọi hạng mục, sự kiện và tương tác quyết định sức khỏe tài chính; thước đo phổ biến là sự gia tăng lợi nhuận trong dài hạn.",
+    "Quy trình kinh doanh (business process) là tập hợp các hoạt động được phối hợp, chuẩn hóa, do con người và thiết bị thực hiện để hoàn thành một nhiệm vụ kinh doanh cụ thể.",
+    "Chuỗi giá trị thông tin: Dữ liệu (sự kiện, con số thô) → Thông tin (dữ liệu có bối cảnh, được tổ chức có ý nghĩa) → Kiến thức (sự thấu hiểu qua học hỏi) → Quyết định (kết luận sau khi xem xét kiến thức).",
+    "Dữ liệu tăng nhanh tạo cơ hội nhưng cũng gây quá tải dữ liệu (data overload). Doanh nghiệp cần nhân viên có tư duy phân tích: biết đặt câu hỏi, tìm và trích xuất dữ liệu, phân tích rồi báo cáo kết quả.",
+    "Nhà phân tích kinh doanh là cầu nối/người phiên dịch giữa nhà khoa học dữ liệu và người ra quyết định; họ hiểu cả câu hỏi kinh doanh lẫn bản chất, chất lượng dữ liệu của doanh nghiệp.",
+    "Phân tích kinh doanh được áp dụng trong bốn chức năng: tiếp thị, tài chính, vận hành và kế toán.",
+    "Mô hình SOAR gồm bốn bước: Xác định câu hỏi → Thu thập dữ liệu → Phân tích dữ liệu → Báo cáo kết quả. Mô hình có tính đệ quy: câu trả lời dẫn đến câu hỏi mới và chu trình được lặp lại để tinh chỉnh.",
+    "Năm loại hình phân tích: mô tả (điều gì đã/đang xảy ra?), chẩn đoán (tại sao?), dự đoán (liệu sẽ xảy ra? xác suất?), đề xuất (nên làm gì? tối ưu thế nào?) và thích ứng/tự chủ (học hỏi liên tục qua AI).",
+    "Trực quan hóa khám phá (exploratory) giúp tìm mẫu hình, điểm bất thường ở bước Phân tích dữ liệu; trực quan hóa giải thích (explanatory) giúp truyền đạt kết quả ở bước Báo cáo kết quả. Báo cáo động được cập nhật liên tục qua dashboard; báo cáo tĩnh được tạo một lần."
+  ],
+  "quickRules": [
+    {
+      "title": "Mô hình SOAR & chương tương ứng",
+      "items": [
+        "S — Specify the question: Xác định câu hỏi có thể trả lời bằng dữ liệu (Chương 1).",
+        "O — Obtain the data: Thu thập dữ liệu phù hợp, đánh giá chất lượng (Chương 2–3).",
+        "A — Analyze the data: Phân tích bằng thao tác dữ liệu và kỹ thuật thống kê (Chương 4–5).",
+        "R — Report the results: Truyền đạt kết quả cho người ra quyết định (Chương 6)."
+      ]
+    },
+    {
+      "title": "Tư duy phân tích của EY ↔ SOAR",
+      "items": [
+        "Đặt câu hỏi đúng ↔ Xác định câu hỏi.",
+        "Trích xuất, chuyển đổi và nạp dữ liệu liên quan ↔ Thu thập dữ liệu.",
+        "Áp dụng các kỹ thuật phân tích kinh doanh phù hợp ↔ Phân tích dữ liệu.",
+        "Diễn giải và chia sẻ kết quả với các bên liên quan ↔ Báo cáo kết quả."
+      ]
+    },
+    {
+      "title": "Năm loại hình phân tích",
+      "items": [
+        "Mô tả: Điều gì đã xảy ra? Điều gì đang diễn ra?",
+        "Chẩn đoán: Tại sao điều đó xảy ra? Nguyên nhân của kết quả trong quá khứ?",
+        "Dự đoán: Liệu điều đó có xảy ra trong tương lai? Xác suất là bao nhiêu?",
+        "Đề xuất: Chúng ta nên làm gì? Tối ưu hóa kết quả dựa trên ràng buộc thế nào?",
+        "Thích ứng/tự chủ: Làm sao để học hỏi liên tục qua AI? Học thích ứng từ quá khứ và hiện tại?"
+      ]
+    },
+    {
+      "title": "Chọn biểu đồ theo mục đích",
+      "items": [
+        "So sánh giá trị → biểu đồ cột/thanh (column/bar chart).",
+        "Tỷ lệ thành phần của giá trị → biểu đồ tròn (pie chart).",
+        "Phân bố giá trị → biểu đồ tần suất (histogram).",
+        "Xu hướng giá trị theo thời gian → đồ thị đường (line graph).",
+        "Mối quan hệ giữa các giá trị → biểu đồ phân tán (scatterplot)."
+      ]
+    },
+    {
+      "title": "Dữ liệu liên quan, tin cậy & toàn vẹn",
+      "items": [
+        "Dữ liệu liên quan: kết nối trực tiếp hoặc chặt chẽ với câu hỏi đang xem xét.",
+        "Dữ liệu tin cậy: phản ánh sự thật/thực tế với ít hoặc không có thiên vị.",
+        "Tính toàn vẹn dữ liệu = tính chính xác (accuracy) + tính hợp lệ (validity) + tính nhất quán (consistency)."
+      ]
+    },
+    {
+      "title": "Mô hình thăng tiến phân tích (Analytics Ascendency)",
+      "items": [
+        "Hindsight (hồi kiến) → phân tích mô tả, báo cáo lịch sử.",
+        "Insight (nội kiến) → phân tích chẩn đoán, báo cáo động/thời gian thực.",
+        "Foresight (viễn kiến) → phân tích dự đoán và đề xuất.",
+        "Rightsight (tuệ kiến) → phân tích thích ứng/tự chủ: đúng câu hỏi, đúng lúc, đúng nơi, đúng người, đúng bối cảnh."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Tư duy phân tích (Analytics mindset)",
+      "definition": "Sự sẵn sàng và khả năng xác định câu hỏi kinh doanh cần giải quyết, tìm và trích xuất dữ liệu thích hợp, phân tích dữ liệu đó rồi báo cáo kết quả cho người ra quyết định."
+    },
+    {
+      "term": "Phân tích kế toán (Accounting analytics)",
+      "definition": "Phân tích kinh doanh nhằm đánh giá kết quả tài chính và giải quyết các câu hỏi về kế toán (kế toán tài chính, kế toán quản trị, kiểm toán, thuế)."
+    },
+    {
+      "term": "Trí tuệ nhân tạo (Artificial intelligence – AI)",
+      "definition": "Thuật ngữ chung chỉ các hệ thống máy tính có khả năng cảm nhận môi trường, suy nghĩ, học hỏi và hành động để phản ứng lại những gì chúng cảm nhận và các mục tiêu của chúng."
+    },
+    {
+      "term": "Nhà phân tích kinh doanh (Business analyst)",
+      "definition": "Chuyên gia dữ liệu chịu trách nhiệm sàng lọc và sử dụng dữ liệu nhằm hỗ trợ tổ chức đưa ra các quyết định kinh doanh hiệu quả; thường là cầu nối giữa nhà khoa học dữ liệu và người ra quyết định."
+    },
+    {
+      "term": "Phân tích kinh doanh (Business analytics)",
+      "definition": "Việc sử dụng dữ liệu để tạo ra tri thức, rút ra kết luận và giải quyết các câu hỏi kinh doanh."
+    },
+    {
+      "term": "Quy trình kinh doanh (Business process)",
+      "definition": "Tập hợp các hoạt động được phối hợp và chuẩn hóa, được thực hiện bởi cả con người và thiết bị để hoàn thành một nhiệm vụ kinh doanh cụ thể."
+    },
+    {
+      "term": "Giá trị kinh doanh (Business value)",
+      "definition": "Tất cả các hạng mục, sự kiện và tương tác xác định sức khỏe tài chính của một công ty; thước đo phổ biến là sự gia tăng lợi nhuận trong dài hạn."
+    },
+    {
+      "term": "Bối cảnh (Context)",
+      "definition": "Hoàn cảnh, sự kiện, phát biểu hoặc tình huống mà ở đó dữ liệu có thể được hiểu và đánh giá một cách đầy đủ hơn."
+    },
+    {
+      "term": "Bảng điều khiển (Dashboard)",
+      "definition": "Bản tóm tắt trực quan về các chỉ số đo lường khác nhau mà công ty theo dõi liên tục."
+    },
+    {
+      "term": "Dữ liệu (Data)",
+      "definition": "Các con số và sự kiện thô, chưa mang nhiều ý nghĩa khi đứng riêng lẻ."
+    },
+    {
+      "term": "Tính toàn vẹn dữ liệu (Data integrity)",
+      "definition": "Sự kết hợp giữa tính chính xác (accuracy), tính hợp lệ (validity) và tính nhất quán (consistency) của dữ liệu được lưu trữ và sử dụng theo thời gian."
+    },
+    {
+      "term": "Quá tải dữ liệu (Data overload)",
+      "definition": "Tình trạng truy cập hoặc tiếp xúc với quá nhiều dữ liệu, ngăn cản dữ liệu được tổng hợp và diễn giải một cách đúng đắn."
+    },
+    {
+      "term": "Nhà khoa học dữ liệu (Data scientist)",
+      "definition": "Chuyên gia dữ liệu biết cách làm việc với dữ liệu, thao tác và kiểm định dữ liệu về mặt thống kê."
+    },
+    {
+      "term": "Trực quan hóa dữ liệu (Data visualization)",
+      "definition": "Biểu diễn đồ họa của dữ liệu, thường dưới dạng biểu đồ, đồ thị hoặc hình ảnh khác."
+    },
+    {
+      "term": "Quyết định (Decision)",
+      "definition": "Kết luận cuối cùng được đưa ra sau khi đã xem xét những kiến thức thu nhận được."
+    },
+    {
+      "term": "Báo cáo động (Dynamic report)",
+      "definition": "Báo cáo được cập nhật, thay đổi liên tục theo thời gian thực, thường truyền tải qua dashboard."
+    },
+    {
+      "term": "Trực quan hóa giải thích (Explanatory visualization)",
+      "definition": "Biểu diễn đồ họa hỗ trợ truyền tải kết quả phân tích đến các bên liên quan (thường ở bước Báo cáo kết quả)."
+    },
+    {
+      "term": "Trực quan hóa khám phá (Exploratory visualization)",
+      "definition": "Biểu diễn đồ họa giúp phát hiện các mẫu hình và hiểu biết sâu sắc trong dữ liệu, thường thuộc phân tích mô tả hoặc chẩn đoán."
+    },
+    {
+      "term": "Phân tích tài chính (Financial analytics)",
+      "definition": "Phân tích kinh doanh nhằm đo lường, đánh giá và cải thiện kết quả tài chính, bao gồm đánh giá các khoản đầu tư tương lai."
+    },
+    {
+      "term": "Thông tin (Information)",
+      "definition": "Dữ liệu được tổ chức theo cách có ý nghĩa đối với người dùng trong một bối cảnh nhất định."
+    },
+    {
+      "term": "Chuỗi giá trị thông tin (Information value chain)",
+      "definition": "Các sự kiện và quy trình xuyên suốt từ việc thu thập dữ liệu, tổng hợp thông tin cho đến quyết định kinh doanh cuối cùng."
+    },
+    {
+      "term": "Kiến thức (Knowledge)",
+      "definition": "Sự thấu hiểu hoặc am tường về thông tin mà chúng ta có được qua học hỏi."
+    },
+    {
+      "term": "Phân tích tiếp thị (Marketing analytics)",
+      "definition": "Phân tích kinh doanh nhằm đo lường và cải thiện kết quả tiếp thị của công ty, đặc biệt là hiểu sở thích và xu hướng khách hàng."
+    },
+    {
+      "term": "Phân tích vận hành (Operations analytics)",
+      "definition": "Phân tích kinh doanh nhằm đo lường và cải thiện hiệu suất (efficiency) và hiệu quả (effectiveness) vận hành của công ty."
+    },
+    {
+      "term": "Dữ liệu liên quan (Relevant data)",
+      "definition": "Dữ liệu được kết nối trực tiếp hoặc chặt chẽ với câu hỏi đang được xem xét."
+    },
+    {
+      "term": "Dữ liệu tin cậy (Reliable data)",
+      "definition": "Dữ liệu phản ánh sự thật hoặc thực tế với ít hoặc không có sự thiên vị."
+    },
+    {
+      "term": "Mô hình phân tích SOAR",
+      "definition": "Khuôn khổ thực hiện phân tích kinh doanh gồm bốn bước: Xác định câu hỏi (Specify), Thu thập dữ liệu (Obtain), Phân tích dữ liệu (Analyze) và Báo cáo kết quả (Report)."
+    },
+    {
+      "term": "Báo cáo tĩnh (Static report)",
+      "definition": "Báo cáo được tạo một lần và không được cập nhật."
+    },
+    {
+      "term": "Phân tích mô tả (Descriptive analytics)",
+      "definition": "Loại phân tích trả lời “Điều gì đã xảy ra?” và “Điều gì đang diễn ra?” bằng cách mô tả, tóm tắt, tổ chức dữ liệu."
+    },
+    {
+      "term": "Phân tích chẩn đoán (Diagnostic analytics)",
+      "definition": "Loại phân tích điều tra nguyên nhân sâu xa của các kết quả trong quá khứ (“Tại sao điều đó xảy ra?”)."
+    },
+    {
+      "term": "Phân tích dự đoán (Predictive analytics)",
+      "definition": "Loại phân tích cung cấp tầm nhìn xa, ước lượng khả năng/xác suất một sự kiện xảy ra trong tương lai."
+    },
+    {
+      "term": "Phân tích đề xuất (Prescriptive analytics)",
+      "definition": "Loại phân tích xác định lựa chọn hành động tốt nhất dựa trên các ràng buộc và điều kiện thay đổi (“Chúng ta nên làm gì?”)."
+    },
+    {
+      "term": "Phân tích thích ứng/tự chủ (Adaptive/autonomous analytics)",
+      "definition": "Loại phân tích dùng AI để liên tục học hỏi từ dữ liệu quá khứ và hiện tại, tự điều chỉnh nhằm tối ưu hóa kết quả."
+    }
+  ]
+}

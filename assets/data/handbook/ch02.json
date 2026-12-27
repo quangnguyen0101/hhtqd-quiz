@@ -1,0 +1,134 @@
+{
+  "chapter": 2,
+  "title": "Thu thập dữ liệu",
+  "summary": [
+    "Nguồn dữ liệu nội bộ được lưu bên trong công ty, thường dễ truy cập và nhà phân tích hiểu rõ hơn; nguồn dữ liệu bên ngoài nằm ngoài công ty, tốn công sức/chi phí để truy cập (mạng xã hội, Cục Thống kê Dân số, SBA, báo cáo tài chính công khai trên SEC EDGAR, Compustat, Yahoo Finance...).",
+    "Hệ thống hoạch định nguồn lực doanh nghiệp (ERP) tích hợp các ứng dụng phòng ban vào một hệ thống và cơ sở dữ liệu tập trung, cung cấp “một phiên bản của sự thật”. Quyền truy cập được phân quyền để bảo vệ tính toàn vẹn dữ liệu.",
+    "Cơ sở dữ liệu quan hệ tổ chức dữ liệu thành các bảng: cột là trường (thuộc tính/biến), hàng là bản ghi. Khóa chính định danh duy nhất mỗi bản ghi; khóa ngoại liên kết sang bảng khác và phải khớp dữ liệu với bảng được liên kết.",
+    "Big Data được đặc trưng bởi bốn chữ V: Volume (khối lượng), Variety (đa dạng), Velocity (tốc độ) và Veracity (xác thực). Dữ liệu có cấu trúc nằm gọn trong bảng; bán cấu trúc (HTML, email) có thẻ/marker; phi cấu trúc (blog, tweet, ảnh) không có cấu trúc nội tại.",
+    "Nhà kho dữ liệu (data warehouse) chủ yếu lưu dữ liệu CÓ cấu trúc; hồ dữ liệu (data lake) lưu cả dữ liệu có cấu trúc lẫn phi cấu trúc với lượng lớn hơn, nhưng dễ gây báo cáo chậm trễ và quá tải thông tin. Khối OLAP là cấu trúc đa chiều được nén, tính trước các tổ hợp để tăng tốc phân tích; khi cần phân tích dữ liệu phi cấu trúc trong hồ dữ liệu, điện toán phân tán (Hadoop, AWS, Azure, Cloudera) là lựa chọn phù hợp.",
+    "Hai định dạng dữ liệu yêu cầu phổ biến nhất là văn bản (.txt) cho dữ liệu phi cấu trúc và dạng bảng (.csv) cho dữ liệu có cấu trúc. Định dạng phổ quát (.csv, .txt) được ưu tiên hơn .xlsx/.docx vì độc lập nền tảng; dữ liệu thô được ưu tiên hơn dữ liệu đã gộp để nhà phân tích tự chọn cách tổng hợp.",
+    "Dữ liệu có cấu trúc gồm hai nhóm: phân loại (định danh – nominal, thứ bậc – ordinal) và số (khoảng – interval, tỷ lệ – ratio). Trường chỉ có hai tùy chọn gọi là cờ (flag); trong Tableau, dimension là biến phân loại còn measure là biến số.",
+    "Chuẩn bị dữ liệu (ETL/ELT) gồm bốn bước: (1) đảm bảo chất lượng dữ liệu; (2) xác thực tính đầy đủ và toàn vẹn; (3) làm sạch dữ liệu; (4) phân tích khám phá sơ bộ. Cần đạo đức dữ liệu: bảo vệ thông tin nhận dạng cá nhân (PII), thông báo quyền riêng tư, cho phép từ chối, kiểm tra nhà cung cấp bên thứ ba và có biện pháp phòng ngừa sử dụng sai."
+  ],
+  "quickRules": [
+    {
+      "title": "Bốn chữ V của Big Data",
+      "items": [
+        "Volume — tổng lượng thông tin, bất kể nguồn gốc.",
+        "Variety — nhiều dạng dữ liệu: có cấu trúc, bán cấu trúc, phi cấu trúc.",
+        "Velocity — tốc độ dữ liệu được tạo ra/phân tích (ví dụ giá cổ phiếu thay đổi từng giây).",
+        "Veracity — tính trung thực, chính xác, sạch và tin cậy của dữ liệu."
+      ]
+    },
+    {
+      "title": "Phân loại dữ liệu có cấu trúc",
+      "items": [
+        "Định danh (nominal): phân loại không xếp hạng — loại giao dịch, quốc gia xuất xứ, mã hóa đơn, số bảo hiểm xã hội (số nhưng không có nghĩa số học).",
+        "Thứ bậc (ordinal): phân loại có thứ tự tự nhiên — điểm chữ A–F, huy chương vàng/bạc/đồng, ngày tháng.",
+        "Khoảng (interval): khoảng cách bằng nhau nhưng số 0 không có nghĩa “không có gì” — nhiệt độ (°F), điểm SAT.",
+        "Tỷ lệ (ratio): khoảng cách bằng nhau và số 0 có ý nghĩa, tính được tỷ số — tiền tệ, doanh thu, chi phí, tiền lương, thuế."
+      ]
+    },
+    {
+      "title": "ETL — bốn bước chuẩn bị dữ liệu",
+      "items": [
+        "Bước 1 — Đảm bảo chất lượng dữ liệu: kiểm tra kiểu dữ liệu, ngày tháng (ISO 8601: YYYY-MM-DD), số (ký tự I/O thay cho 1/0, ký hiệu $, dấu phẩy, số âm), văn bản (ký tự quốc tế, đơn vị đo lường, cách viết không nhất quán).",
+        "Bước 2 — Xác thực tính đầy đủ và toàn vẹn: so sánh số bản ghi nguồn, thống kê mô tả các trường số, kiểm tra ngày/giờ, giới hạn chuỗi; dùng checksum để phát hiện lỗi trích xuất/truyền.",
+        "Bước 3 — Làm sạch dữ liệu: bỏ tiêu đề và tổng con; bỏ số 0 ở đầu và ký tự không in được (TRIM, CLEAN, TRIM(CLEAN(A1))); định dạng số âm bằng dấu trừ; sửa điểm không nhất quán; xử lý giá trị thiếu.",
+        "Bước 4 — Phân tích khám phá sơ bộ: đánh giá mức độ liên quan của câu hỏi và kiểm tra dữ liệu có đủ trả lời câu hỏi ban đầu không."
+      ]
+    },
+    {
+      "title": "Xử lý giá trị bị thiếu",
+      "items": [
+        "Để nguyên giá trị thiếu: phù hợp khi việc thiếu dữ liệu tự nó mang ý nghĩa (ví dụ người được hỏi chọn không cung cấp thu nhập).",
+        "Xóa các bản ghi có giá trị thiếu: dùng khi phân tích yêu cầu đủ mọi trường đầu vào; rủi ro nếu phải xóa tỷ lệ lớn bản ghi.",
+        "Gán giá trị thay thế: thường dùng giá trị bình quân của trường. Nếu hơn 60% giá trị bị thiếu, nên xóa bản ghi thay vì gán vì gán sẽ tác động lớn đến hình dạng dữ liệu."
+      ]
+    },
+    {
+      "title": "Chuẩn bị dữ liệu bằng phần mềm",
+      "items": [
+        "Excel: phổ biến nhất, giới hạn 1.048.576 hàng; hàm =TRIM(), =CLEAN(); có Data Analysis ToolPak, Power Query.",
+        "Tableau: mạnh về trực quan hóa, mặc định hiển thị dạng hình ảnh thay vì bảng; có Data Interpreter, trường tính toán (LTRIM, RTRIM, TRIM, REPLACE); Tableau Prep để làm sạch chuyên sâu.",
+        "Power BI: dashboard, Power Query; Power BI Desktop miễn phí trên Windows; xây dựng trên dữ liệu Excel hoặc cơ sở dữ liệu khác.",
+        "Mã nguồn mở: OpenRefine, Gretl, R, Python (linh hoạt, miễn phí nhưng cần học lập trình). Alteryx tương tự Tableau Prep, hỗ trợ thêm phân tích dự đoán/đề xuất."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Dữ liệu nội bộ (Internal data)",
+      "definition": "Dữ liệu được lưu trữ bên trong công ty; thường dễ truy cập hơn và nhà phân tích quen thuộc hơn so với dữ liệu bên ngoài."
+    },
+    {
+      "term": "Dữ liệu bên ngoài (External data)",
+      "definition": "Dữ liệu được lưu trữ bên ngoài công ty; có thể tốn công sức và tiền bạc để truy cập (ví dụ dữ liệu mạng xã hội, dữ liệu chính phủ, báo cáo tài chính công khai)."
+    },
+    {
+      "term": "Hệ thống hoạch định nguồn lực doanh nghiệp (ERP)",
+      "definition": "Phần mềm quản lý kinh doanh tích hợp các ứng dụng từ khắp doanh nghiệp (sản xuất, kế toán, tài chính, nhân sự...) vào một hệ thống duy nhất, lưu dữ liệu có cấu trúc tại một địa điểm (cơ sở dữ liệu tập trung). Ví dụ: SAP, Oracle, Workday."
+    },
+    {
+      "term": "Cơ sở dữ liệu quan hệ (Relational database)",
+      "definition": "Cơ sở dữ liệu tổ chức dữ liệu thành các bảng riêng biệt, mỗi bảng chứa danh sách duy nhất các hạng mục; đảm bảo dữ liệu đầy đủ, không dư thừa, thực thi quy tắc nghiệp vụ và hỗ trợ tích hợp quy trình."
+    },
+    {
+      "term": "Khóa chính (Primary key)",
+      "definition": "Trường hoặc thuộc tính bắt buộc có trong mỗi bảng của cơ sở dữ liệu quan hệ, đóng vai trò định danh duy nhất cho mỗi bản ghi trong bảng."
+    },
+    {
+      "term": "Khóa ngoại (Foreign key)",
+      "definition": "Trường tồn tại trong cơ sở dữ liệu quan hệ để tạo mối liên kết tra cứu giữa hai bảng; dữ liệu của khóa ngoại phải khớp với khóa chính của bảng được liên kết."
+    },
+    {
+      "term": "Big Data (Dữ liệu lớn)",
+      "definition": "Các tập dữ liệu quá lớn và phức tạp để hệ thống tập trung của doanh nghiệp có thể nắm bắt, lưu trữ, quản lý và phân tích; đặc trưng bởi Volume, Variety, Velocity, Veracity."
+    },
+    {
+      "term": "Dữ liệu có cấu trúc / bán cấu trúc / phi cấu trúc",
+      "definition": "Có cấu trúc: tổ chức cao, nằm gọn trong bảng hoặc cơ sở dữ liệu. Bán cấu trúc: có yếu tố của cả hai, có thẻ (tags) hoặc marker giải thích (HTML, email). Phi cấu trúc: không có cấu trúc nội tại (blog, tweet, ảnh)."
+    },
+    {
+      "term": "Nhà kho dữ liệu (Data warehouse)",
+      "definition": "Kho lưu trữ lượng lớn dữ liệu CÓ cấu trúc (nội bộ và bên ngoài) được tích hợp cho báo cáo và phân tích."
+    },
+    {
+      "term": "Hồ dữ liệu (Data lake)",
+      "definition": "Kho lưu trữ lượng lớn cả dữ liệu có cấu trúc và phi cấu trúc (nội bộ và bên ngoài); linh hoạt hơn nhưng có thể gây báo cáo chậm trễ và quá tải thông tin."
+    },
+    {
+      "term": "OLAP và khối OLAP (OLAP cube)",
+      "definition": "OLAP (xử lý phân tích trực tuyến) cho phép trích xuất và truy vấn dữ liệu có chọn lọc từ nhiều góc nhìn. Khối OLAP là cấu trúc dữ liệu đa chiều được nén, tính trước các tổ hợp khả dĩ để tăng tốc xử lý phân tích."
+    },
+    {
+      "term": "ETL / ELT",
+      "definition": "Quá trình chuẩn bị dữ liệu: Trích xuất (Extract), Chuyển đổi (Transform), Nạp (Load) — hoặc Trích xuất, Nạp, Chuyển đổi."
+    },
+    {
+      "term": "Dữ liệu thô (Raw data) và dữ liệu gộp (Aggregated data)",
+      "definition": "Dữ liệu thô chưa được xử lý, làm sạch hoặc gộp. Dữ liệu gộp là các điểm dữ liệu riêng lẻ đã được kết hợp thành tổng phụ (số đếm, tổng, bình quân)."
+    },
+    {
+      "term": "Cờ (Flag)",
+      "definition": "Thuật ngữ chỉ một trường trong tập dữ liệu chỉ có hai tùy chọn (ví dụ Có/Không — Prime hay không Prime, còn hàng hay hết hàng)."
+    },
+    {
+      "term": "Chiều (Dimension) và phép đo (Measure)",
+      "definition": "Trong Tableau: dimension là thuộc tính phân loại; measure là thuộc tính số (có thể tính toán)."
+    },
+    {
+      "term": "Tổng kiểm (Checksum)",
+      "definition": "Một chữ số đại diện cho tổng của các chữ số đúng trong một phần dữ liệu được trích xuất, dùng để phát hiện lỗi trong trích xuất và truyền dữ liệu."
+    },
+    {
+      "term": "Hàm cắt (TRIM) và hàm làm sạch (CLEAN)",
+      "definition": "TRIM loại bỏ khoảng trắng thừa ở hai bên chuỗi (giữ một khoảng trắng đơn giữa các từ). CLEAN loại bỏ các ký tự không in được (tab, ngắt dòng...). Thường dùng kết hợp TRIM(CLEAN(A1))."
+    },
+    {
+      "term": "Đạo đức dữ liệu (Data ethics) và PII",
+      "definition": "Trách nhiệm đạo đức khi thu thập, sử dụng và bảo vệ thông tin nhận dạng cá nhân (PII: tên, ngày sinh, địa chỉ, số điện thoại, số bảo hiểm xã hội, thông tin thẻ tín dụng...)."
+    }
+  ]
+}

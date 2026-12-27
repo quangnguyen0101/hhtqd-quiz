@@ -1,0 +1,83 @@
+{
+  "chapter": 6,
+  "title": "Báo cáo kết quả & trực quan hóa dữ liệu",
+  "summary": [
+    "Bước cuối cùng của mô hình SOAR là BÁO CÁO KẾT QUẢ: tổng hợp các phát hiện cho người ra quyết định bằng định dạng, mức độ tóm tắt và ngôn ngữ phù hợp với đối tượng. Phân tích chỉ thực sự hiệu quả khi các phát hiện được truyền đạt rõ ràng.",
+    "Thành phần của biểu đồ dữ liệu có cấu trúc: trục hoành (nhãn), trục tung (giá trị), thang đo, vạch chia (cách đều nhau), chuỗi dữ liệu và điểm dữ liệu. Nên sắp xếp dữ liệu hợp lý (theo giá trị số khi muốn so sánh, theo thời gian với dữ liệu chuỗi thời gian, theo thứ tự tự nhiên với dữ liệu thứ bậc).",
+    "Bộ tứ Anscombe cho thấy các tập dữ liệu có cùng đặc tính thống kê (trung bình, phương sai, tương quan, hồi quy) vẫn có thể có đồ thị hoàn toàn khác nhau — cần kết hợp thống kê và trực quan hóa để hiểu cấu trúc dữ liệu (gồm cả giá trị ngoại lai).",
+    "Biểu đồ cho dữ liệu phân loại: biểu đồ tròn (tỷ trọng; tránh dùng khi có hơn 5 danh mục), biểu đồ thanh (dễ so sánh hơn), biểu đồ thanh chồng/100%, bản đồ cây (tree map — nhiều danh mục, không lý tưởng khi cần con số chính xác), bản đồ ký hiệu (symbol map), đám mây từ (word cloud — dữ liệu văn bản), bản đồ nhiệt (heat map — màu sắc/sắc thái thể hiện cường độ).",
+    "Biểu đồ cho dữ liệu số: biểu đồ hộp (dựa trên tứ phân vị: hộp = IQR từ Q1 đến Q3, chấm ngoài râu = ngoại lai) và biểu đồ tần số (khoảng chia liên tiếp, không khoảng trống, chỉ dữ liệu số, trục tung luôn là số đếm); biểu đồ đường (chuỗi thời gian, xu hướng, dữ liệu dưới 0, sắp xếp theo thời gian); biểu đồ phân tán (quan hệ hai biến, đường xu hướng/đường phù hợp nhất); bản đồ tô màu vùng (choropleth/filled map).",
+    "Khám phá (exploratory) dùng biểu đồ để tìm mẫu hình, giá trị ngoại lai, bảng xoay/biểu đồ xoay, định dạng có điều kiện, sparkline. Xác nhận (confirmatory) dùng biểu đồ phân tán + đường xu hướng, biểu đồ đường dự báo (forecast, lower/upper confidence), đồ thị sinh tồn... để kể câu chuyện và nhấn mạnh phát hiện.",
+    "Biểu đồ có thể gây hiểu lầm nếu trục tung không bắt đầu từ 0 (biểu đồ thanh), khoảng chia quá lớn/nhỏ hoặc dùng đồ thị 3D làm méo thang đo. Thực hành tốt: mỗi biểu đồ thường trả lời một câu hỏi, có tiêu đề/nhãn trục/vạch chia/chú giải khi cần, thang đo không gây hiểu lầm, dùng màu tiết kiệm và đúng quy ước (đỏ = âm/dừng, xanh = dương/tiếp tục).",
+    "Bảng điều khiển (dashboard) là bản tóm tắt trực quan các chỉ số đo lường theo dõi liên tục; nên tập trung vào các phép đo hiệu suất chính (KPI), tránh quá tải thông tin và nên có tính tương tác (bộ lọc tác động nhiều hình ảnh cùng lúc).",
+    "Truyền đạt bằng ngôn từ: bản tóm tắt quản trị (executive summary) thường chưa đến một trang gồm tuyên bố vấn đề, mô tả ngắn gọn tính liên quan, tóm tắt kết quả và khuyến nghị; báo cáo đầy đủ gồm tóm tắt quản trị + mô tả phương pháp + tóm tắt chi tiết kết quả (dữ liệu đầu ra, trực quan hóa kèm diễn giải) + khuyến nghị chi tiết. Khán giả mục tiêu quyết định loại báo cáo, định dạng, ngôn ngữ và biểu đồ."
+  ],
+  "quickRules": [
+    {
+      "title": "Chọn biểu đồ theo mục đích & loại dữ liệu",
+      "items": [
+        "So sánh giá trị / dữ liệu phân loại → biểu đồ thanh (bar chart) hoặc biểu đồ cột.",
+        "Tỷ lệ thành phần của tổng thể → biểu đồ tròn (≤ 5 danh mục) hoặc biểu đồ thanh chồng 100%, bản đồ cây.",
+        "Phân bố giá trị số → biểu đồ tần số (histogram) hoặc biểu đồ hộp.",
+        "Xu hướng theo thời gian / dữ liệu dưới 0 → biểu đồ đường (sắp xếp theo thời gian).",
+        "Quan hệ giữa hai biến → biểu đồ phân tán (kèm đường xu hướng khi phân tích xác nhận).",
+        "Dữ liệu văn bản → đám mây từ; cường độ theo 2 chiều phân loại → bản đồ nhiệt; giá trị theo khu vực địa lý → bản đồ ký hiệu hoặc bản đồ tô màu vùng."
+      ]
+    },
+    {
+      "title": "Biểu đồ tần số vs biểu đồ thanh",
+      "items": [
+        "Biểu đồ tần số: thanh đại diện cho các khoảng chia (bins) liên tiếp; không có khoảng trống giữa các thanh (trừ khi vắng dữ liệu).",
+        "Biểu đồ tần số chỉ dùng cho dữ liệu số; biểu đồ thanh dùng cho dữ liệu phân loại (hoặc tóm tắt số theo danh mục).",
+        "Trục tung của biểu đồ tần số luôn là số đếm quan sát; trục tung biểu đồ thanh có thể là tổng, trung bình, doanh số...",
+        "Biểu đồ thanh có khoảng trống giữa các thanh."
+      ]
+    },
+    {
+      "title": "Thực hành tốt & cạm bẫy khi trực quan hóa",
+      "items": [
+        "Nên: mỗi biểu đồ thường trả lời một câu hỏi; có tiêu đề, nhãn trục, vạch chia, nhãn dữ liệu, chú giải khi cần.",
+        "Nên: chọn thang đo có điểm bắt đầu không gây hiểu lầm, khoảng cách tự nhiên và nhất quán; bao gồm đủ dữ liệu liên quan.",
+        "Nên: dùng màu sáng tiết kiệm để nhấn mạnh; dùng màu đúng quy ước (đỏ = âm/dừng, xanh = dương/tiếp tục).",
+        "Tránh: trục tung không bắt đầu từ 0 (với biểu đồ thanh), khoảng chia quá lớn/nhỏ, đồ thị 3D làm méo thang đo, che giấu dữ liệu hoặc gợi mẫu hình gây hiểu lầm."
+      ]
+    },
+    {
+      "title": "Tóm tắt quản trị vs báo cáo đầy đủ",
+      "items": [
+        "Tóm tắt quản trị (executive summary): chưa đến 1 trang; gồm tuyên bố vấn đề/câu hỏi/cơ hội, mô tả ngắn gọn vì sao liên quan đến khán giả, tóm tắt kết quả, khuyến nghị ngắn gọn. Tránh biệt ngữ, từ viết tắt, thuật ngữ thống kê khó hiểu.",
+        "Báo cáo đầy đủ (full report): bản tóm tắt quản trị (làm phần mở đầu) + mô tả phương pháp + tóm tắt chi tiết kết quả (dữ liệu đầu ra, hình ảnh trực quan kèm diễn giải — ví dụ giải thích ý nghĩa p = 0,037) + khuyến nghị chi tiết.",
+        "Khán giả mục tiêu quyết định nên chọn loại báo cáo nào, định dạng, ngôn ngữ và loại biểu đồ (quản lý sản xuất muốn nhiều biểu đồ thống kê hơn CEO).",
+        "Kể chuyện dữ liệu hiệu quả: dữ liệu vừa chính xác vừa khách quan, biểu đồ trung thực, hiểu rõ khán giả."
+      ]
+    },
+    {
+      "title": "Bảng điều khiển (dashboard)",
+      "items": [
+        "Tập trung vào các phép đo hiệu suất chính (KPI) thiết yếu; tránh nhồi quá nhiều phép đo gây quá tải thông tin.",
+        "Có tính tương tác: bộ lọc cho phép xem tập con dữ liệu và thường tác động nhiều hình ảnh trực quan cùng lúc.",
+        "Dashboard tốt hơn một biểu đồ đơn lẻ vì cung cấp bức tranh toàn diện (ví dụ kết hợp doanh số và thu nhập ròng của Amazon).",
+        "Buồng lái quản trị (cockpit) nâng cấp dashboard: mô hình hóa động lực kinh doanh, dự đoán kịch bản, mô phỏng what-if, liên kết nhiều dashboard."
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Trực quan hóa dữ liệu (Data visualization)", "definition": "Biểu diễn đồ họa của dữ liệu (biểu đồ, đồ thị, bản đồ...) giúp trình bày kết quả phân tích dễ tiếp cận, dễ hiểu." },
+    { "term": "Trục hoành / trục tung / thang đo / vạch chia", "definition": "Trục hoành hiển thị nhãn; trục tung hiển thị giá trị; thang đo là phạm vi giá trị; vạch chia là các mức tăng cách đều trên trục tung." },
+    { "term": "Chuỗi dữ liệu (Data series) và điểm dữ liệu (Data point)", "definition": "Chuỗi dữ liệu là dữ liệu thô mà biểu đồ biểu diễn; mỗi chuỗi gồm các điểm dữ liệu riêng lẻ (giá trị/danh mục)." },
+    { "term": "Biểu đồ tròn (Pie chart)", "definition": "Đồ thị hình tròn, mỗi lát cắt đại diện cho tỷ trọng của một danh mục trong tổng thể; tránh dùng khi có hơn 5 danh mục." },
+    { "term": "Biểu đồ thanh (Bar chart) và biểu đồ thanh chồng (Stacked bar chart)", "definition": "Biểu đồ thanh hiển thị dữ liệu phân loại bằng các thanh có độ cao/dài tỷ lệ với giá trị. Biểu đồ thanh chồng chia mỗi thanh thành các phần theo danh mục con." },
+    { "term": "Bản đồ cây (Tree map)", "definition": "Dùng kích thước và màu sắc trong không gian vật lý để thể hiện tỷ lệ các giá trị; tốt khi có nhiều danh mục nhưng không lý tưởng khi cần con số chính xác." },
+    { "term": "Bản đồ nhiệt (Heat map)", "definition": "Biểu diễn dữ liệu phân loại bằng màu sắc/sắc thái để so sánh cường độ hiện tượng." },
+    { "term": "Đám mây từ (Word cloud)", "definition": "Trực quan hóa dữ liệu văn bản: từ xuất hiện càng nhiều thì phông chữ càng lớn, càng đậm." },
+    { "term": "Bản đồ ký hiệu và bản đồ tô màu vùng", "definition": "Bản đồ ký hiệu đặt ký hiệu (vòng tròn lớn nhỏ) tại các khu vực địa lý; bản đồ tô màu vùng (choropleth/filled map) dùng đổ bóng/nhuộm màu/hoa văn để thể hiện khác biệt giá trị giữa các khu vực." },
+    { "term": "Biểu đồ tần số (Histogram)", "definition": "Biểu diễn phân phối dữ liệu số bằng các khoảng chia liên tiếp (không khoảng trống); trục tung luôn là số đếm quan sát." },
+    { "term": "Biểu đồ hộp (Box plot)", "definition": "Biểu diễn phân tán dữ liệu dựa trên tứ phân vị: hộp = IQR (Q1–Q3), râu kéo tới giá trị trong hàng rào, dấu chấm ngoài râu = giá trị ngoại lai." },
+    { "term": "Biểu đồ đường (Line chart)", "definition": "Phù hợp với dữ liệu chuỗi thời gian để thể hiện xu hướng; luôn sắp xếp theo thời gian; không khuyến nghị cho dữ liệu định tính, phù hợp khi có giá trị dưới 0." },
+    { "term": "Biểu đồ phân tán (Scatterplot) và đường xu hướng", "definition": "Biểu diễn hai biến trên hai trục để xác định mối tương quan; đường xu hướng/đường phù hợp nhất trực quan hóa mức độ phù hợp của hồi quy tuyến tính." },
+    { "term": "Biểu đồ xoay (Pivot chart) và bảng xoay (Pivot table)", "definition": "Công cụ khám phá mạnh trong Excel: dữ liệu có thể được cắt nhỏ, phân tách, lọc; nhấp vào thanh biểu đồ để đào sâu chi tiết." },
+    { "term": "Tính mùa vụ (Seasonality)", "definition": "Hiện tượng doanh số có xu hướng tăng hoặc giảm vào cùng một thời điểm mỗi năm (ví dụ xẻng xúc tuyết bán chạy vào mùa đông)." },
+    { "term": "Bảng điều khiển (Dashboard)", "definition": "Bản tóm tắt trực quan các chỉ số đo lường (KPI) công ty theo dõi liên tục; nên tương tác, có bộ lọc và tránh quá tải thông tin." },
+    { "term": "Bản tóm tắt quản trị (Executive summary)", "definition": "Bản tóm tắt chưa đến một trang gồm vấn đề/câu hỏi, tính liên quan, kết quả và khuyến nghị; là phần mở đầu của báo cáo đầy đủ." }
+  ]
+}

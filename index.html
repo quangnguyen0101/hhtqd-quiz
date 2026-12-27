@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ôn tập Hệ hỗ trợ quyết định &amp; Trí tuệ kinh doanh</title>
+  <meta name="description" content="Web quiz ôn tập môn Hệ hỗ trợ quyết định và trí tuệ kinh doanh — 154 câu trắc nghiệm bám sát 7 chương (1–6, 11), giải thích chi tiết, luyện theo chương và mô phỏng thi cuối kỳ 60 câu / 70 phút theo ma trận chuẩn đầu ra.">
+  <meta name="theme-color" content="#f4f0e6">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    // Đặt theme sớm để tránh nháy màu khi tải trang.
+    (function () {
+      try {
+        var raw = localStorage.getItem('hhtqd:store:v1');
+        var theme = raw ? (JSON.parse(raw).settings || {}).theme : 'auto';
+        var dark = theme === 'dark' || (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (e) { /* bỏ qua */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/home" aria-label="Về trang chủ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" role="img" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="currentColor"/>
+            <path d="M12 26.5V13.5h3.1v4.9h5.3v-4.9h3.1v13h-3.1v-5.2h-5.3v5.2H12Z" fill="var(--brand-mark-ink, #f7f1e3)"/>
+            <circle cx="29" cy="14" r="2.4" fill="var(--brand-mark-accent, #e7a24a)"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>HHTQD · Ôn tập</strong>
+          <small>Hệ hỗ trợ quyết định &amp; Trí tuệ kinh doanh</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#/home" data-nav="home">Trang chủ</a>
+        <a href="#/practice" data-nav="practice">Luyện tập</a>
+        <a href="#/exam" data-nav="exam">Thi thử</a>
+        <a href="#/handbook" data-nav="handbook">Sổ tay</a>
+        <a href="#/progress" data-nav="progress">Tiến độ</a>
+      </nav>
+
+      <button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Chuyển chế độ sáng/tối" title="Chuyển chế độ sáng/tối">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6 6.2 6.2M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8 8.5 8.5 0 1 0 20.2 14.6Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="main" tabindex="-1">
+    <div id="app-loading" class="loading-state" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <p>Đang tải ngân hàng câu hỏi…</p>
+    </div>
+
+    <section id="view-home" class="view" hidden aria-labelledby="home-title"></section>
+    <section id="view-practice" class="view" hidden aria-labelledby="practice-title"></section>
+    <section id="view-exam" class="view" hidden aria-labelledby="exam-title"></section>
+    <section id="view-quiz" class="view" hidden aria-labelledby="quiz-title"></section>
+    <section id="view-result" class="view" hidden aria-labelledby="result-title"></section>
+    <section id="view-handbook" class="view" hidden aria-labelledby="handbook-title"></section>
+    <section id="view-progress" class="view" hidden aria-labelledby="progress-title"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>HHTQD · Ôn tập</strong> — dự án học tập mã nguồn mở, biên soạn dựa trên tài liệu môn <em>Hệ hỗ trợ quyết định và trí tuệ kinh doanh</em>.</p>
+      <p class="footer-meta">Dữ liệu câu hỏi lưu dạng JSON trong <code>assets/data/</code> · Tiến độ học tập được lưu ngay trên trình duyệt của bạn.</p>
+    </div>
+  </footer>
+
+  <dialog id="modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h2 id="modal-title" class="modal-title"></h2>
+      <p id="modal-body" class="modal-body"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="modal-cancel">Hủy</button>
+        <button type="button" class="btn btn-primary" id="modal-confirm">Đồng ý</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <div class="noscript">Trang web này cần bật JavaScript để hoạt động. Vui lòng bật JavaScript trong trình duyệt.</div>
+  </noscript>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

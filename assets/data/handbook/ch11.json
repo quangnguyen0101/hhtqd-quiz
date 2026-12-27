@@ -1,0 +1,81 @@
+{
+  "chapter": 11,
+  "title": "Phân tích kinh doanh nâng cao",
+  "summary": [
+    "Phân tích thích ứng/tự chủ (adaptive/autonomous analytics — còn gọi là phân tích nhận thức/cognitive analytics) là loại hình phân tích thứ năm: bắt chước khả năng của con người như phán đoán, lập luận để tạo insight từ dữ liệu có cấu trúc và phi cấu trúc. Các thuật toán liên tục học hỏi và tự điều chỉnh khi có dữ liệu/kết quả mới, dùng công nghệ lặp (reiterative technology): thực thi quyết định → rà soát môi trường → thích ứng → thực thi quyết định mới.",
+    "Mô hình thăng tiến phân tích: hindsight (mô tả) → insight (chẩn đoán) → foresight (dự đoán/đề xuất) → rightsight (thích ứng/tự chủ). Rightsight là tầm nhìn chuẩn xác: đặt đúng câu hỏi cho dữ liệu, đúng thời điểm, đúng nơi, đúng đối tượng/sự kiện, đúng bối cảnh để thông tin đến đúng người, đúng định dạng, đúng lúc.",
+    "Trí tuệ nhân tạo (AI) là thuật ngữ chung chỉ các hệ thống máy tính có khả năng cảm nhận môi trường, suy nghĩ, học hỏi và hành động. Ma trận hình thức AI: trí tuệ hỗ trợ (assisted — hệ thống lập trình cứng, có con người quyết định), tự động hóa tác vụ hiện có (không học, không con người), trí tuệ tăng cường (augmented — học hỏi, có con người tham gia), trí tuệ tự chủ (autonomous — học hỏi, không có con người; chuyên biệt cho tác vụ như robocar hay tổng quát).",
+    "Học máy (machine learning) dùng kỹ thuật thống kê cho phép máy tính “học” từ dữ liệu mà không cần lập trình rõ ràng; thường dùng khai phá dữ liệu (data mining) để tìm mẫu hình, bất thường, mối quan hệ. Mạng nơ-ron nhân tạo (ANN) gồm lớp đầu vào, các lớp giữa (trọng số và ngưỡng) và lớp đầu ra; ANN có nhiều hơn ba lớp là học sâu (deep learning), dùng cho dữ liệu phi cấu trúc (văn bản, ảnh, giọng nói).",
+    "Ứng dụng theo chức năng: Tiếp thị — máy khuyến nghị, định giá động (dynamic pricing), phân tích nhóm thuần tập (cohort analysis) theo thời gian, dự đoán rời bỏ khách hàng. Kế toán — đọc hợp đồng bằng NLP, đánh giá rủi ro (risk assessment), tuân thủ thuế, kiểm toán toàn bộ giao dịch (MindBridge Ai Auditor với các nhóm rủi ro theo ngưỡng >50% cao, 30–50% trung bình, <30% thấp). Tài chính — robo-adviser, phát hiện rửa tiền, chấm điểm tín dụng/phá sản, fintech.",
+    "Vận hành & nhân sự: chatbot (rules-based vs AI-based dùng NLP), phân tích chatbot, đám mây từ, phân tích sinh tồn (survival analysis — ước tính tỷ lệ nghỉ việc theo thời gian bằng đường cong sinh tồn tích lũy). Vận hành IT: AIOps (thu thập, phân tích, báo cáo thời gian thực về hạ tầng IT), mô phỏng Monte Carlo (lấy mẫu ngẫu nhiên + thống kê để dự tính xác suất sự kiện không chắc chắn; do John von Neumann và Stanislaw Ulam phát triển cho Dự án Manhattan). Chuỗi cung ứng: nhà máy “tắt đèn” (lights-out factories), nhà kho thông minh, nhà kho tự học, định tuyến UPS ORION tránh rẽ trái, hoạch định nhu cầu 10–18 tháng tới, bảo trì dự đoán (predictive maintenance).",
+    "Công nghệ xu hướng: RPA (tự động hóa quy trình bằng robot — phần mềm bắt chước thao tác người, phù hợp tác vụ rule-based lặp lại, khối lượng lớn, đầu vào số, ít ngoại lệ; ví dụ cào dữ liệu website, xử lý đơn đăng ký thẻ tín dụng); buồng lái quản trị (cockpit — mô hình hóa động lực kinh doanh, mô phỏng what-if, liên kết nhiều dashboard; P&G dùng từ 2008); phân tích giọng nói/sinh trắc học giọng nói (chuyển lời nói thành văn bản, nhận diện người gọi, cảm xúc; đặt câu hỏi đạo đức về quyền riêng tư); phân tích hình ảnh/thị giác máy tính (trích xuất thông tin từ ảnh/video, dùng học sâu); blockchain (sổ cái phân tán, mạng ngang hàng P2P + mật mã học).",
+    "Blockchain: các khối liên kết bằng mã băm (mỗi khối chứa mã băm riêng và mã băm khối trước → tính bất biến/immutability); khối đầu tiên là khối khởi nguyên (genesis block); thợ đào (miner) xác minh khối hợp lệ bằng bằng chứng công việc (proof-of-work) để nhận thưởng — đào KHÔNG xác minh tính chính xác dữ liệu bên trong khối. Hợp đồng thông minh (smart contract) là hợp đồng tự thực thi lập trình trong blockchain. Bitcoin là blockchain công khai (tối đa 21 triệu đồng, phát hành dần đến 2136); MedRec, Hyperledger là blockchain riêng tư. EY khuyên chỉ dùng blockchain khi trả lời “Có” ít nhất 3/5 câu hỏi về nhiều bên tham gia, vấn đề niềm tin, bản ghi chống giả mạo, tài nguyên hữu hạn, lợi ích minh bạch.",
+    "Tổ chức định hướng dữ liệu (data-driven organization) dùng dữ liệu lớn và phân tích kinh doanh để ra quyết định dựa trên bằng chứng; được cho là có khả năng thu hút khách hàng gấp 23 lần, giữ chân gấp 6 lần và sinh lời gấp 19 lần. Hạn chế của phân tích kinh doanh: câu hỏi sai, kỳ vọng giải pháp tức thời, dữ liệu kém/không đại diện, diễn đạt câu hỏi/đánh giá mô hình sai lệch, vấn đề quá lớn/phức tạp với công nghệ hiện tại. Tương lai: phân tích trở thành chuẩn mực, máy tính lượng tử (giải bài toán tối ưu nhanh hơn nhưng cũng tạo rủi ro phá mã hóa)."
+  ],
+  "quickRules": [
+    {
+      "title": "Bốn tầm nhìn trong mô hình thăng tiến phân tích",
+      "items": [
+        "Hindsight (hồi kiến) ← phân tích mô tả (báo cáo lịch sử).",
+        "Insight (nội kiến) ← phân tích chẩn đoán (báo cáo thời gian thực/động).",
+        "Foresight (viễn kiến) ← phân tích dự đoán và đề xuất.",
+        "Rightsight (tuệ kiến) ← phân tích thích ứng/tự chủ (đúng câu hỏi, đúng lúc, đúng nơi, đúng người, đúng bối cảnh)."
+      ]
+    },
+    {
+      "title": "Các hình thức AI",
+      "items": [
+        "Hệ thống lập trình cứng + con người quyết định → Trí tuệ hỗ trợ (Assisted Intelligence). Ví dụ: Gmail phân loại email thành Primary/Social/Promotions.",
+        "Hệ thống lập trình cứng + không có con người → Tự động hóa các tác vụ hiện có (Automation).",
+        "Hệ thống thích ứng học hỏi + con người tham gia → Trí tuệ tăng cường (Augmented Intelligence). Ví dụ: gợi ý nội dung của Netflix.",
+        "Hệ thống thích ứng học hỏi + không có con người → Trí tuệ tự chủ (Autonomous Intelligence). Ví dụ: robocar; phân loại chuyên biệt cho tác vụ (task-specific) hoặc tổng quát (general)."
+      ]
+    },
+    {
+      "title": "Công thức & khái niệm định lượng",
+      "items": [
+        "Đào Bitcoin: phần thưởng đổi lấy việc giải bài toán xác minh khối hợp lệ (proof-of-work); mỗi khối có mã băm 256-bit (64 ký tự).",
+        "Monte Carlo: chạy mô phỏng hàng trăm/nghìn/triệu lần với ước tính ngẫu nhiên cho từng bước → phân bố xác suất của thời gian/chi phí/kết quả.",
+        "MindBridge Ai Auditor: rủi ro cao > 50%; trung bình 30%–50%; thấp < 30%.",
+        "Bitcoin: tối đa 21 triệu đồng tiền, phát hành dần đến năm 2136; Dogecoin và Ethereum không giới hạn nguồn cung."
+      ]
+    },
+    {
+      "title": "RPA, AIOps, cockpit & các công nghệ xu hướng",
+      "items": [
+        "RPA phù hợp nhất với tác vụ kỹ thuật số, lặp lại, khối lượng lớn, đầu vào tự động, quy trình ổn định, ít ngoại lệ, tỷ lệ lỗi do con người cao. Lợi ích: ít lỗi, nhanh hơn, tuân thủ quy định, hoạt động 24/7.",
+        "AIOps (AI for IT Operations): dùng AI thu thập, phân tích, báo cáo thời gian thực về hạ tầng IT; ưu tiên vấn đề, phát hiện rủi ro, tìm nguyên nhân gốc rễ.",
+        "Cockpit (buồng lái quản trị): mô hình hóa động lực kinh doanh, dự đoán kịch bản, mô phỏng what-if, liên kết nhiều dashboard để có bức tranh toàn cảnh.",
+        "Voice analytics & image analytics: chuyển giọng nói thành văn bản, nhận diện người nói/cảm xúc (voice biometrics: cao độ, nhịp độ, âm sắc, dây thanh quản); thị giác máy tính trích xuất thông tin từ ảnh/video (đếm hàng tồn kho, đọc biển số, nhận diện khuôn mặt...).",
+        "Chatbot rules-based (trả lời theo lệnh lập trình sẵn) vs AI-based (dùng NLP, hiểu ngôn ngữ, phản hồi linh hoạt)."
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Phân tích thích ứng/tự chủ (Adaptive/autonomous analytics)", "definition": "Loại hình phân tích mới nhất (còn gọi là phân tích nhận thức): bắt chước quá trình tư duy và tự học hỏi của con người để nhanh chóng thu được insight từ lượng lớn dữ liệu có cấu trúc và phi cấu trúc." },
+    { "term": "Học máy (Machine learning — ML)", "definition": "Các kỹ thuật thống kê cho phép máy tính “học” từ dữ liệu mà không cần được lập trình rõ ràng; tự động hóa việc xây dựng mô hình phân tích." },
+    { "term": "Khai phá dữ liệu (Data mining)", "definition": "Quá trình phân tích lượng lớn dữ liệu để xác định các mẫu hình, bất thường và mối quan hệ." },
+    { "term": "Mạng nơ-ron nhân tạo (ANN) và học sâu (Deep learning)", "definition": "ANN là mạng các nút xử lý kết nối nhau (lớp đầu vào, lớp giữa với trọng số/ngưỡng, lớp đầu ra). Học sâu là ANN có nhiều hơn ba lớp, dùng cho dữ liệu phi cấu trúc (văn bản, ảnh, giọng nói)." },
+    { "term": "Máy khuyến nghị (Recommendation engine)", "definition": "Công cụ lọc dữ liệu dùng thuật toán để dự đoán những gì người dùng có thể thích hoặc không thích; có thể thích ứng theo thời gian thực." },
+    { "term": "Định giá động (Dynamic pricing)", "definition": "Chiến lược định giá linh hoạt dựa trên nhu cầu thị trường hiện tại, mẫu hình mua sắm của khách hàng và giá đối thủ cạnh tranh." },
+    { "term": "Nhóm thuần tập (Cohort) và phân tích cohort", "definition": "Nhóm khách hàng có chung một đặc điểm theo thời gian (ví dụ cùng tháng mua hàng lần đầu); phân tích cohort theo dõi hành vi như tỷ lệ mua lại, rời bỏ dịch vụ." },
+    { "term": "Đánh giá rủi ro (Risk assessment)", "definition": "Quá trình phân tích các sự kiện, giao dịch hoặc yếu tố có khả năng gây tác động tiêu cực đến doanh nghiệp." },
+    { "term": "Cố vấn tài chính tự động (Robo-adviser)", "definition": "Nền tảng kỹ thuật số cung cấp dịch vụ hoạch định tài chính tự động bằng thuật toán, dựa trên tình hình tài chính hiện tại và mục tiêu tương lai của khách hàng." },
+    { "term": "Rửa tiền (Money laundering)", "definition": "Quá trình bất hợp pháp biến tiền “bẩn” từ hoạt động tội phạm thành tiền có vẻ “sạch” bằng cách luân chuyển qua các giao dịch kinh doanh và chuyển khoản ngân hàng để che giấu nguồn gốc." },
+    { "term": "Chatbot và NLP", "definition": "Chatbot là phần mềm mô phỏng cuộc trò chuyện của con người; chatbot rules-based trả lời theo lệnh lập trình sẵn, chatbot AI-based dùng xử lý ngôn ngữ tự nhiên (NLP) để hiểu và phản hồi linh hoạt." },
+    { "term": "Phân tích sinh tồn (Survival analysis)", "definition": "Kỹ thuật phân tích dự đoán nâng cao ước tính xác suất một sự kiện xảy ra theo thời gian, trực quan hóa bằng đường cong sinh tồn tích lũy (ví dụ tỷ lệ nghỉ việc của nhân viên)." },
+    { "term": "AIOps", "definition": "Trí tuệ nhân tạo cho vận hành IT: dùng AI tự động thu thập, phân tích và báo cáo theo thời gian thực về cơ sở hạ tầng IT; phát hiện ngoại lệ, rủi ro và nguyên nhân gốc rễ." },
+    { "term": "Mô phỏng Monte Carlo (Monte Carlo simulation)", "definition": "Kỹ thuật dùng lấy mẫu ngẫu nhiên kết hợp thống kê để ước lượng các hàm toán học, dự tính xác suất của các sự kiện không chắc chắn; do John von Neumann và Stanislaw Ulam phát triển cho Dự án Manhattan." },
+    { "term": "Nhà máy “tắt đèn” (Lights-out factory)", "definition": "Nhà máy sản xuất tự động hóa hoàn toàn, yêu cầu sự giám sát tối thiểu của con người nên không cần thắp sáng (ví dụ nhà máy FANUC của Nhật Bản)." },
+    { "term": "Bảo trì dự đoán (Predictive maintenance)", "definition": "Dùng dữ liệu lịch sử và ngữ cảnh, các chỉ báo dựa trên tình trạng để cảnh báo nhu cầu bảo trì trước khi thiết bị thực sự hỏng, thay vì bảo trì phòng ngừa theo lịch cố định." },
+    { "term": "Hoạch định nhu cầu (Demand planning)", "definition": "Phân tích dùng các tín hiệu thị trường để dự đoán nhu cầu khách hàng trong 10–18 tháng tới." },
+    { "term": "Tự động hóa quy trình bằng robot (RPA)", "definition": "Phần mềm bắt chước cách con người thực hiện các tác vụ trong quy trình kinh doanh; phù hợp tác vụ lặp đi lặp lại, khối lượng lớn, dựa trên quy tắc, không đòi hỏi thấu hiểu sâu sắc." },
+    { "term": "Buồng lái quản trị (Cockpit)", "definition": "Hình ảnh trực quan hóa mô hình hóa các động lực kinh doanh cốt lõi, dự đoán kịch bản và mô phỏng what-if để giúp nhà quản lý ra quyết định kịp thời; liên kết nhiều dashboard." },
+    { "term": "Phân tích giọng nói (Voice analytics) và sinh trắc học giọng nói", "definition": "Công nghệ chuyển lời nói thành văn bản, phân tích nội dung, cảm xúc, mức căng thẳng, tính trung thực; voice biometrics tạo “dấu ấn kỹ thuật số” của giọng nói (cao độ, nhịp độ, âm sắc, dây thanh quản)." },
+    { "term": "Phân tích hình ảnh (Image analytics / computer vision)", "definition": "Quá trình trích xuất thông tin từ hình ảnh hoặc video; dùng học sâu để dạy máy tính “hiểu” thế giới trực quan (đếm hàng tồn kho, tránh chướng ngại vật, đọc biển số, nhận diện thương hiệu/khuôn mặt...)." },
+    { "term": "Blockchain (chuỗi khối)", "definition": "Sổ cái phân tán dựa trên mạng ngang hàng (P2P) và mật mã học, tự động xác nhận và ghi lại giao dịch gần như theo thời gian thực, rất khó bị thay đổi." },
+    { "term": "Khối khởi nguyên, thợ đào, bằng chứng công việc", "definition": "Khối đầu tiên trong chuỗi là genesis block. Thợ đào (miner) giải bài toán phức tạp để xác minh khối hợp lệ và nhận thưởng — quá trình proof-of-work. Đào không xác minh tính chính xác của dữ liệu trong khối." },
+    { "term": "Hợp đồng thông minh (Smart contract)", "definition": "Các hợp đồng pháp lý tự thực thi được lập trình sẵn trong blockchain." },
+    { "term": "Tổ chức định hướng dữ liệu (Data-driven organization)", "definition": "Công ty sử dụng dữ liệu lớn và phân tích kinh doanh để trả lời hiệu quả các câu hỏi kinh doanh; quyết định dựa trên bằng chứng." }
+  ]
+}

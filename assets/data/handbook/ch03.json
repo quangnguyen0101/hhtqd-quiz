@@ -1,0 +1,88 @@
+{
+  "chapter": 3,
+  "title": "Thống kê cơ bản",
+  "summary": [
+    "Tổng thể (population) là toàn bộ nhóm hiện tượng quan tâm; mẫu (sample) là tập con của tổng thể. Tham số (parameter) là đặc điểm của tổng thể, còn trị thống kê (statistic) là đặc điểm của mẫu; suy diễn (inference) là kết luận về tổng thể dựa trên mẫu.",
+    "Thống kê mô tả tóm tắt dữ liệu quan sát được; thống kê suy diễn dùng dữ liệu mẫu để kiểm định giả thuyết về tổng thể.",
+    "Bốn phương pháp lấy mẫu phổ biến: ngẫu nhiên đơn giản, ngẫu nhiên phân tầng (mọi tầng đều có đại diện), theo cụm (chỉ chọn một số cụm), thuận tiện/phi xác suất (dễ tiếp cận, không đảm bảo đại diện).",
+    "Bốn loại thiên kiến thường gặp: không phản hồi (người trả lời khác người không trả lời), lựa chọn (chọn dữ liệu ủng hộ giả thuyết), xác nhận (bỏ qua dữ liệu trái ngược), giá trị ngoại lai (ảnh hưởng không tương xứng của quan sát đột biến). Lấy mẫu ngẫu nhiên đơn giản và phân tầng giúp hạn chế thiên kiến lựa chọn.",
+    "Khuynh hướng trung tâm gồm trung bình (nhạy cảm với ngoại lai), trung vị (không bị ảnh hưởng bởi ngoại lai) và yếu vị (phép đo duy nhất tóm tắt được dữ liệu phân loại). Khi trung bình > trung vị, dữ liệu lệch phải (lệch dương); ngược lại là lệch trái (lệch âm); trung bình = trung vị = yếu vị là đối xứng.",
+    "Độ phân tán gồm khoảng biến thiên, khoảng nội tứ phân vị (IQR = Q3 − Q1), phương sai và độ lệch chuẩn (căn bậc hai của phương sai). Độ lệch chuẩn lớn hơn nghĩa là dữ liệu phân tán rộng hơn quanh trung bình.",
+    "Phân phối chuẩn có dạng chuông đối xứng: khoảng 68% dữ liệu nằm trong ±1 độ lệch chuẩn, 95% trong ±2 và 99,7% trong ±3. Điểm z = (x − trung bình) / độ lệch chuẩn cho biết quan sát cách trung bình bao nhiêu độ lệch chuẩn. Phân phối chuẩn tắc có trung bình 0, độ lệch chuẩn 1; phân phối đều có dạng chữ nhật; phân phối nhị thức ứng với số lần thử cố định, hai kết quả; phân phối Poisson mô hình hóa số lần xảy ra trên một đơn vị đo.",
+    "Khoảng tin cậy = ước lượng điểm ± biên sai số. Độ tin cậy càng cao thì khoảng càng rộng; kích thước mẫu càng lớn và độ lệch chuẩn càng nhỏ thì khoảng càng hẹp.",
+    "Kiểm định giả thuyết: H0 là trường hợp cơ sở (không có khác biệt), HA là điều nhà phân tích kỳ vọng. Nếu p-value ≤ alpha thì bác bỏ H0 (có ý nghĩa thống kê). Sai lầm loại I = dương tính giả (bác bỏ H0 khi H0 đúng); sai lầm loại II = âm tính giả (không bác bỏ H0 khi H0 sai). Không được thao túng p-value (p-hacking).",
+    "Chọn kiểm định: t-test cho trung bình 2 nhóm (độc lập hoặc ghép cặp), ANOVA cho trung bình từ 3 nhóm trở lên, chi-square cho dữ liệu phân loại. Tương quan đo mức liên hệ tuyến tính giữa hai biến (từ −1 đến 1); hồi quy dự đoán biến phụ thuộc từ biến độc lập; R² cho biết tỷ lệ biến thiên được giải thích; tương quan và hồi quy không chứng minh quan hệ nhân quả."
+  ],
+  "quickRules": [
+    {
+      "title": "Bốn phương pháp lấy mẫu",
+      "items": [
+        "Ngẫu nhiên đơn giản: mọi quan sát trong tổng thể có cơ hội được chọn như nhau.",
+        "Ngẫu nhiên phân tầng (stratified): chia tổng thể thành các tầng; lấy mẫu ngẫu nhiên từ MỌI tầng theo tỷ lệ.",
+        "Theo cụm (cluster): chia tổng thể thành các cụm; chỉ chọn một số cụm, các cụm khác bị loại có hệ thống.",
+        "Thuận tiện/phi xác suất: chọn điểm dữ liệu dễ tiếp cận; nhanh, rẻ nhưng có thể không đại diện."
+      ]
+    },
+    {
+      "title": "Công thức thống kê cần nhớ",
+      "items": [
+        "Điểm z: z = (x − μ) / σ. Ví dụ μ = 100, σ = 15, x = 130 → z = 2.",
+        "Khoảng nội tứ phân vị: IQR = Q3 − Q1. Hàng rào dưới = Q1 − 1,5×IQR; hàng rào trên = Q3 + 1,5×IQR.",
+        "Khoảng tin cậy = ước lượng điểm ± biên sai số; độ tin cậy tăng → khoảng rộng hơn; cỡ mẫu tăng → khoảng hẹp hơn.",
+        "Quy tắc 68 – 95 – 99,7 của phân phối chuẩn (1σ, 2σ, 3σ).",
+        "Quyết định kiểm định: p ≤ alpha → bác bỏ H0; p > alpha → không bác bỏ H0."
+      ]
+    },
+    {
+      "title": "Bốn loại thiên kiến",
+      "items": [
+        "Không phản hồi (nonresponse): người trả lời khác biệt với người không trả lời → giảm bằng khuyến khích tham gia, thiết kế khảo sát ngắn gọn, không hỏi câu xâm phạm.",
+        "Lựa chọn (selection): cố ý chọn phần tổng thể ủng hộ giả thuyết → tránh bằng lấy mẫu ngẫu nhiên đơn giản/phân tầng.",
+        "Xác nhận (confirmation): phân tích/trình bày theo hướng củng cố niềm tin sẵn có, bỏ qua dữ liệu trái ngược.",
+        "Giá trị ngoại lai (outlier): ảnh hưởng không tương xứng của các quan sát đột biến đến kết quả."
+      ]
+    },
+    {
+      "title": "Chọn kiểm định giả thuyết phù hợp",
+      "items": [
+        "t-test độc lập: so sánh trung bình của hai nhóm KHÔNG liên quan (dữ liệu số).",
+        "t-test ghép cặp (paired): so sánh trước – sau trên cùng một nhóm, hoặc hai mẫu ghép cặp (dữ liệu số).",
+        "ANOVA: so sánh trung bình của ba hoặc nhiều nhóm không liên quan (dữ liệu số).",
+        "Chi-square (chi bình phương): dữ liệu PHÂN LOẠI — so sánh phân phối quan sát được với phân phối kỳ vọng hoặc giữa hai tập dữ liệu."
+      ]
+    },
+    {
+      "title": "Đọc kết quả hồi quy trong Excel",
+      "items": [
+        "R² (R Square): tỷ lệ biến thiên của biến phụ thuộc được giải thích bởi biến độc lập; 0 = không giải thích được, 1 = giải thích hoàn hảo.",
+        "Adjusted R² (R² hiệu chỉnh): dùng cho hồi quy bội; chỉ tăng khi biến thêm vào thực sự cải thiện mô hình.",
+        "Significance F: kiểm định mô hình có tốt hơn mô hình không có biến độc lập nào không; giá trị rất nhỏ → mô hình hữu ích.",
+        "Hệ số hồi quy (độ dốc): biến phụ thuộc thay đổi bao nhiêu khi biến độc lập tăng 1 đơn vị (giữ các biến khác không đổi).",
+        "p-value của từng biến độc lập: so với alpha để xem biến đó có ý nghĩa thống kê hay không."
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Tổng thể (Population)", "definition": "Một nhóm các hiện tượng có điểm chung; bao gồm toàn bộ hạng mục cần quan tâm." },
+    { "term": "Mẫu (Sample)", "definition": "Một tập hợp con các thành viên của tổng thể, thường được chọn để đại diện cho tổng thể." },
+    { "term": "Tham số (Parameter) và trị thống kê (Statistic)", "definition": "Tham số là đặc điểm của tổng thể; trị thống kê là đặc điểm của mẫu." },
+    { "term": "Thống kê suy diễn (Inferential statistics)", "definition": "Các phép đo tính từ một mẫu của tổng thể, dùng để kiểm định giả thuyết liên quan đến tổng thể." },
+    { "term": "Thiên kiến (Bias)", "definition": "Thành kiến ủng hộ hoặc phản đối một sự vật, con người, nhóm hoặc ý tưởng; có thể cố ý hoặc vô ý, xuất hiện khi thu thập, phân tích hoặc trình bày kết quả." },
+    { "term": "Lấy mẫu phân tầng / theo cụm", "definition": "Phân tầng: lấy mẫu ngẫu nhiên từ mọi nhóm con theo tỷ lệ. Theo cụm: chỉ chọn mẫu từ một số cụm được chỉ định." },
+    { "term": "Trung bình – Trung vị – Yếu vị", "definition": "Mean: trung bình cộng, nhạy cảm với ngoại lai. Median: giá trị chính giữa khi sắp xếp, không bị ảnh hưởng bởi ngoại lai. Mode: giá trị xuất hiện nhiều nhất, là phép đo trung tâm duy nhất dùng cho dữ liệu phân loại." },
+    { "term": "Độ lệch (Skewness) và độ nhọn (Kurtosis)", "definition": "Skewness đo mức bất đối xứng: dương = lệch phải (trung bình > trung vị), âm = lệch trái (trung bình < trung vị). Kurtosis phản ánh độ dày của đuôi: dương = phân phối cao/nhọn, đuôi dị biệt hơn (rủi ro cao); âm = bẹt hơn." },
+    { "term": "Khoảng biến thiên (Range)", "definition": "Hiệu số giữa giá trị lớn nhất và giá trị nhỏ nhất trong tập dữ liệu; dễ tính nhưng rất nhạy với ngoại lai." },
+    { "term": "Khoảng nội tứ phân vị (IQR)", "definition": "Khoảng dữ liệu bao quanh trung vị, từ tứ phân vị 1 (Q1) đến tứ phân vị 3 (Q3); ít bị ảnh hưởng bởi ngoại lai hơn khoảng biến thiên." },
+    { "term": "Phương sai (Variance) và độ lệch chuẩn (Standard deviation)", "definition": "Phương sai là trung bình bình phương độ lệch của từng quan sát so với trung bình; độ lệch chuẩn là căn bậc hai của phương sai, cùng đơn vị với dữ liệu." },
+    { "term": "Phân phối chuẩn (Normal/Gaussian distribution)", "definition": "Phân phối dạng chuông, đối xứng quanh trung bình; 68% dữ liệu trong ±1σ, 95% trong ±2σ, 99,7% trong ±3σ." },
+    { "term": "Phân phối chuẩn tắc (Standard normal) và điểm z", "definition": "Phân phối chuẩn tắc có trung bình 0 và độ lệch chuẩn 1. Điểm z cho biết quan sát cách trung bình bao nhiêu độ lệch chuẩn: z = (x − μ)/σ." },
+    { "term": "Phân phối đều, nhị thức, Poisson", "definition": "Đều: mọi giá trị trong khoảng có xác suất như nhau, dạng chữ nhật. Nhị thức: số lần thử cố định, chỉ hai kết quả. Poisson: số lần xảy ra trên một đơn vị đo, nhiều hơn hai kết quả, lệch phải." },
+    { "term": "Khoảng tin cậy (Confidence interval)", "definition": "Phạm vi giá trị quanh ước lượng điểm (ước lượng điểm ± biên sai số) được xây dựng để rất tin tưởng rằng nó chứa tham số tổng thể thực sự." },
+    { "term": "Giả thuyết không (H0) và giả thuyết đối (HA)", "definition": "H0 là trường hợp cơ sở, giả định không có khác biệt/mối quan hệ đáng kể; HA là mệnh đề được kiểm định đối chứng, phản ánh điều nhà phân tích kỳ vọng." },
+    { "term": "Mức ý nghĩa (alpha) và p-value", "definition": "Alpha là ngưỡng do nhà phân tích chọn trước (thường 1%, 5%, 10%). p-value là xác suất kết quả mẫu xảy ra đơn thuần do ngẫu nhiên. p ≤ alpha → bác bỏ H0." },
+    { "term": "Sai lầm loại I và loại II", "definition": "Loại I (dương tính giả): bác bỏ H0 khi H0 đúng. Loại II (âm tính giả): không bác bỏ H0 khi H0 sai. Alpha cao hơn làm tăng nguy cơ loại I và giảm nguy cơ loại II." },
+    { "term": "Kiểm định t, ANOVA, chi-square", "definition": "t-test: khác biệt trung bình giữa hai nhóm (độc lập/ghép cặp). ANOVA: khác biệt trung bình giữa ba nhóm trở lên. Chi-square: kiểm định dữ liệu phân loại so với phân phối kỳ vọng." },
+    { "term": "Hệ số tương quan (Correlation coefficient)", "definition": "Số đo độ mạnh của mối quan hệ tuyến tính giữa hai biến, từ −1 đến 1; 0 = không có tương quan; gần −1 hoặc 1 = tương quan mạnh." },
+    { "term": "Hồi quy (Regression) và R²", "definition": "Hồi quy đo lường quan hệ giữa biến phụ thuộc (kết quả) và một/nhiều biến độc lập (đầu vào): y = mx + b. R² cho biết tỷ lệ biến thiên của biến phụ thuộc được giải thích bởi mô hình. Tương quan và hồi quy không chứng minh nhân quả." }
+  ]
+}

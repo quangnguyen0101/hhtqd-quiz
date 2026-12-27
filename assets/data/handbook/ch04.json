@@ -1,0 +1,71 @@
+{
+  "chapter": 4,
+  "title": "Phân tích khám phá (mô tả & chẩn đoán)",
+  "summary": [
+    "Năm loại hình phân tích gắn với năm loại câu hỏi: mô tả (điều gì đã/đang xảy ra?), chẩn đoán (tại sao?), dự đoán (liệu sẽ xảy ra? xác suất?), đề xuất (nên làm gì? tối ưu thế nào?) và thích ứng/tự chủ (học hỏi liên tục qua AI?). Chương 4 tập trung vào hai loại đầu tiên — còn gọi là phân tích kinh doanh khám phá (exploratory business analytics).",
+    "Phân tích mô tả đặc tả, tóm tắt và tổ chức các đặc trưng/thuộc tính của dữ liệu để hiểu kết quả kinh doanh trong quá khứ. Bốn hệ thống thông tin chính cung cấp dữ liệu: HRMS, CRM, SCM và FRS (báo cáo tài chính).",
+    "Kỹ thuật mô tả gồm: số đếm, tổng, trung bình, tổng phụ, min/max, bảng xoay, biểu đồ tần số, thống kê mô tả, phân tích theo chiều ngang (xu hướng, % thay đổi qua thời gian), phân tích theo chiều dọc (tỷ trọng so với số gốc: doanh thu thuần hoặc tổng tài sản) và phân tích tỷ số (ROA, ROS, vòng quay tài sản, nợ/vốn chủ sở hữu).",
+    "Phân tích theo chiều ngang: % thay đổi = (Mới − Cũ) ÷ Cũ × 100. Phân tích theo chiều dọc: trên báo cáo kết quả hoạt động kinh doanh số gốc là doanh thu thuần; trên bảng cân đối kế toán số gốc là tổng tài sản. Biểu đồ thu nhỏ (sparkline) nằm gọn trong một ô Excel.",
+    "Phân tích chẩn đoán điều tra nguyên nhân sâu xa của kết quả trong quá khứ (“Tại sao điều đó xảy ra?”). Hai nhóm kỹ thuật lớn: (1) nhận diện điểm bất thường (anomaly) và giá trị ngoại lai (outlier); (2) tìm mối liên kết/mẫu hình/mối quan hệ giữa các biến thông qua phân tích đào sâu (drill-down) và phân tích thống kê.",
+    "Quản lý theo ngoại lệ (management by exception) phù hợp với chẩn đoán: chỉ tập trung vào các khía cạnh lệch khỏi kỳ vọng/ngân sách. Các kỹ thuật nhận diện bất thường: đối chiếu ngân hàng (séc đang lưu hành, tiền gửi đang lưu hành, NSF checks, EFT, giấy cam kết nợ & lãi, phí dịch vụ, sai sót), Định luật Benford, kiểm tra giao dịch trùng lặp, khớp mờ (fuzzy matching), kiểm tra trình tự (sequence check).",
+    "Định luật Benford: trong tập hợp lớn các số tự nhiên, chữ số đầu tiên xuất hiện theo phân phối kỳ vọng log10(1 + 1/d): chữ số 1 chiếm khoảng 30,1%, giảm dần đến chữ số 9 chỉ còn 4,58%. Phân phối chữ số đầu tiên của tập dữ liệu thực tế lệch khỏi kỳ vọng là điểm bất thường cần điều tra (có thể gian lận hoặc sai sót).",
+    "Phân tích đào sâu (drill-down): tóm tắt dữ liệu ở nhiều cấp độ khác nhau (như bóc từng lớp củ hành), kết hợp bảng chéo/bảng xoay, sắp xếp và thao tác dữ liệu. Phân tích thống kê trong chẩn đoán gồm tương quan, hồi quy và kiểm định giả thuyết (ví dụ kiểm định t so sánh thời gian cung ứng giữa hai nguồn). Excel Data Analysis ToolPak hỗ trợ: Correlation, Descriptive Statistics, Histogram, Regression, t-test; Fuzzy Lookup và định dạng có điều kiện/MATCH() hỗ trợ đối chiếu, phát hiện trùng lặp."
+  ],
+  "quickRules": [
+    {
+      "title": "Phân tích theo chiều ngang vs theo chiều dọc",
+      "items": [
+        "Ngang (horizontal / trend analysis): so sánh cùng một khoản mục qua thời gian (theo hàng ngang). % thay đổi = (Mới − Cũ) ÷ Cũ × 100. Ví dụ: 40.000 → 46.000 = tăng 15%.",
+        "Dọc (vertical analysis): mỗi khoản mục là tỷ trọng của một số gốc trong cùng năm. Số gốc: doanh thu thuần (income statement) hoặc tổng tài sản (balance sheet).",
+        "Ví dụ dọc: giá vốn hàng bán 40.523 ÷ doanh thu thuần 47.049 ≈ 86,13%."
+      ]
+    },
+    {
+      "title": "Định luật Benford",
+      "items": [
+        "Phân phối chữ số đầu tiên kỳ vọng (%): 1 → 30,10 | 2 → 17,61 | 3 → 12,49 | 4 → 9,69 | 5 → 7,92 | 6 → 6,69 | 7 → 5,80 | 8 → 5,12 | 9 → 4,58.",
+        "Công thức: tần suất kỳ vọng của chữ số d = log10(1 + 1/d).",
+        "Khi phân phối thực tế lệch khỏi kỳ vọng (kiểm định chi bình phương cho p rất nhỏ) → điểm bất thường, cần điều tra gian lận/sai sót.",
+        "Ví dụ KPMG: nhân viên hoàn tiền dưới ngưỡng 50 USD → chữ số 4 xuất hiện bất thường (các khoản 40–49,99 USD)."
+      ]
+    },
+    {
+      "title": "Các khoản mục đối chiếu ngân hàng",
+      "items": [
+        "Séc đang lưu hành (outstanding checks): công ty đã viết séc nhưng ngân hàng chưa thanh toán.",
+        "Tiền gửi đang lưu hành (outstanding deposits): công ty đã ghi nhận nhưng ngân hàng chưa xử lý.",
+        "NSF checks: séc công ty nộp vào nhưng không được thanh toán vì người viết séc không đủ tiền.",
+        "EFT/wire transfer: ngân hàng đã nhận nhưng công ty chưa ghi sổ; giấy cam kết nợ & lãi; phí dịch vụ ngân hàng; sai sót của công ty hoặc ngân hàng."
+      ]
+    },
+    {
+      "title": "Kỹ thuật chẩn đoán phát hiện bất thường",
+      "items": [
+        "Đối chiếu ngân hàng: MATCH() + định dạng có điều kiện để làm nổi bật giao dịch chưa khớp.",
+        "Định luật Benford: so sánh phân phối chữ số đầu tiên thực tế với kỳ vọng.",
+        "Giao dịch trùng lặp: tìm các khoản tiền/giá trị giống nhau được ghi nhận từ hai lần trở lên.",
+        "Khớp mờ (fuzzy matching): tìm tên/địa chỉ tương đồng trên ngưỡng % khớp (không cần khớp 100% ký tự).",
+        "Kiểm tra trình tự (sequence check): phát hiện ID/giao dịch bị thiếu hoặc nhảy cóc trong dãy số thứ tự."
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Phân tích mô tả (Descriptive analytics)", "definition": "Loại phân tích đặc tả, tóm tắt và tổ chức các đặc trưng, thuộc tính của dữ liệu để hiểu kết quả kinh doanh; trả lời “Điều gì đã xảy ra? Điều gì đang diễn ra?”." },
+    { "term": "Phân tích chẩn đoán (Diagnostic analytics)", "definition": "Loại phân tích điều tra nguyên nhân sâu xa của các kết quả trong quá khứ — “Tại sao điều đó xảy ra? Tại sao kết quả khác kỳ vọng?”." },
+    { "term": "Phân tích kinh doanh khám phá (Exploratory BA)", "definition": "Các bước phân tích mô tả và chẩn đoán ban đầu để tóm tắt, giải thích hiệu quả hoạt động; thăm dò dữ liệu lịch sử, nhận diện bất thường/ngoại lai và đặt giả thuyết." },
+    { "term": "HRMS / CRM / SCM / FRS", "definition": "Bốn hệ thống thông tin chính cung cấp dữ liệu cho phân tích mô tả: quản lý nguồn nhân lực, quản lý quan hệ khách hàng, quản lý chuỗi cung ứng và lập báo cáo tài chính." },
+    { "term": "Bảng cân đối kế toán và báo cáo kết quả hoạt động kinh doanh", "definition": "Balance sheet: tài sản và cách tài trợ tại một thời điểm. Income statement: mức độ sinh lời trong một khoảng thời gian." },
+    { "term": "Phân tích theo chiều ngang (Horizontal analysis)", "definition": "Tính và hiển thị thay đổi về số tiền và % của các khoản mục báo cáo tài chính từ kỳ này sang kỳ tiếp theo; còn gọi là phân tích xu hướng." },
+    { "term": "Phân tích theo chiều dọc (Vertical analysis)", "definition": "Thể hiện mỗi khoản mục tài chính như tỷ trọng của một số gốc trong cùng năm (doanh thu thuần hoặc tổng tài sản)." },
+    { "term": "Biểu đồ thu nhỏ (Sparkline)", "definition": "Hình ảnh trực quan hóa nằm gọn trong một ô Excel, mô tả trực quan dữ liệu trong các ô bên cạnh." },
+    { "term": "Biểu đồ tần số (Histogram)", "definition": "Biểu diễn trực quan phân phối tần số bằng các hình chữ nhật có diện tích tỷ lệ thuận với tần số tương ứng của dữ liệu." },
+    { "term": "Điểm bất thường (Anomaly) và giá trị ngoại lai (Outlier)", "definition": "Anomaly: điều gì đó khác biệt/lệch lạc so với kỳ vọng hoặc quy chuẩn. Outlier: quan sát/điểm dữ liệu nằm ngoài phạm vi phân phối dự kiến." },
+    { "term": "Quản lý theo ngoại lệ (Management by exception)", "definition": "Thông lệ quản lý yêu cầu tập trung sự chú ý vào các khía cạnh lệch khỏi kỳ vọng hoặc ngân sách." },
+    { "term": "Đối chiếu ngân hàng (Bank reconciliation)", "definition": "Kỹ thuật chẩn đoán so sánh sổ cái chung (tài khoản tiền mặt) với sao kê ngân hàng để nhận diện giao dịch chưa khớp, sai sót hoặc dấu hiệu gian lận." },
+    { "term": "Sổ cái chung (General ledger)", "definition": "Các hồ sơ kế toán chính của công ty, tóm tắt tác động của tất cả giao dịch (doanh thu, chi phí, đầu tư...)." },
+    { "term": "Định luật Benford (Benford’s Law)", "definition": "Nguyên tắc cho rằng trong tập hợp lớn các số tự nhiên, chữ số đầu tiên tuân theo phân phối kỳ vọng (chữ số 1 nhiều nhất ≈ 30,1%); lệch khỏi kỳ vọng là dấu hiệu cần điều tra." },
+    { "term": "Khớp mờ (Fuzzy matching) và kiểm tra trình tự (Sequence check)", "definition": "Fuzzy matching tìm giá trị tương đương tiềm năng khi không khớp chính xác hoàn toàn. Sequence check kiểm tra trường số làm khóa có theo đúng thứ tự tăng/giảm để phát hiện bản ghi bị thiếu/nhảy cóc." },
+    { "term": "Phân tích đào sâu (Drill-down analytics)", "definition": "Kỹ thuật chẩn đoán khám phá chi tiết hơn trong dữ liệu bằng cách tóm tắt dữ liệu ở nhiều cấp độ khác nhau (bảng chéo, bảng xoay, sắp xếp, thao tác dữ liệu)." },
+    { "term": "Bảng chéo (Cross-tabulations)", "definition": "Kỹ thuật phân tích định lượng mối quan hệ giữa hai hoặc nhiều biến (thường thực hiện bằng bảng xoay)." }
+  ]
+}

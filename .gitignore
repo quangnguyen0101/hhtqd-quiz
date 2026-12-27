@@ -1,0 +1,7 @@
+# Môi trường / công cụ cá nhân
+.obsidian/
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+__pycache__/

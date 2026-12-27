@@ -1,0 +1,200 @@
+{
+  "chapter": 2,
+  "title": "Chương 2 — Thu thập dữ liệu",
+  "updated": "2026-12-27",
+  "note": "Ngân hàng câu hỏi Chương 2 — phục vụ LO.1.3 (thu thập, chuẩn bị dữ liệu & đạo đức dữ liệu).",
+  "questions": [
+    {
+      "id": "c02-01",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Dữ liệu nào sau đây là ví dụ của nguồn dữ liệu BÊN NGOÀI doanh nghiệp?",
+      "options": [
+        "Lịch sử đơn hàng bán lẻ lưu trong hệ thống ERP của công ty.",
+        "Báo cáo tài chính công khai của các công ty niêm yết trên hệ thống EDGAR của Ủy ban Chứng khoán và Giao dịch Hoa Kỳ (SEC).",
+        "Hồ sơ nhân viên và bảng lương lưu trong hệ thống quản lý nguồn nhân lực (HRMS).",
+        "Sổ cái chung ghi nhận các giao dịch kế toán nội bộ."
+      ],
+      "answer": 1,
+      "explanation": "Dữ liệu nội bộ được lưu trữ bên trong công ty (ERP, HRMS, sổ cái...). Dữ liệu bên ngoài được lưu trữ bên ngoài công ty và thường tốn công sức/chi phí để truy cập, ví dụ báo cáo tài chính công khai trên SEC EDGAR, dữ liệu Cục Thống kê Dân số, dữ liệu mạng xã hội hay dữ liệu ngành."
+    },
+    {
+      "id": "c02-02",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Lợi ích cốt lõi của hệ thống hoạch định nguồn lực doanh nghiệp (ERP) như SAP, Oracle hay Workday là gì?",
+      "options": [
+        "Lưu dữ liệu của từng phòng ban trong các cơ sở dữ liệu tách biệt để tăng tính bảo mật tuyệt đối.",
+        "Thay thế hoàn toàn nhà phân tích kinh doanh bằng các báo cáo tự động.",
+        "Tích hợp các ứng dụng từ nhiều phòng ban (sản xuất, kế toán, tài chính, nhân sự...) vào một hệ thống và cơ sở dữ liệu tập trung, cung cấp “một phiên bản của sự thật”.",
+        "Chỉ lưu trữ dữ liệu phi cấu trúc như bài blog và hình ảnh."
+      ],
+      "answer": 2,
+      "explanation": "ERP (còn gọi là hệ thống doanh nghiệp) tích hợp các ứng dụng trong toàn doanh nghiệp vào một hệ thống duy nhất, lưu dữ liệu có cấu trúc nội bộ tại một địa điểm. Nhờ đó mọi người dùng làm việc với cùng một phiên bản dữ liệu nhất quán, tránh tình trạng mã sản phẩm, tồn kho hay định dạng tài chính không thống nhất giữa các hệ thống rời rạc."
+    },
+    {
+      "id": "c02-03",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong cơ sở dữ liệu quan hệ, Mã khách hàng là khóa chính của bảng Khách hàng và cũng xuất hiện trong bảng Giao dịch. Trong bảng Giao dịch, trường Mã khách hàng đóng vai trò gì?",
+      "options": [
+        "Khóa chính, vì mọi bảng đều phải có cùng khóa chính.",
+        "Bản ghi (record), vì mỗi mã là một hàng dữ liệu.",
+        "Khóa ngoại (foreign key), tạo mối liên kết tra cứu sang bảng Khách hàng.",
+        "Trường văn bản tự do, không có ràng buộc nào."
+      ],
+      "answer": 2,
+      "explanation": "Khóa chính định danh duy nhất mỗi bản ghi trong bảng. Khóa ngoại là trường tồn tại ở bảng khác để tạo mối liên kết tra cứu tới khóa chính của bảng được liên kết; giá trị của khóa ngoại phải khớp với dữ liệu trong bảng Khách hàng (ví dụ chỉ có thể là một Mã khách hàng đã tồn tại)."
+    },
+    {
+      "id": "c02-04",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Bốn chữ V đặc trưng cho Big Data theo giáo trình là gì?",
+      "options": [
+        "Volume (khối lượng), Variety (đa dạng), Velocity (tốc độ), Veracity (xác thực).",
+        "Volume (khối lượng), Value (giá trị), Variety (đa dạng), Visibility (hiển thị).",
+        "Velocity (tốc độ), Veracity (xác thực), Validity (hợp lệ), Virtuality (ảo).",
+        "Volume (khối lượng), Variety (đa dạng), Velocity (tốc độ), Visualization (trực quan hóa)."
+      ],
+      "answer": 0,
+      "explanation": "Big Data được đặc trưng bởi bốn chữ V: Volume (tổng lượng thông tin), Variety (các dạng dữ liệu khác nhau: có cấu trúc, bán cấu trúc, phi cấu trúc), Velocity (tốc độ dữ liệu được tạo ra/phân tích) và Veracity (tính trung thực, chính xác, tin cậy của dữ liệu)."
+    },
+    {
+      "id": "c02-05",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Phát biểu nào mô tả đúng sự khác nhau giữa nhà kho dữ liệu (data warehouse) và hồ dữ liệu (data lake)?",
+      "options": [
+        "Nhà kho dữ liệu lưu cả dữ liệu phi cấu trúc, còn hồ dữ liệu chỉ lưu dữ liệu có cấu trúc.",
+        "Cả hai đều chỉ lưu được dữ liệu bên ngoài doanh nghiệp, không lưu được dữ liệu nội bộ.",
+        "Nhà kho dữ liệu chủ yếu lưu dữ liệu có cấu trúc; hồ dữ liệu lưu cả dữ liệu có cấu trúc lẫn phi cấu trúc với lượng lớn hơn, nhưng có thể gây báo cáo chậm trễ và quá tải thông tin.",
+        "Hồ dữ liệu luôn được ưu tiên hơn nhà kho dữ liệu trong mọi trường hợp và không có nhược điểm nào."
+      ],
+      "answer": 2,
+      "explanation": "Nhà kho dữ liệu tích hợp lượng lớn dữ liệu CÓ cấu trúc (nội bộ và bên ngoài) để báo cáo, phân tích. Hồ dữ liệu tích hợp cả dữ liệu có cấu trúc và phi cấu trúc với quy mô lớn hơn, linh hoạt hơn; tuy nhiên càng lưu nhiều dữ liệu thì rủi ro báo cáo chậm trễ và quá tải thông tin càng cao, khiến nhà phân tích khó tập trung vào đúng dữ liệu cần thiết."
+    },
+    {
+      "id": "c02-06",
+      "topic": "2.1 Nguồn dữ liệu nội bộ và bên ngoài",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Khối OLAP (OLAP cube) là gì?",
+      "options": [
+        "Một bảng tính Excel dùng để làm sạch dữ liệu văn bản.",
+        "Một mạng xã hội nội bộ dùng để chia sẻ báo cáo.",
+        "Một thuật toán mã hóa dùng để bảo vệ dữ liệu khách hàng.",
+        "Cấu trúc dữ liệu đa chiều được nén, tính toán trước các tổ hợp khả dĩ để tăng tốc xử lý phân tích."
+      ],
+      "answer": 3,
+      "explanation": "OLAP (xử lý phân tích trực tuyến) cho phép người dùng trích xuất và truy vấn dữ liệu có chọn lọc từ nhiều góc nhìn. Khối OLAP là cấu trúc dữ liệu đa chiều được nén, trong đó các tổ hợp khả dĩ được tính toán trước vì tốc độ là mục tiêu số một; chúng thường dùng cho trực quan hóa và bảng điều khiển."
+    },
+    {
+      "id": "c02-07",
+      "topic": "2.3 Các loại dữ liệu có cấu trúc",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trường “Ngày giao dịch” (ví dụ 02/10/2025) trong bảng bán hàng được xếp vào loại dữ liệu nào theo Chương 2?",
+      "options": [
+        "Dữ liệu khoảng (interval), vì ngày tháng luôn có khoảng cách bằng nhau và không có số 0 có nghĩa.",
+        "Dữ liệu thứ bậc (ordinal), vì có thứ tự tự nhiên theo thời gian nên có thể xếp hạng và sắp xếp.",
+        "Dữ liệu định danh (nominal), vì không thể xếp hạng hay sắp xếp theo thứ tự nào.",
+        "Dữ liệu tỷ lệ (ratio), vì có thể lấy trung bình cộng trực tiếp các ngày với nhau."
+      ],
+      "answer": 1,
+      "explanation": "Ngày tháng được xem là dữ liệu thứ bậc: ta có thể đếm số giao dịch theo ngày, tính tỷ lệ và đặc biệt là sắp xếp theo thứ tự thời gian tự nhiên để thấy xu hướng tăng/giảm. Bản thân chuỗi ngày không được dùng như con số có ý nghĩa số học thuần túy (không lấy trung bình ngày/tháng để kết luận)."
+    },
+    {
+      "id": "c02-08",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Bốn bước chuẩn bị dữ liệu để phân tích trong quy trình ETL được sắp xếp theo thứ tự nào?",
+      "options": [
+        "Đảm bảo chất lượng dữ liệu → Xác thực dữ liệu về tính đầy đủ và toàn vẹn → Làm sạch dữ liệu → Thực hiện phân tích khám phá sơ bộ.",
+        "Làm sạch dữ liệu → Xác thực dữ liệu → Đảm bảo chất lượng dữ liệu → Thực hiện phân tích khám phá sơ bộ.",
+        "Thực hiện phân tích khám phá sơ bộ → Làm sạch dữ liệu → Đảm bảo chất lượng dữ liệu → Xác thực dữ liệu.",
+        "Xác thực dữ liệu → Làm sạch dữ liệu → Thực hiện phân tích khám phá sơ bộ → Đảm bảo chất lượng dữ liệu."
+      ],
+      "answer": 0,
+      "explanation": "Quy trình chuẩn bị dữ liệu gồm bốn bước: (1) đảm bảo chất lượng dữ liệu (kiểu dữ liệu, ngày, số, văn bản); (2) xác thực tính đầy đủ và toàn vẹn (so sánh số bản ghi, thống kê mô tả, ngày, độ dài chuỗi); (3) làm sạch dữ liệu (bỏ tiêu đề/tổng con, ký tự không in được, số âm, không nhất quán, giá trị thiếu); (4) phân tích khám phá sơ bộ để kiểm tra dữ liệu có trả lời được câu hỏi ban đầu không."
+    },
+    {
+      "id": "c02-09",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "Theo tiêu chuẩn ISO 8601, ngày 6 tháng 7 năm 2022 nên được viết ở định dạng nào để tránh nhầm lẫn quốc tế?",
+      "options": [
+        "07/06/2022",
+        "06/07/2022",
+        "2022-07-06",
+        "6-Jul-22"
+      ],
+      "answer": 2,
+      "explanation": "ISO 8601 quy định định dạng năm-tháng-ngày (YYYY-MM-DD); ngày 6 tháng 7 năm 2022 được viết là 2022-07-06. Định dạng này hạn chế nhầm lẫn giữa cách viết tháng-trước-ngày (Hoa Kỳ) và ngày-trước-tháng (châu Âu), và được hầu hết công cụ ETL/phân tích chuyên nghiệp chấp nhận."
+    },
+    {
+      "id": "c02-10",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Khi hơn 60% giá trị của một trường bị thiếu, giáo trình khuyên xử lý theo cách nào?",
+      "options": [
+        "Xóa các bản ghi có giá trị bị thiếu — an toàn hơn là gán giá trị thay thế, vì việc gán sẽ tác động lớn đến hình dạng của dữ liệu.",
+        "Gán giá trị bình quân của trường cho tất cả các ô bị thiếu để giữ đủ số bản ghi.",
+        "Luôn để nguyên các giá trị bị thiếu vì điều đó phản ánh đúng thực tế nhất.",
+        "Chuyển toàn bộ trường đó sang dữ liệu định danh để không còn giá trị thiếu."
+      ],
+      "answer": 0,
+      "explanation": "Có ba cách xử lý giá trị thiếu: (1) để nguyên; (2) xóa các bản ghi thiếu; (3) gán giá trị thay thế (thường là giá trị bình quân). Nếu chỉ một tỷ lệ nhỏ bị thiếu, gán giá trị có thể chấp nhận được; nhưng nếu hơn 60% giá trị bị thiếu, an toàn hơn là xóa các bản ghi đó vì gán giá trị sẽ làm sai lệch mạnh hình dạng dữ liệu."
+    },
+    {
+      "id": "c02-11",
+      "topic": "2.4 Chuẩn bị dữ liệu để phân tích",
+      "lo": "LO.1.3",
+      "difficulty": "medium",
+      "type": "single",
+      "prompt": "Trong Excel, công thức =TRIM(CLEAN(A1)) có tác dụng gì?",
+      "options": [
+        "Chuyển toàn bộ chữ hoa trong ô A1 thành chữ thường.",
+        "Loại bỏ khoảng trắng thừa và các ký tự không in được trong ô A1, đồng thời giữ lại một khoảng trắng đơn giữa các từ.",
+        "Tính tổng các giá trị số nằm trong ô A1.",
+        "Xóa tất cả các bản ghi trùng lặp trong bảng tính."
+      ],
+      "answer": 1,
+      "explanation": "Hàm TRIM loại bỏ khoảng trắng ở hai bên và khoảng trắng thừa trong chuỗi (giữ một khoảng trắng đơn giữa các từ). Hàm CLEAN loại bỏ các ký tự không in được (tab, ngắt dòng, ký tự điều khiển...). Kết hợp TRIM(CLEAN(A1)) giúp làm sạch cả hai loại lỗi ẩn thường gặp khi dữ liệu được nhập từ nhiều nguồn."
+    },
+    {
+      "id": "c02-12",
+      "topic": "2.6 Thu thập và bảo vệ dữ liệu có đạo đức",
+      "lo": "LO.1.3",
+      "difficulty": "easy",
+      "type": "single",
+      "prompt": "“Đạo đức dữ liệu” (data ethics) đề cập đến trách nhiệm đạo đức trong những hoạt động nào?",
+      "options": [
+        "Chỉ trong hoạt động thu thập dữ liệu, không liên quan đến sử dụng hay bảo vệ dữ liệu.",
+        "Chỉ khi doanh nghiệp công bố dữ liệu ra bên ngoài cho nhà đầu tư.",
+        "Chỉ áp dụng cho dữ liệu tài chính công khai của công ty niêm yết.",
+        "Thu thập, sử dụng và bảo vệ thông tin nhận dạng cá nhân (PII) như tên, ngày sinh, địa chỉ, số điện thoại, số bảo hiểm xã hội, thông tin thẻ tín dụng."
+      ],
+      "answer": 3,
+      "explanation": "Đạo đức dữ liệu là trách nhiệm đạo đức liên quan đến việc thu thập, sử dụng và bảo vệ thông tin nhận dạng cá nhân (PII). Doanh nghiệp cần cân nhắc: có thông báo quyền riêng tư và cho phép từ chối thu thập không; nhà cung cấp dữ liệu bên thứ ba có thực hành đạo đức không; dữ liệu có được bảo mật, có biện pháp phòng ngừa sử dụng sai và hình phạt khi vi phạm không."
+    }
+  ]
+}

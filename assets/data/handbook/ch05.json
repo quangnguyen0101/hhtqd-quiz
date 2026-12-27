@@ -1,0 +1,67 @@
+{
+  "chapter": 5,
+  "title": "Phân tích xác nhận (dự đoán & đề xuất)",
+  "summary": [
+    "Phân tích dữ liệu xác nhận (confirmatory data analytics) gồm phân tích dự đoán và đề xuất, sử dụng thống kê để đánh giá khả năng (xác suất) xảy ra của một sự kiện hoặc kết quả trong tương lai. Khác với phân tích khám phá mang tính tất định, phân tích xác nhận mang tính xác suất và luôn có yếu tố không chắc chắn.",
+    "Ba kỹ thuật phân tích dự đoán phổ biến: phân loại (classification), hồi quy (regression) và dự báo với phân tích chuỗi thời gian (time series analysis).",
+    "Phân loại chia tách/phân khúc/phân loại đối tượng thành một vài nhóm hoặc lớp (ví dụ phân khúc khách hàng, duyệt/không duyệt khoản vay, phá sản/không phá sản, gian lận/không gian lận). Hồi quy ước lượng một kết quả dạng số (nhiều giá trị) dựa trên các biến đầu vào như nhu cầu sản phẩm, chi phí, lãi suất.",
+    "Phân tích chuỗi thời gian dự đoán giá trị tương lai dựa trên quá khứ của CÙNG một biến (ví dụ nhu cầu sản phẩm). Tính bền vững (persistence) là khả năng lặp lại/độ bền của xu hướng theo thời gian; dự báo thường kèm giới hạn tin cậy trên (kịch bản tốt nhất) và dưới (kịch bản xấu nhất).",
+    "Tỷ lệ cơ sở (base rate) là xác suất xảy ra sự kiện dựa trên mức trung bình lịch sử; dùng để đánh giá tính hợp lý của dự đoán. Ngụy biện tỷ lệ cơ sở xảy ra khi dự đoán đặt quá ít trọng số vào tỷ lệ cơ sở mà ưu tiên thông tin mới.",
+    "Phân tích đề xuất xác định lựa chọn/hành động tốt nhất dựa trên ràng buộc (nguồn lực hữu hạn) và điều kiện thay đổi (thị hiếu, thuế, lãi suất, tỷ giá, nhu cầu...). Nó trả lời “Chúng ta nên làm gì?” và “Tối ưu hóa kết quả thế nào?”.",
+    "Năm kỹ thuật phân tích đề xuất: (1) phân tích giả định what-if (bao gồm phân tích cận biên/gia tăng); (2) phân tích dòng tiền (NPV/IRR); (3) phân tích kịch bản; (4) phân tích tìm kiếm mục tiêu (goal-seek, ví dụ doanh số hòa vốn); (5) phân tích độ nhạy.",
+    "Phân biệt: phân tích độ nhạy thay đổi MỘT đầu vào; phân tích kịch bản thay đổi ĐỒNG THỜI nhiều đầu vào. Phân tích cận biên xem xét lợi ích/chi phí tăng thêm của một đơn vị; goal-seek đi ngược từ đầu ra mong muốn về đầu vào cần thiết."
+  ],
+  "quickRules": [
+    {
+      "title": "Ba kỹ thuật phân tích dự đoán",
+      "items": [
+        "Phân loại (classification): xếp đối tượng vào một vài lớp/nhóm (duyệt/không duyệt vay; phá sản/không; gian lận/không; phân khúc khách hàng).",
+        "Hồi quy (regression): ước lượng kết quả SỐ dựa trên các biến đầu vào (nhu cầu, chi phí sản xuất, lãi suất...). Có thể dùng nhiều biến độc lập.",
+        "Chuỗi thời gian (time series): dự đoán tương lai từ quá khứ của CÙNG một biến. Kèm giới hạn tin cậy trên/dưới."
+      ]
+    },
+    {
+      "title": "Năm kỹ thuật phân tích đề xuất",
+      "items": [
+        "Phân tích giả định (what-if): thay đổi đầu vào để xem ảnh hưởng đến đầu ra (bao gồm phân tích cận biên/gia tăng — lợi nhuận thay đổi khi thêm một đơn vị chi phí/lợi ích).",
+        "Phân tích dòng tiền (cash-flow): đánh giá dòng tiền tương lai của khoản đầu tư/chi tiêu, thường dùng NPV hoặc IRR (ví dụ có nên học MBA).",
+        "Phân tích kịch bản (scenario): thay đổi ĐỒNG THỜI nhiều đầu vào theo các kịch bản (ví dụ chiến tranh thương mại: không ảnh hưởng, giảm 10%, giảm 25%).",
+        "Phân tích tìm kiếm mục tiêu (goal-seek): xác định đầu vào cần thiết để đạt đầu ra mong muốn — hoạt động ngược, ví dụ doanh số hòa vốn (lợi nhuận = 0).",
+        "Phân tích độ nhạy (sensitivity): thay đổi MỘT đầu vào (lãi suất, tỷ giá, tỷ lệ chuyển đổi...) để xem biến kết quả nhạy cảm thế nào."
+      ]
+    },
+    {
+      "title": "Công thức hòa vốn (goal-seek)",
+      "items": [
+        "Số dư đảm phí đơn vị = Giá bán − Biến phí đơn vị.",
+        "Sản lượng hòa vốn = Định phí ÷ Số dư đảm phí đơn vị.",
+        "Ví dụ: giá 100.000, biến phí 60.000, định phí 20.000.000 → sản lượng hòa vốn = 20.000.000 ÷ 40.000 = 500 sản phẩm."
+      ]
+    },
+    {
+      "title": "Tỷ lệ cơ sở và ngụy biện tỷ lệ cơ sở",
+      "items": [
+        "Tỷ lệ cơ sở: xác suất xảy ra sự kiện dựa trên mức trung bình lịch sử (ví dụ tỷ lệ phá sản 2%/năm).",
+        "Ngụy biện tỷ lệ cơ sở: đặt quá ít trọng số vào tỷ lệ cơ sở, ưu tiên thông tin mới/khác.",
+        "Ví dụ: mô hình dự báo 10% phá sản trong khi tỷ lệ cơ sở 2% → xem lại mô hình hoặc xét điều kiện kinh tế hiện tại."
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Phân tích dữ liệu xác nhận (Confirmatory data analytics)", "definition": "Gồm phân tích dự đoán và đề xuất, sử dụng thống kê để đánh giá khả năng (xác suất) xảy ra của một sự kiện hoặc kết quả trong tương lai; mang tính xác suất." },
+    { "term": "Phân tích dự đoán (Predictive analytics)", "definition": "Phân tích cung cấp tầm nhìn xa (foresight) bằng cách nhận diện mẫu hình trong dữ liệu lịch sử và đánh giá khả năng/xác suất xảy ra." },
+    { "term": "Phân loại (Classification)", "definition": "Kỹ thuật dự đoán chia tách, phân khúc hoặc phân loại mẫu thành hai hoặc nhiều nhóm/lớp." },
+    { "term": "Phân tích chuỗi thời gian (Time series analysis)", "definition": "Kỹ thuật dự đoán giá trị tương lai dựa trên các giá trị trong quá khứ của cùng một biến." },
+    { "term": "Tính bền vững (Persistence)", "definition": "Khả năng lặp lại (tính liên tục) và độ bền của các biến quan trọng theo thời gian; ước tính liệu xu hướng quá khứ có tiếp tục trong tương lai hay không." },
+    { "term": "Điểm chạm khách hàng (Customer touchpoints)", "definition": "Các cách công ty tương tác với khách hàng: giao tiếp (website, email, SMS...), con người (nhân viên bán hàng, CSKH), vật lý (cửa hàng, sản phẩm, bao bì) và giác quan (mùi hương, ánh sáng, thiết kế cửa hàng)." },
+    { "term": "Tỷ lệ cơ sở (Base rate)", "definition": "Xác suất xảy ra của một sự kiện dựa trên mức trung bình lịch sử có liên quan." },
+    { "term": "Ngụy biện tỷ lệ cơ sở (Base rate fallacy)", "definition": "Xảy ra khi dự đoán đặt quá ít trọng số vào tỷ lệ cơ sở và thay vào đó ưu tiên thông tin khác hoặc thông tin mới." },
+    { "term": "Phân tích đề xuất (Prescriptive analytics)", "definition": "Phân tích xác định các lựa chọn/hành động tốt nhất dựa trên các ràng buộc và điều kiện thay đổi." },
+    { "term": "Phân tích giả định (What-if analysis)", "definition": "Kỹ thuật đánh giá xem những thay đổi tiềm năng ở đầu vào có thể ảnh hưởng thế nào đến đầu ra." },
+    { "term": "Phân tích cận biên/gia tăng (Marginal/incremental analysis)", "definition": "Dạng phân tích giả định xác định mức biến động lợi nhuận khi tăng thêm một đơn vị chi phí hoặc lợi ích." },
+    { "term": "Phân tích dòng tiền (Cash-flow analysis)", "definition": "Đánh giá các dòng tiền trong tương lai cho các khoản đầu tư/chi tiêu tiềm năng, thường sử dụng NPV hoặc IRR." },
+    { "term": "Phân tích kịch bản (Scenario analysis)", "definition": "Dự đoán xem việc thay đổi đồng thời nhiều đầu vào sẽ ảnh hưởng thế nào đến biến kết quả." },
+    { "term": "Phân tích tìm kiếm mục tiêu (Goal-seek analysis)", "definition": "Dạng phân tích giả định xác định (các) giá trị đầu vào cần thiết để có được một đầu ra mong muốn (phân tích ngược, ví dụ tính doanh số hòa vốn)." },
+    { "term": "Phân tích độ nhạy (Sensitivity analysis)", "definition": "Dự đoán xem việc thay đổi MỘT đầu vào sẽ ảnh hưởng thế nào đến biến kết quả." }
+  ]
+}

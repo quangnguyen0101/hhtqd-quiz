@@ -683,10 +683,10 @@
       "type": "single",
       "prompt": "Loại biểu đồ nào phù hợp nhất để trả lời câu hỏi “Doanh thu quảng cáo của Google đã thay đổi thế nào trong 5 năm qua?”",
       "options": [
-        "Biểu đồ tần suất (histogram).",
-        "Biểu đồ tròn (pie chart).",
         "Biểu đồ phân tán (scatterplot).",
-        "Đồ thị đường (line graph)."
+        "Đồ thị đường (line graph).",
+        "Biểu đồ tần suất (histogram).",
+        "Biểu đồ tròn (pie chart)."
       ],
       "answer": 1,
       "explanation": "Xu hướng giá trị theo thời gian được thể hiện tốt nhất bằng đồ thị đường."
@@ -699,10 +699,10 @@
       "type": "single",
       "prompt": "Trong dự án Netflix Prize (2006–2009), mục tiêu của cuộc thi là gì?",
       "options": [
-        "Dự báo giá cổ phiếu Netflix trong 5 năm tới để tối ưu danh mục đầu tư.",
-        "Xây dựng lại hệ thống kế toán và báo cáo tài chính cho Netflix.",
         "Tăng số lượng phim bản quyền lên gấp 10 lần trong vòng 3 năm.",
-        "Cải thiện hệ thống gợi ý CineMatch tốt hơn ít nhất 10% để nhận 1 triệu USD."
+        "Cải thiện hệ thống gợi ý CineMatch tốt hơn ít nhất 10% để nhận 1 triệu USD.",
+        "Dự báo giá cổ phiếu Netflix trong 5 năm tới để tối ưu danh mục đầu tư.",
+        "Xây dựng lại hệ thống kế toán và báo cáo tài chính cho Netflix."
       ],
       "answer": 1,
       "explanation": "Netflix tổ chức cuộc thi yêu cầu các thí sinh cải thiện CineMatch tốt hơn ít nhất 10% để giành 1 triệu USD. Dữ liệu gồm 100.480.507 lượt đánh giá của 480.189 người đăng ký cho 17.770 bộ phim; thuật toán thắng cuộc là BellKor’s Pragmatic Chaos."

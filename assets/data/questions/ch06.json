@@ -380,10 +380,10 @@
       "type": "single",
       "prompt": "Điều gì có thể khiến một bảng điều khiển (dashboard) trở nên phản tác dụng?",
       "options": [
-        "Đưa quá nhiều thước đo cùng lúc, gây quá tải thông tin.",
-        "Có bộ lọc tương tác cho phép xem các tập con dữ liệu.",
         "Tập trung vào các thước đo hiệu suất chính thiết yếu.",
-        "Dùng biểu đồ đường thể hiện xu hướng theo thời gian."
+        "Dùng biểu đồ đường thể hiện xu hướng theo thời gian.",
+        "Đưa quá nhiều thước đo cùng lúc, gây quá tải thông tin.",
+        "Có bộ lọc tương tác cho phép xem các tập con dữ liệu."
       ],
       "answer": 2,
       "explanation": "Giáo trình lưu ý: dù có thể đưa rất nhiều phép đo vào dashboard, nó nên tập trung vào các phép đo hiệu suất chính thiết yếu cho phân tích và ra quyết định. Nếu không, bảng điều khiển có thể gây quá tải thông tin, từ đó cản trở thay vì hỗ trợ ra quyết định. Ba phương án còn lại đều là đặc điểm/ thực hành tốt của dashboard."

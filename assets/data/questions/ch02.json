@@ -140,10 +140,10 @@
       "type": "single",
       "prompt": "Theo tiêu chuẩn ISO 8601, ngày 6 tháng 7 năm 2022 nên được viết ở định dạng nào để tránh nhầm lẫn quốc tế?",
       "options": [
-        "06/07/2022",
-        "2022-07-06",
         "6-Jul-22",
-        "07/06/2022"
+        "07/06/2022",
+        "06/07/2022",
+        "2022-07-06"
       ],
       "answer": 3,
       "explanation": "ISO 8601 quy định định dạng năm-tháng-ngày (YYYY-MM-DD); ngày 6 tháng 7 năm 2022 được viết là 2022-07-06. Định dạng này hạn chế nhầm lẫn giữa cách viết tháng-trước-ngày (Hoa Kỳ) và ngày-trước-tháng (châu Âu), và được hầu hết công cụ ETL/phân tích chuyên nghiệp chấp nhận."

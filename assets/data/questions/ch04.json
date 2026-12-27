@@ -300,10 +300,10 @@
       "type": "single",
       "prompt": "Trong đối chiếu ngân hàng, “séc không đủ tiền bảo chi” (non-sufficient funds — NSF checks) là gì?",
       "options": [
-        "Khoản tiền gửi công ty đã ghi nhận nhưng ngân hàng chưa xử lý.",
-        "Khoản chuyển tiền điện tử ngân hàng đã nhận nhưng công ty chưa ghi sổ.",
         "Séc công ty nộp vào nhưng ngân hàng từ chối do người viết thiếu tiền.",
-        "Séc công ty đã viết nhưng ngân hàng chưa xử lý thanh toán."
+        "Séc công ty đã viết nhưng ngân hàng chưa xử lý thanh toán.",
+        "Khoản tiền gửi công ty đã ghi nhận nhưng ngân hàng chưa xử lý.",
+        "Khoản chuyển tiền điện tử ngân hàng đã nhận nhưng công ty chưa ghi sổ."
       ],
       "answer": 0,
       "explanation": "NSF checks là các tấm séc công ty nộp vào ngân hàng nhưng không được thanh toán do người viết séc không đủ tiền trong tài khoản. Đối chiếu ngân hàng (bank reconciliation) so sánh sổ cái chung với sao kê để nhận diện các khoản mục chưa khớp: séc đang lưu hành, tiền gửi đang lưu hành, NSF checks, EFT, giấy cam kết nợ và lãi, phí dịch vụ ngân hàng và sai sót."
@@ -332,10 +332,10 @@
       "type": "single",
       "prompt": "Kỹ thuật khớp mờ (fuzzy matching) phù hợp nhất với tình huống nào sau đây?",
       "options": [
-        "Kiểm tra dãy số hóa đơn có tăng dần đều theo thứ tự hay không.",
-        "Kiểm tra các khoản tiền giống nhau có bị ghi trùng lặp hai lần.",
         "So sánh tần suất chữ số đầu tiên với phân phối kỳ vọng Benford.",
-        "Tìm giá trị tương đương khi tên hoặc địa chỉ khác nhau, theo ngưỡng khớp."
+        "Tìm giá trị tương đương khi tên hoặc địa chỉ khác nhau, theo ngưỡng khớp.",
+        "Kiểm tra dãy số hóa đơn có tăng dần đều theo thứ tự hay không.",
+        "Kiểm tra các khoản tiền giống nhau có bị ghi trùng lặp hai lần."
       ],
       "answer": 1,
       "explanation": "Khớp mờ (fuzzy matching) dùng để tìm các giá trị tương đương tiềm năng khi không có sự khớp chính xác hoàn toàn. Ví dụ: “Jon Smith” và “John Smith”, hoặc các cách viết địa chỉ khác nhau của cùng một nơi. Kỹ thuật này tìm kết quả khớp trên một ngưỡng phần trăm tương đồng do nhà phân tích thiết lập."
@@ -348,10 +348,10 @@
       "type": "single",
       "prompt": "Trong phân tích chẩn đoán, việc sử dụng bảng chéo/bảng xoay để xem xét mối quan hệ giữa hai hoặc nhiều biến (ví dụ mẫu xe nào tại General Motors có biên lợi nhuận gộp cao nhất) là ví dụ của kỹ thuật nào?",
       "options": [
-        "Phân tích theo chiều dọc báo cáo tài chính.",
-        "Phân tích chuỗi thời gian phục vụ dự báo.",
         "Mô phỏng ngẫu nhiên Monte Carlo.",
-        "Phân tích đào sâu (drill-down analytics)."
+        "Phân tích đào sâu (drill-down analytics).",
+        "Phân tích theo chiều dọc báo cáo tài chính.",
+        "Phân tích chuỗi thời gian phục vụ dự báo."
       ],
       "answer": 1,
       "explanation": "Phân tích đào sâu (drill-down analytics) khám phá chi tiết hơn trong dữ liệu bằng cách tóm tắt dữ liệu ở nhiều cấp độ khác nhau và tìm kiếm mẫu hình/mối quan hệ giữa các biến (thường dùng bảng chéo, bảng xoay, sắp xếp và thao tác dữ liệu). Ví dụ của giáo trình: dùng bảng chéo với bảng xoay để đánh giá mẫu xe nào có biên lợi nhuận gộp cao nhất — giống như bóc từng lớp của củ hành để tiến tới phần lõi."

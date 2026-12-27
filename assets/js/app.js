@@ -422,8 +422,10 @@
   // ---------------------------------------------------------------------------
   async function fetchJson(url) {
     let res;
+    // Thêm tem thời gian + no-store để trình duyệt/CDN không trả bản JSON cũ sau khi cập nhật dữ liệu.
+    const bust = `${url}${url.includes('?') ? '&' : '?'}_=${Date.now()}`;
     try {
-      res = await fetch(url, { cache: 'no-cache' });
+      res = await fetch(bust, { cache: 'no-store' });
     } catch (err) {
       throw new Error(`Không đọc được ${url} (${err.message})`);
     }

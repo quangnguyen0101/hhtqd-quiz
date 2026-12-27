@@ -353,7 +353,7 @@
         "Báo cáo kết quả."
       ],
       "answer": 1,
-      "explanation": "Đây là hoạt động Phân tích dữ liệu: dùng trực quan hóa và dự báo để ước tính doanh số, mô phỏng các kịch bản và so sánh với dự báo ngành. Việc quyết định dùng văn bản hay biểu đồ và đánh giá xem phân tích đã trả lời câu hỏi chưa thuộc bước Báo cáo kết quả."
+      "explanation": "Theo Minh họa 1.4 – Mô hình phân tích SOAR (giáo trình Chương 1), bước Phân tích dữ liệu gồm: dùng trực quan hóa và dự báo để ước tính doanh số Honda Pilot; dự đoán doanh số dưới các kịch bản thuận lợi nhất, xấu nhất và khả năng nhất; so sánh các dự phóng với dự báo của ngành. Còn bước Báo cáo kết quả là lựa chọn hình thức truyền đạt (văn bản, biểu đồ hoặc kết hợp), báo cáo kết quả các kịch bản và đánh giá xem phân tích đã trả lời câu hỏi ban đầu chưa."
     },
     {
       "id": "c01-23",

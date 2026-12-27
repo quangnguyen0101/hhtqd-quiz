@@ -29,6 +29,8 @@
     starFill: '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"/></svg>',
     clock: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
     chevron: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
+    arrowLeft: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>',
+    grid: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>',
   };
 
   // ---------------------------------------------------------------------------
@@ -61,6 +63,7 @@
   let handbookTab = null;
   let handbookQuery = '';
   let resultFilter = 'all';
+  let paletteOpen = false;
   let modalResolve = null;
 
   // ---------------------------------------------------------------------------
@@ -393,6 +396,11 @@
     if (route !== 'quiz') stopTimer();
 
     currentRoute = route;
+    if (route !== 'quiz') {
+      paletteOpen = false;
+      document.body.classList.remove('palette-open');
+    }
+    document.body.dataset.route = route;
     const routeChanged = renderedRoute !== route;
     renderedRoute = route;
     $$('.view').forEach((v) => {
@@ -878,6 +886,7 @@
           <div class="setup-main" id="setup-form-${mode}"></div>
           <aside class="summary-card" id="setup-summary-${mode}" aria-live="polite"></aside>
         </div>
+        <div class="setup-bar" id="setup-bar-${mode}" aria-live="polite"></div>
       </div>`;
     renderSetupForm(mode);
   }
@@ -1002,6 +1011,16 @@
       <div class="summary-num">${actual}<small>/${pool.length} câu</small></div>
       <p class="summary-sub">${actual ? `${MODE_LABELS[mode]} · ${st.shuffle ? 'câu hỏi được trộn ngẫu nhiên' : 'giữ nguyên thứ tự giáo trình'}` : 'Chưa có câu hỏi phù hợp'}</p>
       ${body}`;
+
+    const bar = document.getElementById(`setup-bar-${mode}`);
+    if (bar) {
+      bar.innerHTML = `
+        <div class="setup-bar-info">
+          <span>Sẵn sàng</span>
+          <strong>${actual}<small>/${pool.length} câu</small></strong>
+        </div>
+        <button type="button" class="btn btn-accent" data-action="start-quiz" ${actual ? '' : 'disabled'}>${isPractice ? 'Bắt đầu luyện tập →' : 'Bắt đầu thi →'}</button>`;
+    }
   }
 
   async function handleSetupAction(mode, action, btn) {
@@ -1279,6 +1298,8 @@
       hint = 'Phím tắt: A–D để chọn · Enter cho câu tiếp theo · M để đánh dấu ★';
     }
 
+    const barPrimary = primaryBtn || '<span class="quiz-bar-hint">Chọn đáp án</span>';
+
     const paletteHtml = session.qids.map((id, i) => {
       const e = session.entries[id];
       let cls = 'pal-btn';
@@ -1365,15 +1386,30 @@
             </div>
           </article>
 
-          <aside class="palette" aria-label="Bảng câu hỏi">
-            <h2 class="palette-title"><span>Bảng câu hỏi</span><span>${total2.answered}/${total}</span></h2>
+          <aside class="palette ${paletteOpen ? 'is-open' : ''}" id="quiz-palette" aria-label="Bảng câu hỏi">
+            <div class="palette-handle" aria-hidden="true"></div>
+            <div class="palette-head">
+              <h2 class="palette-title"><span>Bảng câu hỏi</span><span>${total2.answered}/${total}</span></h2>
+              <button type="button" class="icon-btn palette-close" data-action="close-palette" aria-label="Đóng bảng câu hỏi">${ICONS.x}</button>
+            </div>
             <div class="palette-grid">${paletteHtml}</div>
             ${legendHtml}
             ${paletteActions}
           </aside>
         </div>
+
+        <button type="button" class="palette-backdrop ${paletteOpen ? 'is-open' : ''}" data-action="close-palette" tabindex="-1" aria-hidden="true"></button>
+
+        <div class="quiz-bar" role="group" aria-label="Thao tác nhanh">
+          <button type="button" class="icon-btn quiz-bar-prev" data-action="prev-question" aria-label="Câu trước" ${session.index === 0 ? 'disabled' : ''}>${ICONS.arrowLeft}</button>
+          <button type="button" class="quiz-bar-palette" data-action="toggle-palette" aria-expanded="${paletteOpen}" aria-controls="quiz-palette">
+            ${ICONS.grid}<span class="quiz-bar-palette-label">Bảng câu</span><b>${total2.answered}/${total}</b>
+          </button>
+          <div class="quiz-bar-primary">${barPrimary}</div>
+        </div>
       </div>`;
 
+    document.body.classList.toggle('palette-open', paletteOpen);
     startQuizTimer();
   }
 
@@ -1430,6 +1466,7 @@
     const next = session.index + delta;
     if (next < 0 || next >= session.qids.length) return;
     session.index = next;
+    paletteOpen = false;
     saveSession();
     renderQuiz();
     try { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); } catch (err) { window.scrollTo(0, 0); }
@@ -1439,6 +1476,7 @@
     if (!session) return;
     if (index < 0 || index >= session.qids.length) return;
     session.index = index;
+    paletteOpen = false;
     saveSession();
     renderQuiz();
     try { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); } catch (err) { window.scrollTo(0, 0); }
@@ -1501,6 +1539,12 @@
     saveResult();
     session = null;
     saveSession();
+    paletteOpen = false;
+    document.body.classList.remove('palette-open');
+    const stalePalette = document.getElementById('quiz-palette');
+    if (stalePalette) stalePalette.classList.remove('is-open');
+    const staleBackdrop = document.querySelector('.palette-backdrop');
+    if (staleBackdrop) staleBackdrop.classList.remove('is-open');
     resultFilter = 'all';
     if (parseRoute() === 'result') handleRoute();
     else location.hash = '#/result';
@@ -1534,6 +1578,8 @@
     else if (action === 'prev-question') moveQuestion(-1);
     else if (action === 'jump') jumpToQuestion(Number(btn.dataset.index));
     else if (action === 'toggle-bookmark') toggleBookmarkCurrent();
+    else if (action === 'toggle-palette') { paletteOpen = !paletteOpen; renderQuiz(); }
+    else if (action === 'close-palette') { paletteOpen = false; renderQuiz(); }
     else if (action === 'finish-session') finishSession(false);
     else if (action === 'submit-exam') confirmSubmitExam();
     else if (action === 'end-early') {
@@ -1572,6 +1618,14 @@
       if (currentRoute !== 'quiz' || !session) return;
       const dlg = $('#modal');
       if (dlg && dlg.open) return;
+      if (paletteOpen) {
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          paletteOpen = false;
+          renderQuiz();
+        }
+        return;
+      }
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const tag = (e.target && e.target.tagName ? e.target.tagName : '').toLowerCase();
       if (['input', 'textarea', 'select'].includes(tag)) return;
@@ -1976,11 +2030,11 @@
               ? ` <span class="badge ${a.passed ? 'badge-good' : 'badge-bad'}">${a.passed ? 'Đạt' : 'Chưa đạt'}</span>`
               : '';
             return `<tr>
-              <td class="num">${esc(formatDateTime(a.date))}</td>
-              <td>${esc(modeLabelFor(a))}</td>
-              <td>${esc((a.chapters || []).map((id) => chapterName(id)).join(', '))}</td>
-              <td class="num"><strong>${a.scorePct}%</strong> (${a.correct}/${a.total})${passBadge}</td>
-              <td class="num">${esc(formatClock(a.durationSec || 0))}</td>
+              <td class="num" data-label="Thời gian">${esc(formatDateTime(a.date))}</td>
+              <td data-label="Chế độ">${esc(modeLabelFor(a))}</td>
+              <td data-label="Chương">${esc((a.chapters || []).map((id) => chapterName(id)).join(', '))}</td>
+              <td class="num" data-label="Điểm"><span><strong>${a.scorePct}%</strong> (${a.correct}/${a.total})${passBadge}</span></td>
+              <td class="num" data-label="Thời lượng">${esc(formatClock(a.durationSec || 0))}</td>
             </tr>`;
           }).join('')}</tbody>
         </table></div>`

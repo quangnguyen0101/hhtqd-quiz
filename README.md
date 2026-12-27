@@ -20,7 +20,8 @@ Web quiz tĩnh giúp ôn tập môn **Hệ hỗ trợ quyết định và trí t
 | **Thi thử tự thiết kế** | Tự chọn chương, số câu (20 / 30 / 40 / 60 / tất cả), thời gian (tự động 1 phút/câu, 15–60 phút, không giới hạn), ngưỡng đạt. |
 | **Sổ tay ôn tập** | Tóm tắt ý chính, quy tắc – mô hình, công thức, thuật ngữ (có tìm kiếm) cho từng chương; link mở PDF gốc. |
 | **Theo dõi tiến độ** | Câu đã nắm, độ chính xác, lịch sử từng lượt làm bài, câu đánh dấu ★, xóa dữ liệu học tập bất cứ lúc nào. |
-| **Giao diện** | Sáng/tối theo hệ thống hoặc tự chọn, responsive điện thoại, thao tác bàn phím (A–D / 1–4, Enter, M để đánh dấu), không phụ thuộc thư viện ngoài. |
+| **Đa thiết bị** | Tối ưu từ điện thoại nhỏ 320px, điện thoại lớn, điện thoại xoay ngang, tablet, laptop đến màn hình 2K/4K: thanh thao tác dính đáy và bảng câu hỏi dạng bottom-sheet trên điện thoại/tablet dọc, nút bắt đầu dính đáy ở trang thiết lập, bảng lịch sử chuyển dạng thẻ trên điện thoại, vùng chạm ≥ 44px, an toàn tai thỏ/home bar (safe-area). |
+| **Giao diện & tiện ích** | Sáng/tối theo hệ thống hoặc tự chọn, thao tác bàn phím (A–D / 1–4, Enter, M đánh dấu, Esc đóng bảng câu hỏi), không phụ thuộc thư viện ngoài, không cần đăng nhập. |
 
 ### Ma trận đề thi cuối kỳ & độ phủ ngân hàng câu hỏi
 
